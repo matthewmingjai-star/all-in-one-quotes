@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tesla Model 3 光面鐳射白改色保護方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg-obsidian: #0A0A0A;
+      --bg-surface: #141416;
+      --bg-elevated: #1B1B1F;
+      --gold: #C8A96A;
+      --gold-light: #DFC58B;
+      --gold-border: rgba(200, 169, 106, 0.35);
+      --text-primary: #FFFFFF;
+      --text-body: #F5F5F7;
+      --text-secondary: #D4D4D8;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-body);
+      font-family: "Inter", "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-body);
+      overflow-x: hidden;
+    }
+
+    .gold-text {
+      color: var(--gold);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F2DFB3 0%, #C8A96A 55%, #A68646 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #DFC58B 0%, #C8A96A 100%);
+      color: #0A0A0A;
+      font-weight: 700;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+
+    .gold-btn:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 8px 24px rgba(200, 169, 106, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .luxury-card {
+      background: linear-gradient(180deg, #17171A 0%, #111114 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+    }
+
+    .luxury-card-active {
+      background: linear-gradient(180deg, #1E1B14 0%, #131210 100%);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 12px 36px rgba(200, 169, 106, 0.16);
+    }
+
+    .iridescent-swatch {
+      background: linear-gradient(
+        125deg,
+        #F7F8FA 0%,
+        #FFFFFF 22%,
+        #E6F4F9 38%,
+        #F7E8F6 54%,
+        #FFF6DF 70%,
+        #E7F0FA 84%,
+        #FFFFFF 100%
+      );
+      box-shadow: inset 0 0 14px rgba(255, 255, 255, 0.9), 0 0 16px rgba(200, 169, 106, 0.22);
+    }
+
+    .tab-btn {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background-color: #161619;
+      color: #F5F5F7;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: rgba(200, 169, 106, 0.6);
+    }
+
+    .tab-btn-active {
+      background: linear-gradient(135deg, #DFC58B 0%, #C8A96A 100%);
+      border-color: #C8A96A;
+      color: #0A0A0A;
+      font-weight: 700;
+    }
+
+    .progress-track {
+      background-color: rgba(255, 255, 255, 0.14);
+      height: 8px;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+
+    .progress-fill-gold {
+      background: linear-gradient(90deg, #B29150 0%, #DFC58B 100%);
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.35s ease;
+    }
+
+    .progress-fill-silver {
+      background: linear-gradient(90deg, #9CA3AF 0%, #E5E7EB 100%);
+      height: 100%;
+      border-radius: 9999px;
+      transition: width 0.35s ease;
+    }
+
+    .toast-banner {
+      position: fixed;
+      bottom: 96px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 60;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #0A0A0A !important;
+        color: #FFFFFF !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      main {
+        padding-bottom: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#C8A96A] selection:text-[#0A0A0A]">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-white/15 bg-[#0A0A0A]/92 backdrop-blur-md no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg border border-[#C8A96A]/60 bg-[#171510] flex items-center justify-center shrink-0">
+          <span class="text-xs font-extrabold tracking-widest text-[#C8A96A]">AIO</span>
+        </div>
+        <div class="min-w-0">
+          <p class="text-sm font-bold tracking-[0.18em] text-white truncate">ALL IN ONE</p>
+          <p class="text-[11px] tracking-wider text-[#D4D4D8] truncate">汽車保護 · 首席顧問</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-[#F5F5F7]">
+        <a href="#profile" class="hover:text-[#C8A96A] transition-colors">車輛檔案</a>
+        <a href="#diagnosis" class="hover:text-[#C8A96A] transition-colors">用車情況</a>
+        <a href="#plans" class="hover:text-[#C8A96A] transition-colors">方案報價</a>
+        <a href="#compare" class="hover:text-[#C8A96A] transition-colors">規格對比</a>
+        <a href="#confirm" class="hover:text-[#C8A96A] transition-colors">預約確認</a>
+      </nav>
+
+      <a id="topWa" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-[#C8A96A]/50 text-xs sm:text-sm font-semibold text-[#F5F5F7] hover:bg-[#C8A96A]/15 transition-colors shrink-0">
+        <i data-lucide="printer" class="w-4 h-4 text-[#C8A96A]"></i>
+        <span>WhatsApp 查詢</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-36 space-y-10 sm:space-y-14">
+
+    <!-- Hero Section -->
+    <section class="rounded-2xl overflow-hidden border border-[#C8A96A]/40 bg-[#121215] shadow-2xl">
+      <div class="relative">
+        <img
+          src="images/tesla-model-3-highland-pearl-white-colour-tpu.jpg"
+          alt="Tesla Model 3 Highland 光面鐳射白效果示意圖"
+          class="w-full h-56 sm:h-80 md:h-[400px] object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/45 to-transparent"></div>
+        <div class="absolute top-4 left-4 sm:top-6 sm:left-6 flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase bg-[#0A0A0A]/85 border border-[#C8A96A] text-[#DFC58B]">
+            首席顧問報價方案
+          </span>
+          <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0A0A0A]/85 border border-white/25 text-white">
+            報價日期：2026 年 11 月 29 日
+          </span>
+        </div>
+        <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-8 sm:right-8">
+          <p class="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-[#DFC58B] mb-1">
+            All In One ｜ 改色保護方案
+          </p>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
+            Tesla Model 3 Highland<br class="sm:hidden" />
+            <span class="gold-gradient-text"> 光面鐳射白專屬保護方案</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center border-t border-white/10">
+        <div class="md:col-span-8 space-y-2">
+          <p class="text-sm sm:text-base text-[#F5F5F7] leading-relaxed">
+            根據你提供的日常用車習慣——<strong class="text-white">經常行駛高速公路</strong>、<strong class="text-white">室內停車場為主</strong>、<strong class="text-white">自行洗車</strong>，以及關注<strong class="text-white">曬太陽熱力自癒</strong>表現，本方案為你的新版 Model 3（原車白色）度身規劃兩個清晰選項，助你一目了然比較保護層級與預算效益。
+          </p>
+        </div>
+        <div class="md:col-span-4 flex items-center gap-4 p-4 rounded-xl bg-[#18181C] border border-[#C8A96A]/35">
+          <div class="w-14 h-14 rounded-xl iridescent-swatch shrink-0 border border-white/60"></div>
+          <div class="min-w-0">
+            <p class="text-xs font-semibold tracking-wider uppercase text-[#DFC58B]">鎖定目標色系</p>
+            <p class="text-sm font-bold text-white leading-snug">光面鐳射白</p>
+            <p class="text-xs text-[#D4D4D8] mt-0.5">白底閃粉・陽光下微彩虹折射</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Client & Vehicle Profile -->
+    <section id="profile" class="scroll-mt-24 space-y-5">
+      <div class="flex items-center justify-between gap-3">
+        <div>
+          <p class="text-xs font-bold tracking-[0.2em] uppercase text-[#C8A96A]">01 / YOUR CAR</p>
+          <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">你同你部車嘅情況</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="luxury-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center gap-2 text-[#DFC58B]">
+            <i data-lucide="car" class="w-4 h-4"></i>
+            <span class="text-xs font-semibold tracking-wider uppercase">車型與原漆</span>
+          </div>
+          <p class="text-base font-bold text-white">Tesla Model 3 Highland</p>
+          <p class="text-sm text-[#D4D4D8]">新版 Model 3｜原車白色</p>
+        </div>
+
+        <div class="luxury-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center gap-2 text-[#DFC58B]">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+            <span class="text-xs font-semibold tracking-wider uppercase">現有膜層狀況</span>
+          </div>
+          <p class="text-base font-bold text-white">拆舊 PPF 再貼新</p>
+          <p class="text-sm text-[#D4D4D8]">車尾 PPF 已移除，其餘車身待拆舊</p>
+        </div>
+
+        <div class="luxury-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center gap-2 text-[#DFC58B]">
+            <i data-lucide="gauge" class="w-4 h-4"></i>
+            <span class="text-xs font-semibold tracking-wider uppercase">路況與泊車</span>
+          </div>
+          <p class="text-base font-bold text-white">多行高速・室內泊車</p>
+          <p class="text-sm text-[#D4D4D8]">高速跳石風險較高・雨後少抹水</p>
+        </div>
+
+        <div class="luxury-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center gap-2 text-[#DFC58B]">
+            <i data-lucide="droplets" class="w-4 h-4"></i>
+            <span class="text-xs font-semibold tracking-wider uppercase">洗車與功能關注</span>
+          </div>
+          <p class="text-base font-bold text-white">自行洗車・重視自癒</p>
+          <p class="text-sm text-[#D4D4D8]">清水沖洗為宜・關注曬太陽修復</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Pain Point Diagnosis -->
+    <section id="diagnosis" class="scroll-mt-24 space-y-5">
+      <div>
+        <p class="text-xs font-bold tracking-[0.2em] uppercase text-[#C8A96A]">02 / YOUR DRIVING</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">三個用車情況與對策</h2>
+        <p class="text-sm text-[#D4D4D8] mt-1">點選以下場景，查看你的日常用車環境如何影響改色膜與改色保護膜的實際表現。</p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="用車情況切換">
+        <button type="button" class="tab-btn tab-btn-active px-4 py-2.5 rounded-xl text-sm flex items-center gap-2" data-tab="highway" role="tab" aria-selected="true">
+          <i data-lucide="shield-alert" class="w-4 h-4"></i>
+          <span>1. 高速公路碎石衝擊</span>
+        </button>
+        <button type="button" class="tab-btn px-4 py-2.5 rounded-xl text-sm flex items-center gap-2" data-tab="selfheal" role="tab" aria-selected="false">
+          <i data-lucide="sun" class="w-4 h-4"></i>
+          <span>2. 自行洗車與熱力自癒</span>
+        </button>
+        <button type="button" class="tab-btn px-4 py-2.5 rounded-xl text-sm flex items-center gap-2" data-tab="waterspot" role="tab" aria-selected="false">
+          <i data-lucide="cloud-rain" class="w-4 h-4"></i>
+          <span>3. 室內泊車水漬與拆舊膜</span>
+        </button>
+      </div>
+
+      <div id="diagnosisPanel" class="luxury-card rounded-2xl p-6 sm:p-8 border-[#C8A96A]/35">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- Section 3: Tiered Quotation Plans -->
+    <section id="plans" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs font-bold tracking-[0.2em] uppercase text-[#C8A96A]">03 / TIERED QUOTATION</p>
+          <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">度身訂造雙方案報價</h2>
+          <p class="text-sm text-[#D4D4D8] mt-1">點擊任一方案卡片即可即時切換比較與預約確認內容。</p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#1D1911] border border-[#C8A96A]/50 text-xs sm:text-sm font-semibold text-[#DFC58B]">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>兩案僅差 HK$2,000，可升級至具防護厚度嘅 TPU 保護膜</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Plan A Card -->
+        <article id="cardPlanA" class="luxury-card luxury-card-active rounded-2xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer relative" data-plan="A">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#C8A96A] text-[#0A0A0A] mb-2">
+                  <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                  顧問重點推薦
+                </span>
+                <h3 class="text-xl sm:text-2xl font-extrabold text-white">方案 A｜光面鐳射白・改色保護膜</h3>
+                <p class="text-sm text-[#DFC58B] font-medium mt-0.5">Color PPF（TPU 改色車漆保護膜）</p>
+              </div>
+              <div id="checkPlanA" class="w-7 h-7 rounded-full bg-[#C8A96A] text-[#0A0A0A] flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </div>
+            </div>
+
+            <div class="py-4 my-4 border-y border-white/15 flex items-baseline justify-between flex-wrap gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="text-sm font-semibold text-[#DFC58B]">HK$</span>
+                <span class="text-4xl font-extrabold tracking-tight text-white">12,999</span>
+              </div>
+              <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white/10 text-[#F5F5F7]">
+                比方案 B 多 HK$2,000・轉色加防護
+              </span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-[#F5F5F7]">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#C8A96A] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">轉色＋防護二合一</strong>：呈現光面鐳射白閃粉彩虹折射，同時擁有 TPU 保護膜厚度</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#C8A96A] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">對應多行高速需要</strong>：緩衝高速碎石彈擊，減少擊穿見底漆風險</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#C8A96A] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">支援曬太陽熱力自癒</strong>：日常自行洗車產生的細微螺旋紋，遇熱可自行淡化還原</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#C8A96A] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">日常打理提示</strong>：平日 DIY 洗車以清水沖洗即可，避免使用清潔液損傷膜面</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <button type="button" id="btnSelectA" class="w-full py-3 rounded-xl text-sm font-bold gold-btn">
+              已選擇方案 A（HK$12,999）
+            </button>
+          </div>
+        </article>
+
+        <!-- Plan B Card -->
+        <article id="cardPlanB" class="luxury-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between cursor-pointer relative" data-plan="B">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-white/15 text-white mb-2">
+                  純外觀轉色選擇
+                </span>
+                <h3 class="text-xl sm:text-2xl font-extrabold text-white">方案 B｜光面鐳射白・純改色膜</h3>
+                <p class="text-sm text-[#D4D4D8] font-medium mt-0.5">Color Change Wrap（純視覺轉色）</p>
+              </div>
+              <div id="checkPlanB" class="w-7 h-7 rounded-full border border-white/30 text-transparent flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-4 h-4"></i>
+              </div>
+            </div>
+
+            <div class="py-4 my-4 border-y border-white/15 flex items-baseline justify-between flex-wrap gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="text-sm font-semibold text-[#D4D4D8]">HK$</span>
+                <span class="text-4xl font-extrabold tracking-tight text-white">10,999</span>
+              </div>
+              <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white/10 text-[#F5F5F7]">
+                入門預算・主攻外觀轉色
+              </span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-[#F5F5F7]">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#DFC58B] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">光面鐳射白視覺轉色</strong>：同樣呈現白色閃粉及陽光下微彩虹折射風格</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#DFC58B] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">預算較輕巧</strong>：比方案 A 節省 HK$2,000，適合以短期換色體驗為主的車主</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="info" class="w-4 h-4 text-[#D4D4D8] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">防護厚度較薄</strong>：屬純轉色材質，不含 TPU 保護膜級嘅高速抗石仔保護</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="info" class="w-4 h-4 text-[#D4D4D8] shrink-0 mt-0.5"></i>
+                <span><strong class="text-white">無熱力自癒塗層</strong>：不具備曬太陽自動修復微細刮痕功能</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <button type="button" id="btnSelectB" class="w-full py-3 rounded-xl text-sm font-bold border border-white/25 bg-white/5 text-white hover:border-[#C8A96A] hover:text-[#DFC58B] transition-colors">
+              改選方案 B（HK$10,999）
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Important Notes Banner -->
+      <div class="rounded-xl p-4 sm:p-5 bg-[#161512] border border-[#C8A96A]/35 flex items-start gap-3.5">
+        <i data-lucide="alert-circle" class="w-5 h-5 text-[#C8A96A] shrink-0 mt-0.5"></i>
+        <div class="text-sm text-[#F5F5F7] space-y-1">
+          <p class="font-bold text-white">前置拆膜與實車檢視備註</p>
+          <p class="text-[#D4D4D8] leading-relaxed">
+            由於車輛除車尾外仍貼有舊 PPF，拆膜及除膠工序會視乎舊膜老化程度與膠層狀況而定，將於實車檢查後清晰確認拆膜安排；建議同時於落訂前對照實物色卡確認光面與啞面觀感。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Side-by-Side Comparison Matrix -->
+    <section id="compare" class="scroll-mt-24 space-y-5">
+      <div>
+        <p class="text-xs font-bold tracking-[0.2em] uppercase text-[#C8A96A]">04 / SPECIFICATION MATRIX</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">核心功能與保護表現對比</h2>
+      </div>
+
+      <div class="luxury-card rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[600px]">
+            <thead>
+              <tr class="border-b border-white/15 bg-[#1A1A1E]">
+                <th class="py-4 px-5 text-xs font-bold tracking-wider uppercase text-[#D4D4D8] w-1/4">比較項目</th>
+                <th id="thPlanA" class="py-4 px-5 text-sm font-bold text-[#DFC58B] bg-[#C8A96A]/10 w-[37.5%]">
+                  方案 A｜改色保護膜（HK$12,999）
+                </th>
+                <th id="thPlanB" class="py-4 px-5 text-sm font-bold text-white w-[37.5%]">
+                  方案 B｜純改色膜（HK$10,999）
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/10 text-sm">
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">產品定位</td>
+                <td class="py-4 px-5 text-[#F5F5F7] bg-[#C8A96A]/5">TPU 改色車漆保護膜（轉色＋防護）</td>
+                <td class="py-4 px-5 text-[#D4D4D8]">一般改色膜（純外觀轉色）</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">高速防石仔</td>
+                <td class="py-4 px-5 bg-[#C8A96A]/5">
+                  <p class="font-semibold text-white mb-1.5">較高抗衝擊防護（適合多行高速）</p>
+                </td>
+                <td class="py-4 px-5">
+                  <p class="font-medium text-[#D4D4D8] mb-1.5">基礎防輕微刮花（抗石仔能力有限）</p>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">曬太陽熱力自癒</td>
+                <td class="py-4 px-5 bg-[#C8A96A]/5">
+                  <span class="inline-flex items-center gap-1.5 font-semibold text-[#DFC58B]">
+                    <i data-lucide="check" class="w-4 h-4"></i> 支援（細微洗車紋遇熱淡化）
+                  </span>
+                </td>
+                <td class="py-4 px-5 text-[#D4D4D8]">不具備自癒功能</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">光面鐳射白質感</td>
+                <td class="py-4 px-5 text-[#F5F5F7] bg-[#C8A96A]/5">高通透光面光澤＋白底微彩虹折射</td>
+                <td class="py-4 px-5 text-[#D4D4D8]">標準光面轉色效果</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">DIY 洗車與保養建議</td>
+                <td class="py-4 px-5 text-[#F5F5F7] bg-[#C8A96A]/5">日常以清水沖洗即可，避免清潔液傷面；可加配抗水漬鍍膜</td>
+                <td class="py-4 px-5 text-[#D4D4D8]">需輕柔清潔，避免硬物或強鹼洗車液刮傷膜面</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-5 font-semibold text-white">與你的需求契合度</td>
+                <td class="py-4 px-5 bg-[#C8A96A]/5">
+                  <p class="font-bold text-[#DFC58B] mb-1.5">較契合（多行高速＋重視自癒）</p>
+                </td>
+                <td class="py-4 px-5">
+                  <p class="font-medium text-[#D4D4D8] mb-1.5">滿足轉色外觀，但缺少高速防護</p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Add-On Inquiries & Interactive WhatsApp Confirmation -->
+    <section id="confirm" class="scroll-mt-24 space-y-5">
+      <div>
+        <p class="text-xs font-bold tracking-[0.2em] uppercase text-[#C8A96A]">05 / NEXT STEPS</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">揀好跟進項目，WhatsApp 預約</h2>
+        <p class="text-sm text-[#D4D4D8] mt-1">勾選你想同時安排或查詢的事項，下面會即時生成 WhatsApp 預約內容。</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Interactive Checkboxes -->
+        <div class="lg:col-span-6 space-y-3">
+          <label class="luxury-card rounded-xl p-4 flex items-start gap-3.5 cursor-pointer hover:border-[#C8A96A]/60">
+            <input type="checkbox" id="optOldPpf" class="mt-1 w-4 h-4 accent-[#C8A96A] shrink-0" checked />
+            <div>
+              <p class="text-sm font-bold text-white">預約實車檢視舊 PPF 拆膜情況（不含車尾）</p>
+              <p class="text-xs text-[#D4D4D8] mt-0.5">實車評估舊膜老化與殘膠狀況，確認拆舊工時及費用。</p>
+            </div>
+          </label>
+
+          <label class="luxury-card rounded-xl p-4 flex items-start gap-3.5 cursor-pointer hover:border-[#C8A96A]/60">
+            <input type="checkbox" id="optCoating" class="mt-1 w-4 h-4 accent-[#C8A96A] shrink-0" />
+            <div>
+              <p class="text-sm font-bold text-white">查詢加配「抗水漬鍍膜」</p>
+              <p class="text-xs text-[#D4D4D8] mt-0.5">針對室內泊車雨後少抹水場景，強化撥水及抗水漬表現，配合清水洗車更輕鬆。</p>
+            </div>
+          </label>
+
+          <label class="luxury-card rounded-xl p-4 flex items-start gap-3.5 cursor-pointer hover:border-[#C8A96A]/60">
+            <input type="checkbox" id="optSwatch" class="mt-1 w-4 h-4 accent-[#C8A96A] shrink-0" checked />
+            <div>
+              <p class="text-sm font-bold text-white">到店檢視「光面 vs. 啞面鐳射白」實物色卡</p>
+              <p class="text-xs text-[#D4D4D8] mt-0.5">於燈光及自然光下實看色版，睇清最終光澤感。</p>
+            </div>
+          </label>
+        </div>
+
+        <!-- Live Message Preview -->
+        <div class="lg:col-span-6 luxury-card rounded-2xl p-5 sm:p-6 border-[#C8A96A]/40 flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold tracking-wider uppercase text-[#DFC58B]">即時回覆預覽（WHATSAPP）</span>
+              <span id="previewBadge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#C8A96A]/20 text-[#DFC58B] border border-[#C8A96A]/40">
+                已選：方案 A
+              </span>
+            </div>
+            <pre id="whatsappPreview" class="whitespace-pre-wrap font-sans text-sm text-[#F5F5F7] bg-[#0E0E10] border border-white/15 rounded-xl p-4 leading-relaxed"></pre>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a id="waBtn" href="#" target="_blank" rel="noopener" class="flex-1 min-w-[180px] py-3 px-4 rounded-xl text-sm gold-btn inline-flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>WhatsApp 預約此方案</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pt-6 border-t border-white/10 text-center text-xs text-[#D4D4D8] space-y-1">
+      <p class="font-semibold tracking-[0.18em] text-[#C8A96A]">ALL IN ONE CONSULTANT LIMITED</p>
+      <p>本報價為 KT 嘅 Tesla Model 3 Highland 整理・最終施工細節及拆舊膜費用以實車檢視為準</p>
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Summary Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 border-t border-[#C8A96A]/45 bg-[#0D0D0F]/95 backdrop-blur-md no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <div class="min-w-0">
+        <p id="stickyPlanName" class="text-xs sm:text-sm font-semibold text-[#DFC58B] truncate">
+          已選：方案 A｜光面鐳射白・改色保護膜
+        </p>
+        <div class="flex items-baseline gap-2.5">
+          <p id="stickyPrice" class="text-xl sm:text-2xl font-extrabold text-white">HK$12,999</p>
+          <span id="stickySub" class="hidden sm:inline text-xs text-[#D4D4D8]">含高速防石仔＋熱力自癒</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a id="stickyWa" href="#" target="_blank" rel="noopener" class="gold-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm inline-flex items-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>WhatsApp 預約</span>
+        </a>
+      </div>
+    </div>
+  </div>
+<script>
+    const diagnosisData = {
+      highway: {
+        badge: '高頻高速路況',
+        title: '高速碎石彈擊是新版 Model 3 原車白漆主要風險',
+        habit: '你在對話中提到平日多行高速公路。當高速行車時，前車捲起的幼砂與小石仔撞擊頭冚、頭泵把及沙板時，容易直接打崩漆面。',
+        planA: '採用具備抗衝擊厚度的 TPU 改色保護膜（Color PPF），緩衝碎石衝擊力，同時保留光面鐳射白外觀。',
+        planB: '純改色膜膜身較薄，主要針對外觀轉色，高速遇石仔撞擊時較容易被擊穿而傷及底漆。'
+      },
+      selfheal: {
+        badge: 'DIY 自行洗車＋熱力自癒',
+        title: '曬太陽自動修復微細洗車紋，兼顧清水輕鬆打理',
+        habit: '你習慣自己洗車，並特別問及「曬太陽會唔會自己修復」。自行抹車時難免偶爾產生幼細髮絲紋，同時改色保護膜不宜使用清潔液，平日用清水沖洗即可。',
+        planA: '表層具備熱力自癒塗層，細微洗車紋於陽光或溫熱環境下可自我淡化還原，長期維持光面鏡感。',
+        planB: '純改色膜不含自癒功能，洗車產生的微細刮痕會隨時間累積，光澤衰減較快。'
+      },
+      waterspot: {
+        badge: '室內泊車為主＋舊 PPF 換新',
+        title: '減少雨後水漬影響跳水表現，並安全處理舊膜',
+        habit: '你現時以室內泊車為主，落雨後一般不會特別即時抹乾車身；加上除車尾外仍貼有舊 PPF，拆膜及後續抗水漬護理同樣關鍵。',
+        planA: '配合專業拆舊除膠後貼上光面鐳射白 Color PPF，並可按需要加配「抗水漬鍍膜」，降低水漬形成、維持跳水效果。',
+        planB: '同樣需先拆除舊 PPF 再施工，但純改色膜表面抗污與耐候層級較 PPF 低，雨後更需留意水漬殘留。'
+      }
+    };
+
+    const planMeta = {
+      A: {
+        code: '方案 A',
+        name: '光面鐳射白・改色保護膜（Color PPF）',
+        price: 'HK$12,999',
+        sub: '含高速防石仔＋熱力自癒'
+      },
+      B: {
+        code: '方案 B',
+        name: '光面鐳射白・純改色膜（Color Wrap）',
+        price: 'HK$10,999',
+        sub: '純外觀轉色（不含 PPF 防護及自癒）'
+      }
+    };
+
+    const state = {
+      selectedPlan: 'A',
+      activeTab: 'highway',
+      options: {
+        oldPpf: true,
+        coating: false,
+        swatch: true
+      }
+    };
+
+    let toastTimer = null;
+
+    
+    function renderDiagnosis() {
+      const data = diagnosisData[state.activeTab];
+      const panel = document.getElementById('diagnosisPanel');
+      panel.innerHTML = `
+        <div class="space-y-5">
+          <div class="space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-[#C8A96A]/20 text-[#DFC58B] border border-[#C8A96A]/45">
+              ${data.badge}
+            </span>
+            <h3 class="text-lg sm:text-xl font-bold text-white">${data.title}</h3>
+            <p class="text-sm sm:text-base text-[#F5F5F7] leading-relaxed">${data.habit}</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="rounded-xl p-4 bg-[#1D1912] border border-[#C8A96A]/55">
+              <p class="text-xs font-bold tracking-wider uppercase text-[#DFC58B] mb-1.5">方案 A｜改色保護膜（HK$12,999）</p>
+              <p class="text-sm text-[#F5F5F7] leading-relaxed">${data.planA}</p>
+            </div>
+            <div class="rounded-xl p-4 bg-[#151518] border border-white/15">
+              <p class="text-xs font-bold tracking-wider uppercase text-[#D4D4D8] mb-1.5">方案 B｜純改色膜（HK$10,999）</p>
+              <p class="text-sm text-[#D4D4D8] leading-relaxed">${data.planB}</p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll('[data-tab]').forEach((btn) => {
+        const isActive = btn.getAttribute('data-tab') === state.activeTab;
+        btn.classList.toggle('tab-btn-active', isActive);
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+    }
+
+    function buildWhatsappMessage() {
+      const meta = planMeta[state.selectedPlan];
+      const notes = [];
+      if (state.options.oldPpf) notes.push('• 安排實車檢視舊 PPF 拆膜情況（車尾已移除）');
+      if (state.options.coating) notes.push('• 想一併了解加配「抗水漬鍍膜」詳情');
+      if (state.options.swatch) notes.push('• 希望到店先看光面／啞面鐳射白實物色卡');
+
+      const lines = [
+        '你好，我睇完 Tesla Model 3 Highland（原車白色）嘅報價單：',
+        `我初步傾向【${meta.code}】${meta.name}（${meta.price}）。`
+      ];
+
+      if (notes.length > 0) {
+        lines.push('', '同時想安排／了解以下事項：', ...notes);
+      }
+
+      lines.push('', '請問邊日方便預約到店檢視及安排時間？');
+      return lines.join('\n');
+    }
+
+    function renderPlanSelection() {
+      const isA = state.selectedPlan === 'A';
+      const cardA = document.getElementById('cardPlanA');
+      const cardB = document.getElementById('cardPlanB');
+      const checkA = document.getElementById('checkPlanA');
+      const checkB = document.getElementById('checkPlanB');
+      const btnA = document.getElementById('btnSelectA');
+      const btnB = document.getElementById('btnSelectB');
+      const thA = document.getElementById('thPlanA');
+      const thB = document.getElementById('thPlanB');
+
+      cardA.classList.toggle('luxury-card-active', isA);
+      cardB.classList.toggle('luxury-card-active', !isA);
+
+      if (isA) {
+        checkA.className = 'w-7 h-7 rounded-full bg-[#C8A96A] text-[#0A0A0A] flex items-center justify-center shrink-0';
+        checkB.className = 'w-7 h-7 rounded-full border border-white/30 text-transparent flex items-center justify-center shrink-0';
+        btnA.className = 'w-full py-3 rounded-xl text-sm font-bold gold-btn';
+        btnA.textContent = '已選擇方案 A（HK$12,999）';
+        btnB.className = 'w-full py-3 rounded-xl text-sm font-bold border border-white/25 bg-white/5 text-white hover:border-[#C8A96A] hover:text-[#DFC58B] transition-colors';
+        btnB.textContent = '改選方案 B（HK$10,999）';
+        thA.className = 'py-4 px-5 text-sm font-bold text-[#DFC58B] bg-[#C8A96A]/15 w-[37.5%]';
+        thB.className = 'py-4 px-5 text-sm font-bold text-white w-[37.5%]';
+      } else {
+        checkB.className = 'w-7 h-7 rounded-full bg-[#C8A96A] text-[#0A0A0A] flex items-center justify-center shrink-0';
+        checkA.className = 'w-7 h-7 rounded-full border border-white/30 text-transparent flex items-center justify-center shrink-0';
+        btnB.className = 'w-full py-3 rounded-xl text-sm font-bold gold-btn';
+        btnB.textContent = '已選擇方案 B（HK$10,999）';
+        btnA.className = 'w-full py-3 rounded-xl text-sm font-bold border border-white/25 bg-white/5 text-white hover:border-[#C8A96A] hover:text-[#DFC58B] transition-colors';
+        btnA.textContent = '改選方案 A（HK$12,999）';
+        thB.className = 'py-4 px-5 text-sm font-bold text-[#DFC58B] bg-[#C8A96A]/15 w-[37.5%]';
+        thA.className = 'py-4 px-5 text-sm font-bold text-white w-[37.5%]';
+      }
+
+      const meta = planMeta[state.selectedPlan];
+      document.getElementById('stickyPlanName').textContent = `已選：${meta.code}｜${meta.name}`;
+      document.getElementById('stickyPrice').textContent = meta.price;
+      document.getElementById('stickySub').textContent = meta.sub;
+      document.getElementById('previewBadge').textContent = `已選：${meta.code}`;
+      document.getElementById('whatsappPreview').textContent = buildWhatsappMessage();
+      const href = 'https://wa.me/85295885226?text=' + encodeURIComponent(buildWhatsappMessage());
+      ['waBtn','stickyWa'].forEach((id) => { document.getElementById(id).href = href; });
+      document.getElementById('topWa').href = 'https://wa.me/85295885226?text=' + encodeURIComponent('你好，我想查詢 Tesla Model 3 Highland 改色方案');
+    }
+
+    function selectPlan(plan) {
+      state.selectedPlan = plan;
+      renderPlanSelection();
+    }
+
+    function init() {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      document.querySelectorAll('[data-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.getAttribute('data-tab');
+          renderDiagnosis();
+        });
+      });
+
+      document.getElementById('cardPlanA').addEventListener('click', () => selectPlan('A'));
+      document.getElementById('cardPlanB').addEventListener('click', () => selectPlan('B'));
+
+      document.getElementById('optOldPpf').addEventListener('change', (e) => {
+        state.options.oldPpf = e.target.checked;
+        renderPlanSelection();
+      });
+      document.getElementById('optCoating').addEventListener('change', (e) => {
+        state.options.coating = e.target.checked;
+        renderPlanSelection();
+      });
+      document.getElementById('optSwatch').addEventListener('change', (e) => {
+        state.options.swatch = e.target.checked;
+        renderPlanSelection();
+      });
+
+      
+      
+
+      
+      
+
+      renderDiagnosis();
+      renderPlanSelection();
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
