@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porsche Taycan 轉色方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #08080A;
+      --bg-surface: #121216;
+      --bg-elevated: #18181E;
+      --gold-primary: #C8A96A;
+      --gold-light: #E6CD95;
+      --gold-border: rgba(200, 169, 106, 0.28);
+      --gold-glow: rgba(200, 169, 106, 0.14);
+      --text-primary: #FFFFFF;
+      --text-secondary: #E4E4E8;
+      --text-muted: #B8B8C2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-obsidian);
+      color: var(--text-primary);
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(200, 169, 106, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 85% 18%, rgba(102, 51, 153, 0.12) 0%, transparent 42%);
+      min-height: 100vh;
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F0DDB0 0%, #C8A96A 55%, #A68443 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #E2C587 0%, #C8A96A 55%, #B18E4B 100%);
+      color: #0A0A0A;
+      font-weight: 700;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    }
+
+    .gold-btn:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 8px 24px rgba(200, 169, 106, 0.28);
+      transform: translateY(-1px);
+    }
+
+    .surface-card {
+      background-color: var(--bg-surface);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .plan-card {
+      background-color: var(--bg-surface);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: all 0.22s ease;
+      cursor: pointer;
+    }
+
+    .plan-card:hover {
+      border-color: rgba(200, 169, 106, 0.55);
+    }
+
+    .plan-card.active {
+      background: linear-gradient(180deg, rgba(200, 169, 106, 0.11) 0%, #141419 42%);
+      border-color: #C8A96A;
+      box-shadow: 0 0 0 1px rgba(200, 169, 106, 0.45), 0 16px 38px rgba(0, 0, 0, 0.45);
+    }
+
+    .swatch-sky {
+      background: linear-gradient(135deg, #B5D4EA 0%, #86B3D1 55%, #6594B8 100%);
+    }
+
+    .swatch-purple {
+      background: linear-gradient(135deg, #7A44D9 0%, #4E22A8 50%, #2B1063 100%);
+    }
+
+    .addon-chip {
+      background-color: #17171D;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #F5F5F7;
+      transition: all 0.18s ease;
+      cursor: pointer;
+    }
+
+    .addon-chip.selected {
+      background-color: rgba(200, 169, 106, 0.16);
+      border-color: #C8A96A;
+      color: #FFFFFF;
+    }
+
+    @media print {
+      body {
+        background: #08080A !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="pb-16">
+  <!-- Top Bar -->
+  <header class="border-b border-white/10 bg-[#0B0B0E]/90 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg border border-[#C8A96A]/60 bg-[#141418] flex items-center justify-center">
+          <span class="text-xs font-bold tracking-widest text-[#E6CD95]">AIO</span>
+        </div>
+        <div>
+          <div class="text-sm sm:text-base font-semibold tracking-[0.18em] text-white">ALL IN ONE</div>
+          <div class="text-[11px] tracking-wider text-[#D1D1D6]">汽車保護 · 改色 · 首席顧問</div>
+        </div>
+      </div>
+      <div class="text-right">
+        <div class="text-[11px] uppercase tracking-widest text-[#E6CD95] font-medium">首席顧問方案</div>
+        <div class="text-xs text-[#D1D1D6]">2026.11.30</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-10 space-y-10">
+    <!-- Hero & Client Vehicle Dossier -->
+    <section class="surface-card rounded-2xl border-[#C8A96A]/30 relative overflow-hidden">
+      <!-- Vehicle Visual Showcase -->
+      <div class="relative w-full aspect-[16/9] sm:aspect-[21/9] bg-[#0B0B0E] overflow-hidden border-b border-[#C8A96A]/25">
+        <img src="images/porsche-taycan-2021-purple-gloss-colour-wrap.jpg" alt="2021 Porsche Taycan 亮面深紫轉色效果參考" class="w-full h-full object-cover object-center max-w-full" />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#121216] via-[#121216]/20 to-transparent"></div>
+        <div class="absolute top-3 left-3 sm:top-4 sm:left-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#08080A]/80 backdrop-blur-md border border-[#C8A96A]/50 text-[#F0DDB0] text-[11px] sm:text-xs font-medium tracking-wide">
+          <span>效果參考圖</span>
+          <span class="text-[#C8A96A]">•</span>
+          <span>2021 Porsche Taycan 亮面深紫</span>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C8A96A]/15 border border-[#C8A96A]/40 text-[#F0DDB0] text-xs font-medium tracking-wide">
+            <span>All In One ｜ 轉色方案</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-snug">
+            2021 Porsche Taycan <span class="gold-gradient-text">全車轉色方案建議</span>
+          </h1>
+          <p class="text-sm sm:text-base text-[#E4E4E8] max-w-2xl leading-relaxed">
+            根據你提供的半開放式停車場環境、假日高速行車習慣、日常人工抹車頻率，以及預計 1 至 1.5 年後再換色的規劃，為你度身對比兩個淨外全車轉色方案。
+          </p>
+        </div>
+
+        <!-- Color Transition Swatch -->
+        <div class="shrink-0 bg-[#0D0D11] border border-white/10 rounded-xl p-4 min-w-[235px]">
+          <div class="text-[11px] uppercase tracking-widest text-[#E6CD95] mb-3 font-medium">色系轉換設定</div>
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-full swatch-sky border border-white/30 shadow-inner shrink-0"></span>
+              <div>
+                <div class="text-[11px] text-[#B8B8C2]">原車色</div>
+                <div class="text-xs font-semibold text-white">Metallic Sky Blue</div>
+              </div>
+            </div>
+            <span class="text-[#C8A96A] text-sm font-bold">→</span>
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-full swatch-purple border border-[#C8A96A]/60 shadow-inner shrink-0"></span>
+              <div>
+                <div class="text-[11px] text-[#B8B8C2]">目標色</div>
+                <div class="text-xs font-semibold text-white">亮面深紫</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] text-[#D1D1D6]">
+            * 最終色調以實物色版對色為準（Taycan Turbo GT 紫色風格）
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Profile Metrics -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 pt-6 border-t border-white/10">
+        <div class="bg-[#0D0D11] rounded-xl p-3.5 border border-white/5">
+          <div class="text-[11px] text-[#B8B8C2] mb-1">施工範圍</div>
+          <div class="text-sm font-semibold text-white">淨外全車施工</div>
+        </div>
+        <div class="bg-[#0D0D11] rounded-xl p-3.5 border border-white/5">
+          <div class="text-[11px] text-[#B8B8C2] mb-1">預計換色週期</div>
+          <div class="text-sm font-semibold text-[#F0DDB0]">1 至 1.5 年（短期）</div>
+        </div>
+        <div class="bg-[#0D0D11] rounded-xl p-3.5 border border-white/5">
+          <div class="text-[11px] text-[#B8B8C2] mb-1">主要停泊環境</div>
+          <div class="text-sm font-semibold text-white">半開放式停車場</div>
+        </div>
+        <div class="bg-[#0D0D11] rounded-xl p-3.5 border border-white/5">
+          <div class="text-[11px] text-[#B8B8C2] mb-1">日常打理頻率</div>
+          <div class="text-sm font-semibold text-white">抹車 2–3 次/月</div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Pain Point Diagnosis -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8A96A]">01 / DIAGNOSIS</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">你嘅用車情況同擔心位</h2>
+        </div>
+        <span class="text-xs text-[#D1D1D6]">按你嘅用車習慣分析</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="surface-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold tracking-wider text-[#E6CD95]">擔心位 01｜高頻人工抹車</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#C8A96A]/15 text-[#F0DDB0] border border-[#C8A96A]/30">重點</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">亮面深紫色容易出現太陽紋</h3>
+          <p class="text-sm text-[#D1D1D6] leading-relaxed">
+            每月 2–3 次人工抹車、每 2–3 個月才到洗車屋深層沖洗一次，車身微塵在擦拭時容易刮花亮面深紫膜面，直接拉低紫色最講求的鏡面折射光澤。
+          </p>
+        </div>
+
+        <div class="surface-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold tracking-wider text-[#E6CD95]">擔心位 02｜半開放式停車場</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-white border border-white/15">抗水漬需求</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">潮濕水氣與雨後水印殘留風險</h3>
+          <p class="text-sm text-[#D1D1D6] leading-relaxed">
+            雖然以室內為主，但半開放結構仍會接觸濕氣、飄雨及微塵；深色亮面車身若未能及時清潔，容易形成顯眼水漬印。
+          </p>
+        </div>
+
+        <div class="surface-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold tracking-wider text-[#E6CD95]">擔心位 03｜假日多行高速公路</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-white border border-white/15">色差較大</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">淺藍底漆 × 深紫面色的高速石仔反差</h3>
+          <p class="text-sm text-[#D1D1D6] leading-relaxed">
+            高速行車容易遇到飛石打花；由於原車為淺天藍色，若膜面被打穿露出底漆，在深紫色車身上會相當顯眼，收邊及膜層韌性尤為關鍵。
+          </p>
+        </div>
+
+        <div class="surface-card rounded-xl p-5 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold tracking-wider text-[#E6CD95]">擔心位 04｜1 至 1.5 年短期換色</span>
+            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#C8A96A]/15 text-[#F0DDB0] border border-[#C8A96A]/30">原漆保護</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">性價比與日後撕膜</h3>
+          <p class="text-sm text-[#D1D1D6] leading-relaxed">
+            計劃一年半載再次轉色，毋須過度投入超長保養期預算；重點係膠水穩定、日後撕膜安全，盡量保留 2021 年原廠 Metallic Sky Blue 車漆。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Tiered Quotation Proposals -->
+    <section class="space-y-5">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8A96A]">02 / QUOTATION PLANS</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">專屬分層報價方案（淨外全車）</h2>
+        </div>
+        <span class="text-xs text-[#E6CD95]">點擊方案卡片切換選擇</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Plan A -->
+        <article id="card-planA" class="plan-card active rounded-2xl p-6 flex flex-col justify-between relative" data-plan="planA" tabindex="0" role="button" aria-pressed="true">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-[#C8A96A] text-[#0A0A0A] text-xs font-bold tracking-wide">
+                PLAN A｜首席顧問推薦
+              </span>
+              <span id="badge-planA" class="text-xs font-semibold text-[#F0DDB0]">已選擇 ✓</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white">進階抗污亮面改色方案</h3>
+            <p class="text-sm text-[#D1D1D6] mt-1.5">
+              針對半開放停車場水印＋每月 2–3 次人工抹車微花設計，保持亮面深紫高折射光澤。
+            </p>
+
+            <div class="mt-5 pb-5 border-b border-white/10 flex items-baseline gap-2">
+              <span class="text-sm font-medium text-[#E6CD95]">HK$</span>
+              <span class="text-4xl font-bold tracking-tight text-white">14,999</span>
+              <span class="text-xs text-[#B8B8C2]">／淨外全車施工</span>
+            </div>
+
+            <ul class="mt-5 space-y-3 text-sm text-[#F5F5F7]">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>高光鏡面級改色膜</strong>：減少橘皮紋，忠實呈現 Taycan Turbo GT 亮面深紫深邃質感</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>強化抗污抗水漬保護層</strong>：應對半開放停車場潮濕水氣，減少水印殘留</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>減摩防微花表層</strong>：日常清水人工抹車更順滑，減低深色膜面太陽紋</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>淺轉深精細收邊＋穩定膠水</strong>：門縫細緻包邊，1 至 1.5 年後撕膜、保護原廠漆</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="text-xs text-[#E6CD95] font-medium">適合對象：希望深紫長期保持高光鏡面感、日常抹車打理更省心</div>
+          </div>
+        </article>
+
+        <!-- Plan B -->
+        <article id="card-planB" class="plan-card rounded-2xl p-6 flex flex-col justify-between relative" data-plan="planB" tabindex="0" role="button" aria-pressed="false">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-white/10 text-white border border-white/20 text-xs font-semibold tracking-wide">
+                PLAN B｜高性價比短期換色
+              </span>
+              <span id="badge-planB" class="text-xs font-medium text-[#B8B8C2]">點擊選擇</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-white">高光 PET 鏡面改色方案</h3>
+            <p class="text-sm text-[#D1D1D6] mt-1.5">
+              專為預計 1 至 1.5 年再次轉色的車主而設，以更靈活預算實現高光亮面紫視覺升級。
+            </p>
+
+            <div class="mt-5 pb-5 border-b border-white/10 flex items-baseline gap-2">
+              <span class="text-sm font-medium text-[#E6CD95]">HK$</span>
+              <span class="text-4xl font-bold tracking-tight text-white">12,999</span>
+              <span class="text-xs text-[#B8B8C2]">／淨外全車施工</span>
+            </div>
+
+            <ul class="mt-5 space-y-3 text-sm text-[#F5F5F7]">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>高光 PET 底紙改色膜</strong>：有效減少橘皮紋，還原 Taycan 亮面紫色視覺張力</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>穩定可移膠水配方</strong>：貼合 1 至 1.5 年換色週期，日後拆膜較順暢</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>全車淨外精細收邊</strong>：針對淺天藍轉深紫加強邊位包覆，減少接縫露底</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#C8A96A] font-bold mt-0.5">✦</span>
+                <span><strong>專屬日常打理指引</strong>：配合清水輕抹清潔，維持亮面色澤與潔淨度</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="text-xs text-[#D1D1D6] font-medium">適合對象：預算靈活優先、確定一年半載內會再轉換其他顏色</div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="surface-card rounded-2xl overflow-hidden">
+        <div class="px-5 py-4 border-b border-white/10 flex items-center justify-between">
+          <h3 class="text-sm font-semibold text-white tracking-wide">方案核心表現一覽</h3>
+          <span class="text-xs text-[#E6CD95]">價差 HK$2,000 主要用於抗水漬及抗抹車微花保護</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-[#0D0D11] text-[#E6CD95] border-b border-white/10">
+                <th class="py-3.5 px-5 font-semibold">評估項目</th>
+                <th class="py-3.5 px-5 font-semibold">Plan A（HK$14,999）</th>
+                <th class="py-3.5 px-5 font-semibold">Plan B（HK$12,999）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-white/10 text-[#F5F5F7]">
+              <tr>
+                <td class="py-3.5 px-5 text-[#D1D1D6] font-medium">亮面紫光澤與橘皮控制</td>
+                <td class="py-3.5 px-5 font-medium text-white">高光鏡面級（折射更深邃）</td>
+                <td class="py-3.5 px-5">高光 PET 鏡面級</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-[#D1D1D6] font-medium">半開放停車場抗水漬</td>
+                <td class="py-3.5 px-5 font-medium text-[#F0DDB0]">強化抗污疏水層（易打理）</td>
+                <td class="py-3.5 px-5">標準膜面（雨後需適時清潔）</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-[#D1D1D6] font-medium">每月 2–3 次人工抹車耐花度</td>
+                <td class="py-3.5 px-5 font-medium text-[#F0DDB0]">抗微花表現更佳，減低太陽紋</td>
+                <td class="py-3.5 px-5">標準表現（建議清水輕抹）</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-[#D1D1D6] font-medium">1–1.5 年後撕膜安全性</td>
+                <td class="py-3.5 px-5">按標準工序撕膜、保護原漆</td>
+                <td class="py-3.5 px-5">按標準工序撕膜、保護原漆</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-[#D1D1D6] font-medium">施工範圍</td>
+                <td class="py-3.5 px-5">淨外全車（可另報門邊內櫳）</td>
+                <td class="py-3.5 px-5">淨外全車（可另報門邊內櫳）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Privileges & Additional Options -->
+    <section class="surface-card rounded-2xl p-6 sm:p-7 border-[#C8A96A]/25 space-y-5">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8A96A]">03 / PRIVILEGES &amp; OPTIONS</span>
+        <h2 class="text-xl font-bold text-white mt-1">專屬預約安排及可選需求</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-[#0D0D11] rounded-xl p-4 border border-white/10 space-y-1.5">
+          <div class="text-xs font-semibold text-[#E6CD95]">01｜實物色版對色</div>
+          <div class="text-sm font-semibold text-white">預約對照 Purple Sky Metallic</div>
+          <p class="text-xs text-[#D1D1D6] leading-relaxed">
+            以實物色版及自然光線作準，確認最貼近你心水的 Taycan 亮面紫色號後才落實施工。
+          </p>
+        </div>
+
+        <div class="bg-[#0D0D11] rounded-xl p-4 border border-white/10 space-y-1.5">
+          <div class="text-xs font-semibold text-[#E6CD95]">02｜品質把關</div>
+          <div class="text-sm font-semibold text-white">淺轉深門縫收邊檢驗</div>
+          <p class="text-xs text-[#D1D1D6] leading-relaxed">
+            由元朗自營中心團隊把關，針對淺天藍轉深紫加強邊位細節與交車覆檢。
+          </p>
+        </div>
+
+        <div class="bg-[#0D0D11] rounded-xl p-4 border border-white/10 space-y-1.5">
+          <div class="text-xs font-semibold text-[#E6CD95]">03｜彈性升級選項</div>
+          <div class="text-sm font-semibold text-white">門邊內櫳／局部防護加配</div>
+          <p class="text-xs text-[#D1D1D6] leading-relaxed">
+            如希望連門邊內櫳一併包色（消除開門見淺藍反差），或想加配車頭防石仔保護，可即時補充報價。
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Optional Toggles -->
+      <div class="pt-3 border-t border-white/10 space-y-3 no-print">
+        <div class="text-xs font-medium text-[#E4E4E8]">勾選你想一併了解嘅項目（會加入下方 WhatsApp 訊息）：</div>
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" class="addon-chip selected px-3.5 py-2 rounded-xl text-xs font-medium" data-addon="swatch" aria-pressed="true">
+            ✓ 預約睇實物色版（Purple Sky Metallic）
+          </button>
+          <button type="button" class="addon-chip px-3.5 py-2 rounded-xl text-xs font-medium" data-addon="interior" aria-pressed="false">
+            + 想同時查詢「連門邊／內櫳包色」差價
+          </button>
+          <button type="button" class="addon-chip px-3.5 py-2 rounded-xl text-xs font-medium" data-addon="frontppf" aria-pressed="false">
+            + 想了解車頭高速防石仔加強方案
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Interactive Confirmation & Copy Bar -->
+    <section class="surface-card rounded-2xl p-6 border-[#C8A96A]/45 bg-gradient-to-br from-[#16151B] to-[#0E0E12] space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="text-xs uppercase tracking-widest text-[#E6CD95] font-semibold">你的當前選擇</div>
+          <div id="summary-title" class="text-lg sm:text-xl font-bold text-white mt-1">Plan A｜進階抗污亮面改色方案</div>
+          <div id="summary-sub" class="text-xs text-[#D1D1D6] mt-1">淨外全車施工・已附帶：預約睇實物色版</div>
+        </div>
+        <div class="text-left sm:text-right">
+          <div class="text-xs text-[#B8B8C2]">預算參考</div>
+          <div id="summary-price" class="text-3xl font-bold gold-gradient-text">HK$14,999</div>
+        </div>
+      </div>
+
+      <!-- Live Reply Preview -->
+      <div class="bg-[#09090C] border border-white/10 rounded-xl p-4">
+        <div class="text-[11px] text-[#E6CD95] font-medium mb-2">WhatsApp 預約內容預覽</div>
+        <p id="reply-preview" class="text-xs sm:text-sm text-[#F5F5F7] leading-relaxed whitespace-pre-line"></p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 no-print">
+        <a id="btn-wa" href="#" target="_blank" rel="noopener" class="gold-btn flex-1 py-3.5 px-5 rounded-xl text-sm tracking-wide flex items-center justify-center gap-2" style="text-decoration:none"><span>💬 WhatsApp 預約此方案</span></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-4 pb-6 border-t border-white/10 text-center space-y-1.5">
+      <div class="text-xs font-semibold tracking-[0.18em] text-[#E6CD95]">ALL IN ONE CONSULTANT LIMITED</div>
+      <div class="text-xs text-[#D1D1D6]">WhatsApp：<a href="https://wa.me/85295885226" target="_blank" rel="noopener" style="color:#E6CD95">9588 5226</a></div>
+      <div class="text-xs text-[#D1D1D6]">元朗自營中心：元朗錦田永隆圍 173B｜另設北角及新蒲崗合作施工點</div>
+      <div class="text-[11px] text-[#B8B8C2]">此建議書為 Jane 嘅 2021 Porsche Taycan 擬定，最終顏色及施工細節以實物色版及現場檢車確認為準。</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const PLANS = {
+        planA: {
+          name: 'Plan A｜進階抗污亮面改色方案',
+          shortName: 'Plan A（進階抗污亮面方案）',
+          price: 'HK$14,999'
+        },
+        planB: {
+          name: 'Plan B｜高光 PET 鏡面改色方案',
+          shortName: 'Plan B（高性價比短期換色方案）',
+          price: 'HK$12,999'
+        }
+      };
+
+      const ADDON_LABELS = {
+        swatch: '預約睇 Purple Sky Metallic 實物色版',
+        interior: '查詢連門邊／內櫳包色差價',
+        frontppf: '了解車頭高速防石仔加強方案'
+      };
+
+      const state = {
+        selectedPlan: 'planA',
+        addons: {
+          swatch: true,
+          interior: false,
+          frontppf: false
+        }
+      };
+
+      const cardA = document.getElementById('card-planA');
+      const cardB = document.getElementById('card-planB');
+      const badgeA = document.getElementById('badge-planA');
+      const badgeB = document.getElementById('badge-planB');
+      const summaryTitle = document.getElementById('summary-title');
+      const summarySub = document.getElementById('summary-sub');
+      const summaryPrice = document.getElementById('summary-price');
+      const replyPreview = document.getElementById('reply-preview');
+      
+      const addonButtons = document.querySelectorAll('.addon-chip');
+
+      function getSelectedAddonList() {
+        return Object.keys(state.addons)
+          .filter((key) => state.addons[key])
+          .map((key) => ADDON_LABELS[key]);
+      }
+
+      function render() {
+        const isA = state.selectedPlan === 'planA';
+        cardA.classList.toggle('active', isA);
+        cardB.classList.toggle('active', !isA);
+        cardA.setAttribute('aria-pressed', String(isA));
+        cardB.setAttribute('aria-pressed', String(!isA));
+
+        badgeA.textContent = isA ? '已選擇 ✓' : '點擊選擇';
+        badgeA.className = isA ? 'text-xs font-semibold text-[#F0DDB0]' : 'text-xs font-medium text-[#B8B8C2]';
+        badgeB.textContent = !isA ? '已選擇 ✓' : '點擊選擇';
+        badgeB.className = !isA ? 'text-xs font-semibold text-[#F0DDB0]' : 'text-xs font-medium text-[#B8B8C2]';
+
+        const plan = PLANS[state.selectedPlan];
+        const activeAddons = getSelectedAddonList();
+
+        summaryTitle.textContent = plan.name;
+        summaryPrice.textContent = plan.price;
+        summarySub.textContent = activeAddons.length > 0
+          ? '淨外全車施工・已附帶：' + activeAddons.join('、')
+          : '淨外全車施工（2021 Porsche Taycan）';
+
+        let msg = '你好，我睇完 2021 Porsche Taycan 轉色報價單，想預約 ' + plan.shortName + '（' + plan.price + '，淨外全車）。';
+        if (activeAddons.length > 0) {
+          msg += '\n另外想一併跟進：' + activeAddons.join('；') + '。';
+        }
+        replyPreview.textContent = msg;
+        document.getElementById('btn-wa').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(msg);
+
+        addonButtons.forEach((btn) => {
+          const key = btn.getAttribute('data-addon');
+          const selected = Boolean(state.addons[key]);
+          btn.classList.toggle('selected', selected);
+          btn.setAttribute('aria-pressed', String(selected));
+          if (key === 'swatch') {
+            btn.textContent = (selected ? '✓ ' : '+ ') + '預約睇實物色版（Purple Sky Metallic）';
+          } else if (key === 'interior') {
+            btn.textContent = (selected ? '✓ ' : '+ ') + '想同時查詢「連門邊／內櫳包色」差價';
+          } else if (key === 'frontppf') {
+            btn.textContent = (selected ? '✓ ' : '+ ') + '想了解車頭高速防石仔加強方案';
+          }
+        });
+      }
+
+      
+      function selectPlan(planId) {
+        if (PLANS[planId]) {
+          state.selectedPlan = planId;
+          render();
+        }
+      }
+
+      [cardA, cardB].forEach((card) => {
+        card.addEventListener('click', () => selectPlan(card.getAttribute('data-plan')));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectPlan(card.getAttribute('data-plan'));
+          }
+        });
+      });
+
+      addonButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-addon');
+          state.addons[key] = !state.addons[key];
+          render();
+        });
+      });
+
+            render();
+    })();
+  </script>
+</body>
+</html>
