@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW 520i 隔熱膜方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg-primary: #0A0A0A;
+      --bg-card: #141416;
+      --bg-card-hover: #1B1B1F;
+      --border-subtle: rgba(200, 169, 106, 0.25);
+      --border-strong: #C8A96A;
+      --gold: #C8A96A;
+      --gold-light: #E5C98D;
+      --text-primary: #FFFFFF;
+      --text-secondary: #E4E4E7;
+      --text-muted: #B4B4BC;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a {
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a:hover { color: #FFFFFF; }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px 64px;
+    }
+    /* Header */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .doc-meta {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+    /* Hero */
+    .hero {
+      margin-top: 28px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+    .hero-img-wrap {
+      position: relative;
+      min-height: 280px;
+      background: #000;
+    }
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: rgba(10, 10, 10, 0.85);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.8px;
+    }
+    .hero-content {
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .eyebrow {
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .hero-content h1 {
+      font-size: 1.75rem;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      color: var(--text-primary);
+    }
+    .hero-sub {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+    .spec-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      background: rgba(200, 169, 106, 0.12);
+      border: 1px solid rgba(200, 169, 106, 0.35);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      padding: 5px 12px;
+      border-radius: 8px;
+    }
+    /* Section */
+    .section {
+      margin-top: 44px;
+    }
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 22px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+    .section-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+    /* Pain points grid */
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 720px) {
+      .pain-grid { grid-template-columns: 1fr; }
+    }
+    .pain-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .pain-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #0A0A0A;
+      background: var(--gold);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .pain-card h3 {
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+    .pain-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+    /* Plans */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 760px) {
+      .plans-grid { grid-template-columns: 1fr; }
+    }
+    .plan-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 26px 24px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease, background 0.2s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .plan-card:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+    .plan-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold), 0 12px 30px rgba(200, 169, 106, 0.14);
+    }
+    .plan-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      width: fit-content;
+    }
+    .badge-rec {
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+    .badge-std {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--text-primary);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .plan-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .plan-price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin: 10px 0 16px;
+    }
+    .plan-price span {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+    .plan-features {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+    .plan-features li {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      display: flex;
+      gap: 8px;
+    }
+    .plan-features li:last-child { border-bottom: none; }
+    .check { color: var(--gold); font-weight: 700; }
+    .select-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold-light);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .plan-card.active .select-btn {
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 580px;
+    }
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.92rem;
+    }
+    th {
+      background: rgba(200, 169, 106, 0.12);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+    td { color: var(--text-secondary); }
+    tr:last-child td { border-bottom: none; }
+    /* Summary & Rebate Box */
+    .summary-box {
+      background: var(--bg-card);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 26px 24px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 760px) {
+      .summary-grid { grid-template-columns: 1fr; }
+    }
+    .workshop-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .workshop-opt {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.02);
+      cursor: pointer;
+    }
+    .workshop-opt.active {
+      border-color: var(--gold);
+      background: rgba(200, 169, 106, 0.1);
+    }
+    .workshop-opt input {
+      margin-top: 4px;
+      accent-color: var(--gold);
+    }
+    .rebate-row {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(200, 169, 106, 0.08);
+      border: 1px dashed var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .total-panel {
+      background: #0F0F11;
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .total-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .total-final {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 14px;
+      margin-top: 6px;
+    }
+    .total-final .label {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .total-final .amount {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+    .cta-btn {
+      margin-top: 18px;
+      width: 100%;
+      padding: 14px 18px;
+      background: var(--gold);
+      color: #0A0A0A;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .cta-btn:hover { background: var(--gold-light); }
+    .copy-feedback {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--gold-light);
+      min-height: 20px;
+      text-align: center;
+    }
+    .footer-note {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">All In One Consultant Limited</div>
+      <div class="doc-meta">2026.12.01</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-img-wrap">
+        <img src="images/bmw-520i-2018-white-3m-window-tint.jpg" alt="2018 BMW 520i 白色房車" />
+        <span class="hero-badge">2018 BMW 520i · 白色房車</span>
+      </div>
+      <div class="hero-content">
+        <div class="eyebrow">All In One ｜ 隔熱膜方案</div>
+        <h1>2018 BMW 520i<br>全車玻璃隔熱膜專屬方案</h1>
+        <p class="hero-sub">
+          根據你嘅日常用車場景與駕駛習慣度身建議，重點兼顧<strong>戴眼鏡夜間抗眩光清晰度</strong>、<strong>每年驗車透光率</strong>及<strong>易通行 HKeToll 訊號</strong>。
+        </p>
+        <div class="spec-pills">
+          <span class="pill">室內泊車為主</span>
+          <span class="pill">有戴眼鏡揸車</span>
+          <span class="pill">唔洗黑・合規優先</span>
+          <span class="pill">每年需驗車</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">你嘅用車習慣同擔心位</h2>
+      <p class="section-desc">針對你嘅實際駕駛環境，揀膜時要留意以下 4 個位：</p>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <span class="pain-tag">擔心位 1｜戴眼鏡駕駛</span>
+          <h3>夜間眩光與「散光重影」風險</h3>
+          <p>戴眼鏡駕駛者對車內反光好敏感。一般隔熱膜若內反光率過高，夜間會出現類似「層網」或儀錶板倒影，影響視線安全。選用<strong>低內反光</strong>嘅光學膜可保持視野通透。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-tag">擔心位 2｜每年驗車</span>
+          <h3>香港運輸署法定 VLT 透光率要求</h3>
+          <p>2018 年車每年均須驗車。按<a href="https://www.td.gov.hk/filemanager/tc/content_4808/item1.4.pdf" target="_blank" rel="noopener">香港運輸署第374A章第28條</a>規定，前擋及前座兩側車窗總透光率須達 <strong>70%</strong> 或以上，後座及尾擋須達 <strong>44%</strong> 或以上。施工前會以儀器實測原廠玻璃透光度。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-tag">擔心位 3｜室內泊車</span>
+          <h3>雨後玻璃水漬與水印殘留</h3>
+          <p>雖然主要停泊室內停車場，但落雨行車後若未及時抹乾雨水，水漬仍會附著玻璃形成水印，影響透視清晰度。配合高光學膜面與定期清潔可減少視線模糊。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-tag">擔心位 4｜隧道與導航</span>
+          <h3>避免金屬塗層阻擋 HKeToll 訊號</h3>
+          <p>傳統金屬反光膜有機會干擾香港隧道易通行（HKeToll）及手機 GPS 感應。推薦方案均採用非金屬結構，一般不影響電子標籤訊號。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">專屬分級報價方案（點擊選擇方案）</h2>
+      <p class="section-desc">以下報價覆蓋全車前擋、四門側窗及後擋風玻璃，並包含專業無塵施工。</p>
+      <div class="plans-grid">
+        <div class="plan-card active" id="card-A" onclick="selectPlan('A')">
+          <div>
+            <span class="plan-badge badge-rec">首席顧問推薦｜戴眼鏡駕駛</span>
+            <div class="plan-name">Plan A：3M 多層光學隔熱膜</div>
+            <div class="plan-price">HK$3,499 <span>/ 全車連安裝</span></div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span><span><strong>低內反光</strong>：減少車內倒影，夜晚戴眼鏡依然清晰</span></li>
+              <li><span class="check">✓</span><span><strong>多層光學膜隔熱</strong>：有效阻隔熱能</span></li>
+              <li><span class="check">✓</span><span><strong>高透光配置</strong>：清澈唔黑，配合原廠玻璃實測，按驗車標準配置</span></li>
+              <li><span class="check">✓</span><span><strong>紫外線阻隔</strong>：保護車廂皮革，減少紫外線傷害</span></li>
+              <li><span class="check">✓</span><span><strong>非金屬結構</strong>：一般不影響易通行 HKeToll 及 GPS 訊號</span></li>
+            </ul>
+          </div>
+          <button type="button" class="select-btn" id="btn-A">已選擇 Plan A</button>
+        </div>
+
+        <div class="plan-card" id="card-B" onclick="selectPlan('B')">
+          <div>
+            <span class="plan-badge badge-std">實用入門｜合規基本隔熱</span>
+            <div class="plan-name">Plan B：全車隔熱貼核心服務</div>
+            <div class="plan-price">HK$2,499 <span>/ 全車連安裝</span></div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span><span><strong>全車玻璃覆蓋</strong>：包左右門窗、前擋風玻璃及車尾箱玻璃</span></li>
+              <li><span class="check">✓</span><span><strong>合規淺色透光配置</strong>：兼顧日常駕駛視線及每年驗車透光度要求</span></li>
+              <li><span class="check">✓</span><span><strong>日常隔熱防曬</strong>：減輕冷氣負荷，保護 2018 年車內飾老化</span></li>
+              <li><span class="check">✓</span><span><strong>非金屬材質選擇</strong>：維持車內無線訊號及導航接收穩定</span></li>
+            </ul>
+          </div>
+          <button type="button" class="select-btn" id="btn-B">選擇 Plan B</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">核心規格橫向對比</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>比較項目</th>
+              <th>Plan A：3M 多層光學膜（推薦）</th>
+              <th>Plan B：全車隔熱貼核心服務</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>參考價格</td>
+              <td><strong>HK$3,499</strong></td>
+              <td><strong>HK$2,499</strong></td>
+            </tr>
+            <tr>
+              <td>透光配置</td>
+              <td>高透光清晰</td>
+              <td>按合規淺色配置</td>
+            </tr>
+            <tr>
+              <td>隔熱表現</td>
+              <td>多層光學膜隔熱</td>
+              <td>日常隔熱</td>
+            </tr>
+            <tr>
+              <td>內反光（夜間眩光）</td>
+              <td><strong>低內反光，適合戴眼鏡</strong></td>
+              <td>標準合規表現</td>
+            </tr>
+            <tr>
+              <td>紫外線阻隔</td>
+              <td>有效阻隔</td>
+              <td>基礎 UV 防護</td>
+            </tr>
+            <tr>
+              <td>易通行 HKeToll / GPS</td>
+              <td>非金屬，一般不影響訊號</td>
+              <td>非金屬合規配置</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">施工地點選擇與方案確認</h2>
+      <div class="summary-box">
+        <div class="summary-grid">
+          <div>
+            <strong style="color: var(--gold-light); font-size: 0.98rem;">1. 選擇預約施工地點：</strong>
+            <div class="workshop-list">
+              <label class="workshop-opt active" onclick="selectWorkshop(this, '元朗錦田永隆圍 173B（自營中心）')">
+                <input type="radio" name="workshop" checked />
+                <div>
+                  <div style="font-weight:700; color:#fff;">元朗錦田永隆圍 173B（自營中心）</div>
+                  <div style="font-size:0.84rem; color:var(--text-secondary);">無塵施工車間 · 配備透光率實測儀器</div>
+                </div>
+              </label>
+              <label class="workshop-opt" onclick="selectWorkshop(this, '北角合作施工點')">
+                <input type="radio" name="workshop" />
+                <div>
+                  <div style="font-weight:700; color:#fff;">北角（合作施工點）</div>
+                  <div style="font-size:0.84rem; color:var(--text-secondary);">港島區車主方便交收 · 敬請提前預約檔期</div>
+                </div>
+              </label>
+              <label class="workshop-opt" onclick="selectWorkshop(this, '新蒲崗合作施工點')">
+                <input type="radio" name="workshop" />
+                <div>
+                  <div style="font-weight:700; color:#fff;">新蒲崗（合作施工點）</div>
+                  <div style="font-size:0.84rem; color:var(--text-secondary);">九龍東區交收點 · 敬請提前預約檔期</div>
+                </div>
+              </label>
+            </div>
+
+            <div class="rebate-row">
+              <label style="display:flex; align-items:center; gap:10px; cursor:pointer; font-size:0.9rem; color:var(--text-secondary);">
+                <input type="checkbox" id="rebateCheck" onchange="updateSummary()" style="accent-color: var(--gold); width:16px; height:16px;" />
+                <span>預約禮遇：<strong>確認檔期即減 HK$200 現金回贈</strong></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="total-panel">
+            <div style="font-weight:700; color:var(--gold-light); margin-bottom:10px;">方案預算摘要</div>
+            <div class="total-line">
+              <span>已選方案</span>
+              <span id="sum-plan" style="color:#fff; font-weight:600;">Plan A：3M 多層光學膜</span>
+            </div>
+            <div class="total-line">
+              <span>施工地點</span>
+              <span id="sum-loc" style="color:#fff;">元朗自營中心</span>
+            </div>
+            <div class="total-line">
+              <span>標準參考價</span>
+              <span id="sum-base">HK$3,499</span>
+            </div>
+            <div class="total-line">
+              <span>預約現金回贈</span>
+              <span id="sum-rebate">HK$0</span>
+            </div>
+            <div class="total-final">
+              <span class="label">預估總額</span>
+              <span class="amount" id="sum-total">HK$3,499</span>
+            </div>
+            <a class="cta-btn" id="wa-btn" href="#" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;">💬 WhatsApp 預約此方案</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <p>為 Kelvin 準備。WhatsApp：<a href="https://wa.me/85295885226" target="_blank" rel="noopener">9588 5226</a><br>備註：實際費用及透光率搭配將於施工前實測 2018 BMW 520i 原廠玻璃後確認。營業時間：星期一至六 12:00–18:30。</p>
+    </footer>
+  </div>
+
+  <script>
+    let currentPlan = 'A';
+    let currentWorkshop = '元朗錦田永隆圍 173B（自營中心）';
+    const plans = {
+      A: { name: 'Plan A：3M 多層光學膜', price: 3499 },
+      B: { name: 'Plan B：全車隔熱貼核心服務', price: 2499 }
+    };
+
+    function selectPlan(planKey) {
+      currentPlan = planKey;
+      document.getElementById('card-A').classList.toggle('active', planKey === 'A');
+      document.getElementById('card-B').classList.toggle('active', planKey === 'B');
+      document.getElementById('btn-A').textContent = planKey === 'A' ? '已選擇 Plan A' : '選擇 Plan A';
+      document.getElementById('btn-B').textContent = planKey === 'B' ? '已選擇 Plan B' : '選擇 Plan B';
+      updateSummary();
+    }
+
+    function selectWorkshop(el, name) {
+      document.querySelectorAll('.workshop-opt').forEach(opt => opt.classList.remove('active'));
+      el.classList.add('active');
+      currentWorkshop = name;
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const p = plans[currentPlan];
+      const hasRebate = document.getElementById('rebateCheck').checked;
+      const rebate = hasRebate ? 200 : 0;
+      const finalPrice = p.price - rebate;
+
+      document.getElementById('sum-plan').textContent = p.name;
+      document.getElementById('sum-loc').textContent = currentWorkshop.replace('元朗錦田永隆圍 173B（自營中心）', '元朗自營中心');
+      document.getElementById('sum-base').textContent = 'HK$' + p.price.toLocaleString();
+      document.getElementById('sum-rebate').textContent = hasRebate ? '-HK$200' : 'HK$0';
+      document.getElementById('sum-total').textContent = 'HK$' + finalPrice.toLocaleString();
+      updateWA();
+    }
+
+    function updateWA() {
+      const p = plans[currentPlan];
+      const hasRebate = document.getElementById('rebateCheck').checked;
+      const finalPrice = p.price - (hasRebate ? 200 : 0);
+      const msg = `你好，我想預約 2018 BMW 520i 隔熱膜【${p.name}】，地點【${currentWorkshop}】，預估總額 HK$${finalPrice.toLocaleString()}，想問最快邊日有檔期？`;
+      document.getElementById('wa-btn').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(msg);
+    }
+    updateWA();
+  </script>
+</body>
+</html>
