@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2022 Volvo XC40 轉色方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg-primary: #0a0a0a;
+      --bg-card: #141416;
+      --bg-elevated: #1c1c20;
+      --gold: #c8a96a;
+      --gold-light: #e2c992;
+      --gold-dim: rgba(200, 169, 106, 0.16);
+      --border-gold: rgba(200, 169, 106, 0.38);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --text-primary: #ffffff;
+      --text-secondary: #f5f5f7;
+      --text-muted: #b8b8c2;
+      --purple-accent: #5a2b6e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-secondary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      border: 1px solid var(--border-gold);
+      background: linear-gradient(145deg, #161618 0%, #0c0c0e 100%);
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(200, 169, 106, 0.14) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 16px;
+    }
+
+    .brand-name {
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .quote-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .header h1 {
+      font-size: 28px;
+      color: var(--text-primary);
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+
+    .header-sub {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .vehicle-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .vehicle-pill {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .vehicle-pill .label {
+      font-size: 12px;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .vehicle-pill .value {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Section Title */
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 32px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* Pain Points Diagnosis */
+    .diagnosis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .diag-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .diag-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--gold-dim);
+      border: 1px solid var(--border-gold);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+    }
+
+    .diag-card h3 {
+      font-size: 16px;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .diag-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .diag-solution {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-subtle);
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .diag-solution strong {
+      color: var(--gold-light);
+    }
+
+    /* Instant Booking Toggle Banner */
+    .privilege-banner {
+      background: linear-gradient(90deg, rgba(200, 169, 106, 0.18) 0%, rgba(200, 169, 106, 0.06) 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .privilege-info h3 {
+      font-size: 16px;
+      color: var(--gold-light);
+      margin-bottom: 3px;
+    }
+
+    .privilege-info p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold);
+      color: var(--text-primary);
+      padding: 10px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .toggle-btn.active {
+      background: var(--gold);
+      color: #0a0a0a;
+    }
+
+    /* Plans Grid */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .plan-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+      position: relative;
+    }
+
+    .plan-card.recommended {
+      border-color: var(--border-gold);
+      background: linear-gradient(180deg, #191714 0%, #141416 100%);
+    }
+
+    .plan-card.selected {
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 0 1px rgba(200, 169, 106, 0.25);
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: -11px;
+      right: 20px;
+      background: var(--gold);
+      color: #0a0a0a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+
+    .plan-header {
+      margin-bottom: 16px;
+    }
+
+    .plan-code {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .plan-title {
+      font-size: 20px;
+      color: var(--text-primary);
+      font-weight: 700;
+      margin: 4px 0 6px;
+    }
+
+    .plan-subtitle {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .price-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+
+    .price-original {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-right: 8px;
+    }
+
+    .price-rebate-tag {
+      display: inline-block;
+      font-size: 12px;
+      color: #0a0a0a;
+      background: var(--gold-light);
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 4px;
+    }
+
+    .price-final {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--gold);
+      margin-top: 4px;
+      letter-spacing: -0.01em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-final span {
+      font-size: 15px;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .feature-list li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 7px 0 7px 22px;
+      position: relative;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+    }
+
+    .feature-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 7px;
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    .select-plan-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .plan-card.selected .select-plan-btn {
+      background: var(--gold);
+      color: #0a0a0a;
+    }
+
+    /* Comparison Note */
+    .comparison-note {
+      margin-top: 14px;
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* Workshop & Action Panel */
+    .action-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 28px;
+    }
+
+    .workshop-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 14px 0 20px;
+    }
+
+    .workshop-btn {
+      text-align: left;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      color: var(--text-secondary);
+      transition: all 0.2s ease;
+    }
+
+    .workshop-btn.active {
+      border-color: var(--gold);
+      background: rgba(200, 169, 106, 0.12);
+    }
+
+    .workshop-btn .w-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .workshop-btn .w-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .summary-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .summary-text {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .summary-text strong {
+      color: var(--text-primary);
+      font-size: 16px;
+    }
+
+    .cta-btn {
+      background: var(--gold);
+      color: #0a0a0a;
+      border: none;
+      border-radius: 10px;
+      padding: 13px 22px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--gold-light);
+    }
+
+    .copy-feedback {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--gold-light);
+      min-height: 20px;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        padding: 22px 18px;
+      }
+      .header h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand-row">
+        <div class="brand-name">ALL IN ONE CONSULTANT LIMITED</div>
+        <div class="quote-meta">轉色防護方案</div>
+      </div>
+      <h1>2022 Volvo XC40｜「黑加紫」轉色防護方案</h1>
+      <p class="header-sub">根據車主實際泊車、高速行車及洗車習慣度身建議，兼顧深紫金屬質感與車漆保護</p>
+
+      <img src="images/volvo-xc40-2022-purple-gloss-colour-wrap.jpg" alt="Volvo XC40 示意圖" style="width:100%;border-radius:12px;display:block;margin:18px 0;">
+      <div class="vehicle-grid">
+        <div class="vehicle-pill">
+          <div class="label">車型年份</div>
+          <div class="value">2022 Volvo XC40（純電）</div>
+        </div>
+        <div class="vehicle-pill">
+          <div class="label">原廠車色</div>
+          <div class="value">Two-tone 黑藍雙色</div>
+        </div>
+        <div class="vehicle-pill">
+          <div class="label">目標配色</div>
+          <div class="value">Two-tone 黑加紫（高光深紫）</div>
+        </div>
+        <div class="vehicle-pill">
+          <div class="label">你嘅擔心位</div>
+          <div class="value">屯公飛石・室外水漬・洗車細紋</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Pain Point Diagnosis -->
+    <h2 class="section-title">你嘅用車場景與對應方案</h2>
+    <div class="diagnosis-grid">
+      <div class="diag-card">
+        <span class="diag-tag">行車路線：多行屯門公路</span>
+        <h3>高速飛石打傷風險</h3>
+        <p>屯門公路重型車多、車速高，飛沙走石容易損傷薄身改色膜及原漆。</p>
+        <div class="diag-solution"><strong>對應方案：</strong>採用 <strong>TPU 轉色 PPF（Plan A）</strong>，增加石仔衝擊緩衝。</div>
+      </div>
+      <div class="diag-card">
+        <span class="diag-tag">泊車環境：夜晚室內／返工室外</span>
+        <h3>日曬雨淋水漬累積</h3>
+        <p>日間長時間泊室外，雨水經烈日蒸發，容易在亮面深紫色上留下雨水水漬與礦物質水垢。</p>
+        <div class="diag-solution"><strong>對應方案：</strong>選用具<strong>撥水塗層</strong>之膜面，減少水漬附著。</div>
+      </div>
+      <div class="diag-card">
+        <span class="diag-tag">洗車習慣：停車場專人洗車</span>
+        <h3>毛巾沙粒引致太陽紋</h3>
+        <p>停車場洗車容易夾帶微塵沙粒刮出太陽紋；若使用強酸鹼清潔液亦會加速膜面老化。</p>
+        <div class="diag-solution"><strong>對應方案：</strong>TPU 具備<strong>遇熱自癒</strong>特性，配合清水洗車保養更長久。</div>
+      </div>
+    </div>
+
+    <!-- Instant Booking Privilege -->
+    <div class="privilege-banner">
+      <div class="privilege-info">
+        <h3>✦ 預約禮遇：即時預約施工時間，即減 HK$200</h3>
+        <p>確認方案並即時預約施工檔期，即可直接扣減 HK$200（可點擊右側按鈕預覽折實價）。</p>
+      </div>
+      <button type="button" id="rebateToggle" class="toggle-btn active" onclick="toggleRebate()">
+        <span id="rebateIcon">✓</span>
+        <span id="rebateText">已套用即時預約 -$200</span>
+      </button>
+    </div>
+
+    <!-- Tiered Plans -->
+    <h2 class="section-title">報價方案（點擊卡片選擇方案）</h2>
+    <div class="plans-grid">
+      <!-- Plan A -->
+      <div class="plan-card recommended selected" id="card-A" onclick="selectPlan('A')">
+        <div class="plan-badge">首席顧問推薦</div>
+        <div>
+          <div class="plan-header">
+            <div class="plan-code">Plan A｜旗艦級防護</div>
+            <div class="plan-title">TPU 轉色 PPF（高光深紫）</div>
+            <div class="plan-subtitle">轉色美感 × 屯公飛石緩衝 × 遇熱自癒</div>
+          </div>
+
+          <div class="price-box">
+            <div id="orig-A-wrap">
+              <span class="price-original">原價 HK$12,999</span>
+              <span class="price-rebate-tag">即時預約減 HK$200</span>
+            </div>
+            <div class="price-final"><span>HK$</span><span id="price-A">12,799</span></div>
+          </div>
+
+          <ul class="feature-list">
+            <li><strong>高韌度 TPU 基材</strong>：兼具「轉色」與「PPF 漆面保護膜」雙重功能，抗衝擊力較普通改色膜更好</li>
+            <li><strong>屯公飛石緩衝</strong>：緩衝高速行車沙石撞擊，減少車頭、頭冚及沙板花痕</li>
+            <li><strong>遇熱自癒</strong>：應對停車場洗車微細太陽紋，日曬受熱可幫助修復表層細紋</li>
+            <li><strong>疏水塗層</strong>：應對返工室外泊車日曬雨淋，減少水漬附著，維持深紫光澤</li>
+            <li><strong>Two-tone 黑加紫工藝</strong>：保留原廠黑頂設計，車身轉為高光深紫</li>
+          </ul>
+        </div>
+        <button type="button" class="select-plan-btn" id="btn-A">已選擇 Plan A</button>
+      </div>
+
+      <!-- Plan B -->
+      <div class="plan-card" id="card-B" onclick="selectPlan('B')">
+        <div>
+          <div class="plan-header">
+            <div class="plan-code">Plan B｜高性價比外觀轉色</div>
+            <div class="plan-title">PET 高光改色膜（高光深紫）</div>
+            <div class="plan-subtitle">高光發色 × 預算較精簡之選</div>
+          </div>
+
+          <div class="price-box">
+            <div id="orig-B-wrap">
+              <span class="price-original">原價 HK$10,999</span>
+              <span class="price-rebate-tag">即時預約減 HK$200</span>
+            </div>
+            <div class="price-final"><span>HK$</span><span id="price-B">10,799</span></div>
+          </div>
+
+          <ul class="feature-list">
+            <li><strong>PET 底紙高光技術</strong>：膜面平整度高、橘皮紋少，深紫發色亮麗</li>
+            <li><strong>Two-tone 黑加紫視覺</strong>：同樣保留黑頂雙色配搭，即時煥新全車視覺風格</li>
+            <li><strong>日常基礎防刮</strong>：減少日常輕微樹枝擦傷、鳥糞及雨水直接接觸原漆</li>
+            <li><strong>用車溫馨提示</strong>：PET 材質抗石仔衝擊及自癒能力不及 TPU；行屯公及室外泊車後建議盡快用清水沖洗，停車場洗車亦應避免強效清潔液</li>
+          </ul>
+        </div>
+        <button type="button" class="select-plan-btn" id="btn-B">選擇 Plan B</button>
+      </div>
+    </div>
+
+    <div class="comparison-note">
+      <strong>方案差異小結：</strong>Plan A 與 Plan B 相差 <strong>HK$2,000</strong>。考慮到您經常行駛<strong>屯門公路</strong>、<strong>日間泊室外</strong>及<strong>停車場專人洗車</strong>，升級 <strong>Plan A（TPU 轉色 PPF）</strong> 在飛石緩衝與自癒表現上更貼合日常需要。
+    </div>
+
+    <!-- Workshop & Booking Confirmation -->
+    <section class="action-panel">
+      <h2 class="section-title" style="margin-top: 0;">選擇施工地點與確認預約</h2>
+      <div class="workshop-options">
+        <button type="button" class="workshop-btn active" id="ws-yl" onclick="selectWorkshop('元朗錦田永隆圍 173B（自營中心）', 'ws-yl')">
+          <div class="w-title">元朗錦田永隆圍 173B（自營中心）</div>
+          <div class="w-desc">全天候自營施工場地・設備齊全</div>
+        </button>
+        <button type="button" class="workshop-btn" id="ws-np" onclick="selectWorkshop('北角（合作施工點）', 'ws-np')">
+          <div class="w-title">北角（合作施工點）</div>
+          <div class="w-desc">港島區便捷交收</div>
+        </button>
+        <button type="button" class="workshop-btn" id="ws-spk" onclick="selectWorkshop('新蒲崗（合作施工點）', 'ws-spk')">
+          <div class="w-title">新蒲崗（合作施工點）</div>
+          <div class="w-desc">九龍區便捷交收</div>
+        </button>
+      </div>
+
+      <div class="summary-bar">
+        <div class="summary-text">
+          已選方案：<strong id="summary-plan">Plan A（TPU 轉色 PPF）</strong><br />
+          施工地點：<strong id="summary-ws">元朗錦田永隆圍 173B（自營中心）</strong> ｜ 報價：<strong id="summary-price">HK$12,799</strong>
+        </div>
+        <a id="wa-btn" class="cta-btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block;">WhatsApp 預約確認</a>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      All In One Consultant Limited ｜ 為 Francis 準備 ｜ WhatsApp <a href="https://wa.me/85295885226" target="_blank" rel="noopener" style="color:inherit;">9588 5226</a> ｜ 自營中心：元朗錦田永隆圍 173B（另設北角及新蒲崗合作施工點）
+    </footer>
+  </div>
+
+  <script>
+    let selectedPlan = 'A';
+    let applyRebate = true;
+    let selectedWorkshop = '元朗錦田永隆圍 173B（自營中心）';
+
+    const prices = {
+      A: { base: 12999, name: 'Plan A（TPU 轉色 PPF）' },
+      B: { base: 10999, name: 'Plan B（PET 高光改色膜）' }
+    };
+
+    function formatNumber(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+
+    function updateUI() {
+      const discount = applyRebate ? 200 : 0;
+
+      ['A', 'B'].forEach(plan => {
+        const finalPrice = prices[plan].base - discount;
+        document.getElementById('price-' + plan).textContent = formatNumber(finalPrice);
+        document.getElementById('orig-' + plan + '-wrap').style.display = applyRebate ? 'block' : 'none';
+
+        const card = document.getElementById('card-' + plan);
+        const btn = document.getElementById('btn-' + plan);
+        if (plan === selectedPlan) {
+          card.classList.add('selected');
+          btn.textContent = '已選擇 Plan ' + plan;
+        } else {
+          card.classList.remove('selected');
+          btn.textContent = '選擇 Plan ' + plan;
+        }
+      });
+
+      const toggleBtn = document.getElementById('rebateToggle');
+      const rebateIcon = document.getElementById('rebateIcon');
+      const rebateText = document.getElementById('rebateText');
+      if (applyRebate) {
+        toggleBtn.classList.add('active');
+        rebateIcon.textContent = '✓';
+        rebateText.textContent = '已套用即時預約 -$200';
+      } else {
+        toggleBtn.classList.remove('active');
+        rebateIcon.textContent = '+';
+        rebateText.textContent = '套用即時預約 -$200';
+      }
+
+      const activePrice = prices[selectedPlan].base - discount;
+      document.getElementById('summary-plan').textContent = prices[selectedPlan].name;
+      document.getElementById('summary-ws').textContent = selectedWorkshop;
+      document.getElementById('summary-price').textContent = 'HK$' + formatNumber(activePrice);
+      const note = applyRebate ? '（已享即時預約減 HK$200）' : '';
+      const msg = '你好，我想預約 2022 Volvo XC40 黑加紫轉色：\n• 方案：' + prices[selectedPlan].name + '\n• 金額：HK$' + formatNumber(activePrice) + ' ' + note + '\n• 地點：' + selectedWorkshop + '\n請問最快邊日有施工檔期？';
+      document.getElementById('wa-btn').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(msg);
+    }
+
+    function selectPlan(plan) {
+      selectedPlan = plan;
+      updateUI();
+    }
+
+    function toggleRebate() {
+      applyRebate = !applyRebate;
+      updateUI();
+    }
+
+    function selectWorkshop(name, btnId) {
+      selectedWorkshop = name;
+      document.querySelectorAll('.workshop-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(btnId).classList.add('active');
+      updateUI();
+    }
+
+    updateUI();
+  </script>
+</body>
+</html>
