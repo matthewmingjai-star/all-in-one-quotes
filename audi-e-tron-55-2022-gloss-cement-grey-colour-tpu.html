@@ -778,6 +778,12 @@
         display: none !important;
       }
     }
+
+    /* 圖文分開：文字放圖下方，不再疊在相上 */
+    .hero-media { aspect-ratio: auto; max-height: none; overflow: visible; }
+    .hero-media img { height: auto; aspect-ratio: 16 / 9; max-height: 490px; object-position: center 55%; }
+    .hero-overlay { position: static; inset: auto; background: transparent; padding: 24px 32px 28px; display: block; }
+    @media (max-width: 720px) { .hero-overlay { padding: 18px 20px 22px; } }
   </style>
 </head>
 <body>
@@ -797,12 +803,12 @@
     <!-- Hero Banner -->
     <section class="hero">
       <div class="hero-media">
-        <img src="images/audi-e-tron-55-2022-matte-cement-grey-colour-tpu.jpg" alt="2022 Audi e-tron 55 啞面水泥灰效果示意" />
+        <img src="images/audi-e-tron-55-2022-gloss-cement-grey-colour-tpu.jpg" alt="2022 Audi e-tron 55 亮面水泥灰效果示意" />
         <div class="hero-overlay">
           <div class="hero-eyebrow">COLOUR WRAP PROPOSAL</div>
           <h1 class="hero-title">2022 Audi e-tron 55 全車轉色貼膜方案</h1>
           <p class="hero-desc">
-            針對每日高速公路通勤、長期露天泊車及清水日常洗車習慣，度身建議最合適嘅啞面水泥灰保護方案。
+            針對每日高速公路通勤、長期露天泊車及清水日常洗車習慣，度身建議最合適嘅亮面水泥灰保護方案。
           </p>
         </div>
       </div>
@@ -817,7 +823,7 @@
         </div>
         <div class="meta-cell">
           <div class="meta-label">目標色調</div>
-          <div class="meta-value gold">啞面水泥灰</div>
+          <div class="meta-value gold">亮面水泥灰</div>
         </div>
         <div class="meta-cell">
           <div class="meta-label">報價日期</div>
@@ -850,7 +856,7 @@
           <span class="pain-tag">露天泊車擔心位</span>
           <h3>長期泊室外｜雨水與日曬</h3>
           <p class="pain-detail">
-            露天停泊長期面對雨水及紫外線，日曬後容易形成雨水水漬與礦物質水垢；啞面表面一旦留下水漬，較難靠拋光處理。
+            露天停泊長期面對雨水及紫外線，日曬後容易形成雨水水漬與礦物質水垢；亮面表面較易顯出水漬，需要及時清潔。
           </p>
           <div class="pain-solution">
             <strong>對策：</strong>選配具疏水塗層之膜料，減少水漬附著。
@@ -864,7 +870,7 @@
             只用清水沖洗可避免強酸鹼清潔劑傷及保護層，但日常未必會定期護理或落雨後即時抹乾。
           </p>
           <div class="pain-solution">
-            <strong>對策：</strong>疏水表層配合清水及軟布清潔，有助保持啞面質感，打理較輕鬆。
+            <strong>對策：</strong>疏水表層配合清水及軟布清潔，有助保持亮面光澤，打理較輕鬆。
           </div>
         </article>
       </div>
@@ -900,7 +906,7 @@
           <div class="plan-header">
             <div class="plan-code">PLAN A</div>
             <h3 class="plan-name">方案 A｜全能防護方案</h3>
-            <p class="plan-subtitle">TPU 改色車衣（啞面水泥灰）· 轉色＋石仔緩衝</p>
+            <p class="plan-subtitle">TPU 改色車衣（亮面水泥灰）· 轉色＋石仔緩衝</p>
           </div>
 
           <div class="price-block">
@@ -915,7 +921,7 @@
           <ul class="feature-list">
             <li><span class="feature-icon">✦</span><span><strong>高速石仔緩衝</strong>：厚身 TPU 基材，針對高速行車緩衝飛石衝擊</span></li>
             <li><span class="feature-icon">✦</span><span><strong>室外疏水塗層</strong>：疏水抗污，配合露天泊車及清水洗車習慣</span></li>
-            <li><span class="feature-icon">✦</span><span><strong>遇熱自癒</strong>：細微洗車紋受熱可幫助修復，保持啞面水泥灰質感</span></li>
+            <li><span class="feature-icon">✦</span><span><strong>遇熱自癒</strong>：細微洗車紋受熱可幫助修復，保持亮面水泥灰光澤</span></li>
             <li><span class="feature-icon">✦</span><span><strong>免費漆面預處理</strong>：施工前先為現有細微石仔點進行局部打磨／填平處理</span></li>
             <li class="note-item"><span class="feature-icon">•</span><span>比方案 B 多 HK$2,000，換取較好嘅石仔緩衝與疏水保護</span></li>
           </ul>
@@ -928,7 +934,7 @@
           <div class="plan-header">
             <div class="plan-code">PLAN B</div>
             <h3 class="plan-name">方案 B｜質感改色方案</h3>
-            <p class="plan-subtitle">改色膜（啞面水泥灰）· 預算靈活之選</p>
+            <p class="plan-subtitle">改色膜（亮面水泥灰）· 預算靈活之選</p>
           </div>
 
           <div class="price-block">
@@ -941,7 +947,7 @@
           </div>
 
           <ul class="feature-list">
-            <li><span class="feature-icon">✦</span><span><strong>啞面水泥灰外觀</strong>：低調運動質感</span></li>
+            <li><span class="feature-icon">✦</span><span><strong>亮面水泥灰外觀</strong>：低調運動質感</span></li>
             <li><span class="feature-icon">✦</span><span><strong>基礎抗水漬及日常防護</strong>：滿足日常清水洗車與一般戶外防曬需求</span></li>
             <li><span class="feature-icon">✦</span><span><strong>免費漆面預處理</strong>：施工前同樣提供現有細微石仔點打磨／填平預處理</span></li>
             <li><span class="feature-icon">✦</span><span><strong>預算較靈活</strong>：適合預算優先，或想先體驗轉色風格</span></li>
@@ -999,8 +1005,8 @@
           <tbody>
             <tr>
               <td>目標色調</td>
-              <td class="col-highlight">啞面水泥灰（可再確認）</td>
-              <td>啞面水泥灰（可再確認）</td>
+              <td class="col-highlight">亮面水泥灰（可再確認）</td>
+              <td>亮面水泥灰（可再確認）</td>
             </tr>
             <tr>
               <td>高速石仔保護</td>
@@ -1063,11 +1069,11 @@
   <script>
     const PLANS = {
       A: {
-        name: "方案 A｜全能防護方案（TPU 啞面水泥灰）",
+        name: "方案 A｜全能防護方案（TPU 亮面水泥灰）",
         basePrice: 12999
       },
       B: {
-        name: "方案 B｜質感改色方案（啞面水泥灰）",
+        name: "方案 B｜質感改色方案（亮面水泥灰）",
         basePrice: 10999
       }
     };
@@ -1118,7 +1124,7 @@
       document.getElementById("summaryRebateTag").textContent = applyRebate
         ? "已扣減即時預約優惠 $300"
         : "原價（未套用即時預約優惠）";
-      const msg = "你好，我想預約 Audi e-tron 55 全車貼膜：\n・方案：" + active.name + "\n・價錢：HK$" + formatNum(activeTotal) + (applyRebate ? "（已享即時預約即減 $300）" : "") + "\n・目標顏色：啞面水泥灰（可再確認色版）\n請問近期有咩檔期？";
+      const msg = "你好，我想預約 Audi e-tron 55 全車貼膜：\n・方案：" + active.name + "\n・價錢：HK$" + formatNum(activeTotal) + (applyRebate ? "（已享即時預約即減 $300）" : "") + "\n・目標顏色：亮面水泥灰（可再確認色版）\n請問近期有咩檔期？";
       document.getElementById("wa-btn").href = "https://wa.me/85295885226?text=" + encodeURIComponent(msg);
     }
 
