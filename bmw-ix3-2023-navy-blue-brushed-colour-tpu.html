@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2023 BMW iX3 轉色方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg-primary: #0A0A0A;
+      --bg-card: #141414;
+      --bg-card-elevated: #1B1B1B;
+      --gold: #C8A96A;
+      --gold-light: #DFC68E;
+      --gold-dim: rgba(200, 169, 106, 0.22);
+      --text-primary: #FFFFFF;
+      --text-secondary: #F5F5F7;
+      --text-muted: #C7C7CC;
+      --border-subtle: rgba(200, 169, 106, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-secondary);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+
+    /* Header */
+    .brand-header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .brand-kicker {
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.4px;
+    }
+
+    .quote-meta {
+      text-align: right;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .quote-meta strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+
+    /* Vehicle Showcase (Strict Zero-Overlap Container) */
+    .vehicle-showcase {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+
+    .vehicle-image-frame {
+      width: 100%;
+      background: #0A0A0A;
+      line-height: 0;
+    }
+
+    .vehicle-image-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .vehicle-caption-bar {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vehicle-caption-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .vehicle-caption-spec {
+      font-size: 13px;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    /* Client & Vehicle Summary */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .summary-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .summary-label {
+      font-size: 12px;
+      color: var(--gold);
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .summary-value {
+      font-size: 16px;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .summary-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* Pain Points */
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .pain-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .pain-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-light);
+      background: rgba(200, 169, 106, 0.14);
+      border: 1px solid var(--border-subtle);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .pain-card h3 {
+      font-size: 16px;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .pain-card p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* Plans */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .plan-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .plan-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .plan-card.selected {
+      background: var(--bg-card-elevated);
+      border: 2px solid var(--gold);
+      box-shadow: 0 10px 30px rgba(200, 169, 106, 0.15);
+    }
+
+    .plan-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .plan-code {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--gold);
+    }
+
+    .plan-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+
+    .plan-badge-outline {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-light);
+    }
+
+    .plan-name {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .plan-color-spec {
+      font-size: 13px;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .plan-price-row {
+      padding: 14px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .plan-currency {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .plan-price {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: 0.5px;
+    }
+
+    .plan-features {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+
+    .plan-features li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 6px 0 6px 22px;
+      position: relative;
+    }
+
+    .plan-features li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .select-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold-light);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .plan-card.selected .select-btn {
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+
+    /* Add-ons */
+    .addons-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 32px;
+    }
+
+    .addon-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .addon-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .addon-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .addon-left input[type="checkbox"] {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+
+    .addon-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .addon-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .addon-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-light);
+      white-space: nowrap;
+    }
+
+
+    /* Instant Booking Promo */
+    .promo-box {
+      background: linear-gradient(135deg, rgba(200, 169, 106, 0.14) 0%, #141414 100%);
+      border: 1px solid var(--gold);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+
+    .promo-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .promo-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .promo-badge {
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--gold);
+      color: #0A0A0A;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .promo-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .promo-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+    }
+
+    .promo-option:hover {
+      border-color: var(--gold);
+    }
+
+    .promo-option input[type="radio"] {
+      margin-top: 4px;
+      accent-color: var(--gold);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .promo-option-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .promo-option-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Privileges */
+    .privileges-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 32px;
+    }
+
+    .priv-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px 24px;
+    }
+
+    .priv-list li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .priv-list li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--gold);
+      font-size: 18px;
+      line-height: 1.2;
+    }
+
+    /* Sticky / Bottom Calculator Bar */
+    .total-panel {
+      background: linear-gradient(135deg, #1A1710 0%, #141414 100%);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .total-label {
+      font-size: 13px;
+      color: var(--gold-light);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .total-amount {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .total-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .cta-btn {
+      background: var(--gold);
+      color: #0A0A0A;
+      border: none;
+      border-radius: 10px;
+      padding: 14px 24px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--gold-light);
+    }
+
+    .copy-feedback {
+      font-size: 13px;
+      color: var(--gold-light);
+      margin-top: 8px;
+      text-align: right;
+      min-height: 20px;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 640px) {
+      .quote-meta {
+        text-align: left;
+      }
+      .total-panel {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .cta-btn {
+        width: 100%;
+      }
+      .copy-feedback {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="brand-header">
+      <div>
+        <div class="brand-kicker">ALL IN ONE CONSULTANT LIMITED</div>
+        <h1 class="brand-title">2023 BMW iX3 改色與漆面修復方案</h1>
+      </div>
+      <div class="quote-meta">
+        <div>報價日期：2026年12月5日</div>
+        <div>施工分店：九龍灣 MegaBox 門市</div>
+      </div>
+    </header>
+
+    <section class="vehicle-showcase" aria-label="2023 BMW iX3 目標效果預覽">
+      <div class="vehicle-image-frame">
+        <img src="images/bmw-ix3-2023-navy-blue-brushed-colour-tpu.jpg" alt="2023 BMW iX3 深海軍藍金屬拉絲效果示意" />
+      </div>
+      <div class="vehicle-caption-bar">
+        <div class="vehicle-caption-title">2023 BMW iX3｜目標色效示意</div>
+        <div class="vehicle-caption-spec">深海軍藍金屬拉絲質感</div>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="車輛與目標規格">
+      <div class="summary-item">
+        <div class="summary-label">車型</div>
+        <div class="summary-value">2023 BMW iX3</div>
+        <div class="summary-sub">原車色：深藍／碳黑色系</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-label">鎖定色系與質感</div>
+        <div class="summary-value">深海軍藍金屬拉絲</div>
+        <div class="summary-sub">色調可於施工前再確認</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-label">用車與泊車習慣</div>
+        <div class="summary-value">高速頻密 · 50/50 室外泊車</div>
+        <div class="summary-sub">日常交由洗車屋清潔打理</div>
+      </div>
+      <div class="summary-item">
+        <div class="summary-label">同步跟進項目</div>
+        <div class="summary-value">車身刮花位及零件更換</div>
+        <div class="summary-sub">貼膜前一站式評估與前置修復</div>
+      </div>
+    </section>
+
+    <h2 class="section-title">你嘅用車場景、擔心位與選膜對應</h2>
+    <section class="pain-grid">
+      <div class="pain-card">
+        <span class="pain-tag">高速行車擔心位</span>
+        <h3>頻密行駛高速公路</h3>
+        <p>高速行車時，頭冚、頭泵把及倒後鏡容易受碎石撞擊。一般 PVC 轉色膜較薄，被打花後較易露底；<strong>TPU 改色保護膜</strong>厚身，抗石擊較好，並具遇熱自癒特性，有助保護拉絲紋理與原廠車漆。</p>
+      </div>
+      <div class="pain-card">
+        <span class="pain-tag">泊車環境擔心位</span>
+        <h3>室內外各半（50/50 泊車）</h3>
+        <p>室外停泊面對日曬及雨後水漬蒸發，未及時清潔容易形成雨水水漬與礦物質水垢。選用具<strong>疏水抗污塗層</strong>嘅膜料，可減少水漬附著，維持深海軍藍嘅層次光澤。</p>
+      </div>
+      <div class="pain-card">
+        <span class="pain-tag">日常保養擔心位</span>
+        <h3>外出交由洗車屋清潔</h3>
+        <p>洗車屋常用強效清潔劑及高壓水槍，容易令普通拉絲膜表面受損或藏污。<strong>TPU 表層</strong>較耐清潔，亦建議叮囑洗車屋以清水清潔為主，保持金屬拉絲質感。</p>
+      </div>
+    </section>
+
+    <h2 class="section-title">方案比較（點選切換試算）</h2>
+    <section class="plans-grid">
+      <div class="plan-card selected" id="card-plan-a" onclick="selectPlan('A')">
+        <div>
+          <div class="plan-top">
+            <span class="plan-code">PLAN A · 首席顧問推薦</span>
+            <span class="plan-badge">貼合高速及室外用車</span>
+          </div>
+          <div class="plan-name">全車 TPU 改色保護膜（Color PPF）</div>
+          <div class="plan-color-spec">深海軍藍金屬拉絲</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">HK$</span>
+            <span class="plan-price">12,999</span>
+          </div>
+          <ul class="plan-features">
+            <li><strong>改色 + PPF 雙重功能</strong>：同時實現深海軍藍金屬拉絲層次感與車漆保護</li>
+            <li><strong>抗石擊</strong>：應對高速公路碎石衝擊</li>
+            <li><strong>遇熱自癒</strong>：洗車屋產生嘅輕微太陽紋或幼細刮痕，受熱可幫助修復</li>
+            <li><strong>疏水抗污</strong>：減少室外泊車雨後水漬殘留，較易打理</li>
+          </ul>
+        </div>
+        <button type="button" class="select-btn" id="btn-plan-a">已選擇 Plan A（HK$12,999）</button>
+      </div>
+
+      <div class="plan-card" id="card-plan-b" onclick="selectPlan('B')">
+        <div>
+          <div class="plan-top">
+            <span class="plan-code">PLAN B · 質感選擇</span>
+            <span class="plan-badge-outline">高性價比轉色方案</span>
+          </div>
+          <div class="plan-name">全車金屬拉絲轉色膜</div>
+          <div class="plan-color-spec">深海軍藍金屬拉絲</div>
+          <div class="plan-price-row">
+            <span class="plan-currency">HK$</span>
+            <span class="plan-price">10,999</span>
+          </div>
+          <ul class="plan-features">
+            <li><strong>金屬拉絲視覺層次</strong>：呈現深海軍藍拉絲質感，增加車身立體感</li>
+            <li><strong>日常防輕微刮擦</strong>：隔絕一般塵埃與日常輕微磨擦對原漆的直接接觸</li>
+            <li><strong>預算靈活之選</strong>：以更相宜價格完成全車轉色升級</li>
+            <li><strong>使用提示</strong>：抗高速碎石衝擊及耐清潔劑能力不及 Plan A 嘅 TPU 材質</li>
+          </ul>
+        </div>
+        <button type="button" class="select-btn" id="btn-plan-b">選擇 Plan B（HK$10,999）</button>
+      </div>
+    </section>
+
+    <h2 class="section-title">車身前置修復與零件更換參考選項</h2>
+    <section class="addons-box">
+      <div class="addon-row">
+        <label class="addon-left" for="addon-pdr">
+          <input type="checkbox" id="addon-pdr" value="999" onchange="updateTotal()" />
+          <div>
+            <div class="addon-title">無痕凹痕修復（PDR）</div>
+            <div class="addon-desc">免噴漆凹痕修復，盡量保留原漆，令貼膜前板金較平整（按實車凹痕位置評估）</div>
+          </div>
+        </label>
+        <div class="addon-price">+ HK$999 起</div>
+      </div>
+
+      <div class="addon-row">
+        <label class="addon-left" for="addon-paint">
+          <input type="checkbox" id="addon-paint" value="2499" onchange="updateTotal()" />
+          <div>
+            <div class="addon-title">局部車漆修復</div>
+            <div class="addon-desc">處理現有深層刮花位置，避免貼膜後呈現底漆凹凸痕跡（按實車受損面積評估）</div>
+          </div>
+        </label>
+        <div class="addon-price">+ HK$2,499 起</div>
+      </div>
+
+      <div class="addon-row">
+        <div class="addon-left">
+          <input type="checkbox" id="addon-parts" value="0" onchange="updateTotal()" />
+          <div>
+            <div class="addon-title">受損零件更換評估（實車報價）</div>
+            <div class="addon-desc">到 MegaBox 門市檢查刮花零件型號後獨立報價，於貼膜施工前同步安裝更換</div>
+          </div>
+        </div>
+        <div class="addon-price">實車檢查後報價</div>
+      </div>
+    </section>
+
+    <h2 class="section-title">即時預約專屬禮遇（二選一）</h2>
+    <section class="promo-box" aria-label="即時預約專屬禮遇">
+      <div class="promo-header">
+        <div class="promo-title">即時確認預約可享 HK$500 現金折扣，或換領同等價值汽車護理服務</div>
+        <span class="promo-badge">即時預約專享</span>
+      </div>
+      <div class="promo-options">
+        <label class="promo-option" for="promo-discount">
+          <input type="radio" name="instant-promo" id="promo-discount" value="discount" checked onchange="updateTotal()" />
+          <div>
+            <div class="promo-option-title">即時預約即減 HK$500</div>
+            <div class="promo-option-desc">直接於方案總額扣減 HK$500（Plan A 折實 HK$12,499／Plan B 折實 HK$10,499）</div>
+          </div>
+        </label>
+        <label class="promo-option" for="promo-service">
+          <input type="radio" name="instant-promo" id="promo-service" value="service" onchange="updateTotal()" />
+          <div>
+            <div class="promo-option-title">換領同等價值服務（價值 HK$500）</div>
+            <div class="promo-option-desc">維持方案原價，免費換領價值 HK$500 同等汽車護理或精細清潔服務</div>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <h2 class="section-title">服務流程</h2>
+    <section class="privileges-box">
+      <ul class="priv-list">
+        <li>九龍灣 MegaBox 門市施工</li>
+        <li>施工前全車精細洗淨、去鐵粉及漆面深層清潔準備</li>
+        <li>即時預約即減 HK$500 或換領同等價值服務</li>
+        <li>完工後提供洗車保養指引</li>
+      </ul>
+    </section>
+
+    <section class="total-panel" aria-label="方案預算試算">
+      <div>
+        <div class="total-label" id="selected-summary">已選方案：Plan A（全車 TPU 改色保護膜）</div>
+        <div class="total-amount" id="total-display">HK$12,999</div>
+        <div class="total-note" id="total-note">不含需實車檢查後確認之零件更換費用；修復項目均為起步參考價。</div>
+      </div>
+      <div>
+        <a id="wa-btn" class="cta-btn" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block;text-align:center;">WhatsApp 預約確認</a>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      All In One Consultant Limited｜九龍灣 MegaBox 門市 · 元朗宏業西街分店<br />
+      為 LuluC 準備 ｜ 實際修復及零件費用以到店實車檢查為準 ｜ WhatsApp <a href="https://wa.me/85295885226" target="_blank" rel="noopener" style="color:inherit;">9588 5226</a>
+    </footer>
+  </div>
+
+  <script>
+    let currentPlan = 'A';
+    const planPrices = { A: 12999, B: 10999 };
+    const planNames = {
+      A: 'Plan A（全車 TPU 改色保護膜 · 深海軍藍金屬拉絲）',
+      B: 'Plan B（全車金屬拉絲轉色膜 · Deep Brushed Navy Blue Metallic）'
+    };
+
+    function formatHKD(num) {
+      return 'HK$' + num.toLocaleString('en-US');
+    }
+
+    function selectPlan(plan) {
+      currentPlan = plan;
+      const cardA = document.getElementById('card-plan-a');
+      const cardB = document.getElementById('card-plan-b');
+      const btnA = document.getElementById('btn-plan-a');
+      const btnB = document.getElementById('btn-plan-b');
+
+      if (plan === 'A') {
+        cardA.classList.add('selected');
+        cardB.classList.remove('selected');
+        btnA.textContent = '已選擇 Plan A（HK$12,999）';
+        btnB.textContent = '選擇 Plan B（HK$10,999）';
+      } else {
+        cardB.classList.add('selected');
+        cardA.classList.remove('selected');
+        btnB.textContent = '已選擇 Plan B（HK$10,999）';
+        btnA.textContent = '選擇 Plan A（HK$12,999）';
+      }
+      updateTotal();
+    }
+
+    function updateTotal() {
+      let total = planPrices[currentPlan];
+      const pdrChecked = document.getElementById('addon-pdr').checked;
+      const paintChecked = document.getElementById('addon-paint').checked;
+      const partsChecked = document.getElementById('addon-parts').checked;
+      const promoMode = document.querySelector('input[name="instant-promo"]:checked').value;
+
+      const addons = [];
+      if (pdrChecked) {
+        total += 999;
+        addons.push('無痕凹痕修復 PDR');
+      }
+      if (paintChecked) {
+        total += 2499;
+        addons.push('局部車漆修復');
+      }
+      if (partsChecked) {
+        addons.push('零件更換評估');
+      }
+
+      let promoLabel = '';
+      if (promoMode === 'discount') {
+        total -= 500;
+        promoLabel = '即時預約即減 HK$500';
+      } else {
+        promoLabel = '免費換領價值 HK$500 同等服務';
+      }
+
+      const baseText = addons.length > 0
+        ? '已選方案：' + planNames[currentPlan] + ' ＋ ' + addons.join('、')
+        : '已選方案：' + planNames[currentPlan];
+
+      document.getElementById('selected-summary').textContent = baseText + '（' + promoLabel + '）';
+      const totalText = formatHKD(total) + (pdrChecked || paintChecked ? ' 起' : '');
+      document.getElementById('total-display').textContent = totalText;
+      const text = '你好，我想預約 BMW iX3 轉色：\n' + baseText + '（' + promoLabel + '）\n預算合計：' + totalText + '\n想約時間去 MegaBox 店檢查同安排施工。';
+      document.getElementById('wa-btn').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(text);
+    }
+
+    updateTotal();
+  </script>
+</body>
+</html>
