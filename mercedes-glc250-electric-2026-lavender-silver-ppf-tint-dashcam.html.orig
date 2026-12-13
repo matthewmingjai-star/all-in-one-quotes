@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercedes-Benz GLC 250 Electric 2026 保護方案 ｜ ALL IN ONE 首席顧問報價</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #0A0A0A;
+      --bg-surface: #131316;
+      --bg-elevated: #1A1A1E;
+      --gold: #C8A96A;
+      --gold-light: #E2C78B;
+      --gold-dim: rgba(200, 169, 106, 0.22);
+      --text-primary: #F5F5F7;
+      --text-secondary: #D4D4D8;
+      --border-subtle: rgba(255, 255, 255, 0.12);
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .gold-text {
+      color: var(--gold-light);
+    }
+
+    .gold-border {
+      border-color: var(--gold-dim);
+    }
+
+    .plan-card {
+      background: linear-gradient(180deg, #161619 0%, #111114 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+    }
+
+    .plan-card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(200, 169, 106, 0.45), 0 18px 40px -16px rgba(200, 169, 106, 0.25);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #D9BC7E 0%, #C8A96A 100%);
+      color: #0A0A0A;
+      font-weight: 700;
+      transition: filter 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn-gold:active {
+      transform: scale(0.99);
+    }
+
+    .btn-outline-gold {
+      background: rgba(200, 169, 106, 0.1);
+      border: 1px solid var(--gold);
+      color: #F5F5F7;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(200, 169, 106, 0.2);
+    }
+
+    .custom-check {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      border: 1.5px solid #C8A96A;
+      background-color: #0A0A0A;
+      display: inline-grid;
+      place-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .custom-check:checked {
+      background-color: #C8A96A;
+    }
+
+    .custom-check:checked::after {
+      content: "";
+      width: 10px;
+      height: 6px;
+      border-left: 2px solid #0A0A0A;
+      border-bottom: 2px solid #0A0A0A;
+      transform: rotate(-45deg) translate(1px, -1px);
+    }
+
+    .faq-content {
+      display: none;
+    }
+
+    .faq-item.open .faq-content {
+      display: block;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    #toast {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-32">
+  <!-- Top Brand Header -->
+  <header class="border-b border-white/10 bg-[#0D0D0F]/95 sticky top-0 z-30 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg border border-[#C8A96A]/60 bg-[#17171B] flex items-center justify-center">
+          <span class="text-xs font-bold tracking-wider gold-text">AIO</span>
+        </div>
+        <div>
+          <p class="text-sm sm:text-base font-bold tracking-[0.14em] text-white">ALL IN ONE</p>
+          <p class="text-xs text-[#D4D4D8]">汽車美容及保護方案</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 space-y-8 sm:space-y-10">
+    <!-- Unobstructed Vehicle Hero Image Container (Strict Non-Overlap) -->
+    <section aria-label="車輛預覽圖" class="space-y-5">
+      <div class="rounded-2xl overflow-hidden border border-[#C8A96A]/35 bg-[#121215] shadow-2xl">
+        <img
+          src="images/mercedes-glc250-electric-2026-lavender-silver-ppf-tint-dashcam.jpg"
+          alt="2026 Mercedes-Benz GLC 250 Electric 薰衣草銀實景預覽圖"
+          class="w-full h-auto block object-cover"
+        />
+      </div>
+
+      <!-- Title & Client Metadata Cleanly Separated Below Image -->
+      <div class="bg-[#131316] border border-white/12 rounded-2xl p-5 sm:p-7 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-white/10 pb-5">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] gold-text font-semibold mb-1.5">PROTECTION PROPOSAL</p>
+            <h1 class="text-2xl sm:text-3xl font-bold text-white leading-snug">
+              漆面保護、隔熱及行車紀錄儀方案報價單
+            </h1>
+          </div>
+          <div class="text-sm text-[#D4D4D8] sm:text-right">
+            <p>報價日期：<span class="text-white font-medium">2026 年 12 月 13 日</span></p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">
+          <div class="bg-[#1A1A1E] rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs text-[#D4D4D8] mb-1">報價對象</p>
+            <p class="font-semibold text-white">專屬報價</p>
+            <p class="text-xs text-[#D4D4D8] mt-0.5">按你嘅用車習慣配置</p>
+          </div>
+          <div class="bg-[#1A1A1E] rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs text-[#D4D4D8] mb-1">指定車款</p>
+            <p class="font-semibold text-white">Mercedes-Benz</p>
+            <p class="text-xs gold-text mt-0.5">2026 GLC 250 Electric</p>
+          </div>
+          <div class="bg-[#1A1A1E] rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs text-[#D4D4D8] mb-1">原廠車色</p>
+            <p class="font-semibold text-white">薰衣草銀</p>
+            <p class="text-xs text-[#D4D4D8] mt-0.5">純電 SUV 新車</p>
+          </div>
+          <div class="bg-[#1A1A1E] rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs text-[#D4D4D8] mb-1">核心需求</p>
+            <p class="font-semibold text-white">漆面＋隔熱＋車 Cam</p>
+            <p class="text-xs text-[#D4D4D8] mt-0.5">按用車場景度身配置</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Pain Point Analysis -->
+    <section aria-labelledby="pain-points-heading" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] gold-text font-semibold">USAGE DIAGNOSTIC</p>
+          <h2 id="pain-points-heading" class="text-xl sm:text-2xl font-bold text-white mt-1">你嘅用車情況與配置建議</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-[#D4D4D8]">按你提供嘅 5 項駕駛與泊車習慣整理</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-[#131316] border border-white/12 rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#C8A96A]/15 gold-text">01｜泊車環境</span>
+            <span class="text-xs text-[#D4D4D8]">日間多數泊室外</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">抗水漬與抗紫外線老化</h3>
+          <p class="text-sm text-[#D4D4D8] leading-relaxed">
+            室外日曬雨淋容易在「薰衣草銀」漆面留下雨漬印痕。配置抗水漬與抗 UV 保護層，有助減慢水斑侵蝕與車漆氧化。
+          </p>
+        </div>
+
+        <div class="bg-[#131316] border border-white/12 rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#C8A96A]/15 gold-text">02｜行車路線</span>
+            <span class="text-xs text-[#D4D4D8]">每日高速 1–2 次</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">高速飛石與車頭防花</h3>
+          <p class="text-sm text-[#D4D4D8] leading-relaxed">
+            高速行駛時，車頭及頭冚容易被前車濺起嘅碎石打花。Plan A 嘅 TPU PPF 有助吸收衝擊，輕微細紋受熱後有機會自癒。
+          </p>
+        </div>
+
+        <div class="bg-[#131316] border border-white/12 rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#C8A96A]/15 gold-text">03｜洗車習慣</span>
+            <span class="text-xs text-[#D4D4D8]">電腦洗車店為主</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">減低滾刷痕跡與化學侵蝕</h3>
+          <p class="text-sm text-[#D4D4D8] leading-relaxed">
+            自動洗車機嘅滾刷及高酸鹼洗車液容易令漆面出現太陽紋。保護層可作緩衝，同時建議日後用中性洗車液。
+          </p>
+        </div>
+
+        <div class="bg-[#131316] border border-white/12 rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#C8A96A]/15 gold-text">04｜夜間視覺</span>
+            <span class="text-xs text-[#D4D4D8]">有戴眼鏡揸車</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">抗眩光清晰視野與驗車合規</h3>
+          <p class="text-sm text-[#D4D4D8] leading-relaxed">
+            為戴眼鏡嘅你選配清晰度較高、抗眩光嘅隔熱貼，減少夜間對頭車燈嘅刺眼感，並配合香港驗車對玻璃透光率嘅要求。
+          </p>
+        </div>
+
+        <div class="bg-[#131316] border border-white/12 rounded-xl p-5 space-y-2.5 md:col-span-2 lg:col-span-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#C8A96A]/15 gold-text">05｜智能出行</span>
+            <span class="text-xs text-[#D4D4D8]">手機導航及潛在港車北上</span>
+          </div>
+          <h3 class="text-base font-semibold text-white">電子訊號與行車保障</h3>
+          <p class="text-sm text-[#D4D4D8] leading-relaxed">
+            採用非金屬隔熱貼，一般不影響手機 GPS 導航、易通行及將來港車北上 ETC 訊號；配合前後雙鏡行車紀錄儀，記錄日常行車與泊車情況。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tiered Interactive Quotation Section -->
+    <section aria-labelledby="plans-heading" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] gold-text font-semibold">TIERED QUOTATION</p>
+          <h2 id="plans-heading" class="text-xl sm:text-2xl font-bold text-white mt-1">雙方案專屬報價（可即時點選切換及自訂組合）</h2>
+        </div>
+        <div class="inline-flex rounded-xl bg-[#161619] p-1 border border-white/12 self-start">
+          <button
+            type="button"
+            id="preset-all"
+            class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[#C8A96A] text-[#0A0A0A] transition"
+          >
+            三項全套組合
+          </button>
+          <button
+            type="button"
+            id="preset-two"
+            class="px-3.5 py-1.5 text-xs font-semibold rounded-lg text-[#D4D4D8] hover:text-white transition"
+          >
+            兩項組合（漆面＋車 Cam）
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Plan A -->
+        <article id="card-plan-a" class="plan-card active rounded-2xl p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block text-xs font-bold tracking-wider uppercase px-2.5 py-1 rounded-md bg-[#C8A96A] text-[#0A0A0A]">
+                  PLAN A｜首席顧問推薦 · 高速＋室外
+                </span>
+                <h3 class="text-xl font-bold text-white mt-2.5">全效保護方案</h3>
+                <p class="text-sm text-[#D4D4D8] mt-1">適合每日行高速、想要實體防石仔及泊車錄影</p>
+              </div>
+              <button
+                type="button"
+                data-select-plan="A"
+                class="select-plan-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-[#C8A96A] text-[#0A0A0A] shrink-0"
+              >
+                已選擇
+              </button>
+            </div>
+
+            <div class="space-y-3 border-t border-white/10 pt-4">
+              <!-- Item A1 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="A" data-key="paint" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">PPF 車漆保護膜</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">實體 TPU 防高速飛石、抗水漬、抗 UV，輕微細紋有機會自癒</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$14,999</span>
+              </label>
+
+              <!-- Item A2 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="A" data-key="tint" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">全車抗眩光防干擾隔熱貼</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">適合戴眼鏡駕駛、非金屬膜層、配合香港驗車透光要求</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$2,499</span>
+              </label>
+
+              <!-- Item A3 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="A" data-key="cam" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">Thinkware U3000 行車紀錄儀</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">前後雙鏡，支援泊車監控</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$5,799</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="border-t border-white/10 pt-4 flex items-baseline justify-between">
+            <div>
+              <p class="text-xs text-[#D4D4D8]">Plan A 所選項目總計</p>
+              <p class="text-xs text-[#D4D4D8] mt-0.5" id="plan-a-count">已選 3 項</p>
+            </div>
+            <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-a-total">HK$23,297</p>
+          </div>
+        </article>
+
+        <!-- Plan B -->
+        <article id="card-plan-b" class="plan-card rounded-2xl p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block text-xs font-bold tracking-wider uppercase px-2.5 py-1 rounded-md bg-white/12 text-white border border-white/20">
+                  PLAN B｜高性價比
+                </span>
+                <h3 class="text-xl font-bold text-white mt-2.5">實用高性價比保護方案</h3>
+                <p class="text-sm text-[#D4D4D8] mt-1">預算較輕，兼顧車漆易清潔、隔熱視線及前後錄影</p>
+              </div>
+              <button
+                type="button"
+                data-select-plan="B"
+                class="select-plan-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-[#1F1F24] text-white border border-white/20 hover:border-[#C8A96A] shrink-0"
+              >
+                選擇此方案
+              </button>
+            </div>
+
+            <div class="space-y-3 border-t border-white/10 pt-4">
+              <!-- Item B1 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="B" data-key="paint" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">GTechniq EXO 車身鍍膜</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">提升車漆光澤與撥水抗污，方便日常清潔</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$3,800</span>
+              </label>
+
+              <!-- Item B2 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="B" data-key="tint" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">全車抗眩光防干擾隔熱貼</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">適合戴眼鏡駕駛、非金屬膜層、配合香港驗車透光要求</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$2,499</span>
+              </label>
+
+              <!-- Item B3 -->
+              <label class="flex items-start justify-between gap-3 p-3.5 rounded-xl bg-[#1A1A1F] border border-white/10 cursor-pointer hover:border-[#C8A96A]/50 transition">
+                <div class="flex items-start gap-3">
+                  <input type="checkbox" class="custom-check mt-0.5 item-toggle" data-plan="B" data-key="cam" checked />
+                  <div>
+                    <p class="text-sm font-semibold text-white">GNET G-ONX 行車紀錄儀</p>
+                    <p class="text-xs text-[#D4D4D8] mt-0.5">前後雙鏡頭，高性價比之選</p>
+                  </div>
+                </div>
+                <span class="text-sm sm:text-base font-bold gold-text whitespace-nowrap">HK$3,499</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="border-t border-white/10 pt-4 flex items-baseline justify-between">
+            <div>
+              <p class="text-xs text-[#D4D4D8]">Plan B 所選項目總計</p>
+              <p class="text-xs text-[#D4D4D8] mt-0.5" id="plan-b-count">已選 3 項</p>
+            </div>
+            <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-b-total">HK$9,798</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section aria-labelledby="compare-heading" class="bg-[#131316] border border-white/12 rounded-2xl p-5 sm:p-7 space-y-4">
+      <div>
+        <p class="text-xs uppercase tracking-[0.18em] gold-text font-semibold">SIDE-BY-SIDE COMPARISON</p>
+        <h2 id="compare-heading" class="text-xl font-bold text-white mt-1">Plan A 與 Plan B 重點差異對照</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-white/15 text-xs uppercase tracking-wider text-[#D4D4D8]">
+              <th class="py-3 pr-4">比較維度</th>
+              <th class="py-3 px-4 gold-text">Plan A（全效保護）</th>
+              <th class="py-3 pl-4 text-white">Plan B（實用精選）</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/10 text-[#F5F5F7]">
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">漆面防護原理</td>
+              <td class="py-3.5 px-4">實體 TPU 保護膜（防石仔、輕微細紋可自癒）</td>
+              <td class="py-3.5 pl-4">液體鍍膜（疏水、提亮易洗、不防石仔）</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">高速與自動洗車應對</td>
+              <td class="py-3.5 px-4">較強防護，有助緩衝碎石與洗車機細微刮痕</td>
+              <td class="py-3.5 pl-4">有助減少污漬附著，但建議避免硬刷自動洗車</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">全車隔熱與視線</td>
+              <td class="py-3.5 px-4">抗眩光防干擾隔熱貼（HK$2,499）</td>
+              <td class="py-3.5 pl-4">抗眩光防干擾隔熱貼（HK$2,499）</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">行車紀錄儀規格</td>
+              <td class="py-3.5 px-4">Thinkware U3000（前後雙鏡＋泊車監控）</td>
+              <td class="py-3.5 pl-4">GNET G-ONX（前後雙鏡頭）</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">三項全套總額</td>
+              <td class="py-3.5 px-4 font-bold gold-text">HK$23,297</td>
+              <td class="py-3.5 pl-4 font-bold text-white">HK$9,798</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">兩項組合（漆面＋車 Cam）</td>
+              <td class="py-3.5 px-4 font-semibold text-white">HK$20,798</td>
+              <td class="py-3.5 pl-4 font-semibold text-white">HK$7,299</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Addressing Ken's Original Questions -->
+    <section aria-labelledby="faq-heading" class="space-y-4">
+      <div>
+        <p class="text-xs uppercase tracking-[0.18em] gold-text font-semibold">KEY QUESTIONS ANSWERED</p>
+        <h2 id="faq-heading" class="text-xl font-bold text-white mt-1">針對你早前查詢嘅重點</h2>
+      </div>
+
+      <div class="space-y-3" id="faq-list">
+        <div class="faq-item open bg-[#131316] border border-white/12 rounded-xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4">
+            <span class="text-sm sm:text-base font-semibold text-white">1. PPF 保護膜與液體鍍膜有咩分別？</span>
+            <svg class="faq-chevron w-5 h-5 gold-text shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content px-5 pb-4 text-sm text-[#D4D4D8] leading-relaxed border-t border-white/10 pt-3">
+            PPF 係有厚度嘅實體 TPU 保護膜，有助抵擋高速碎石、減慢氧化，輕微細紋受熱後有機會自癒；鍍膜係液體塗層，主要提升撥水與防污光澤。至於質保年期及條款、前後燈組覆蓋細節，確認方案方向後會逐項同你列明；日後移除嘅安排亦會喺施工前同你講清楚。
+          </div>
+        </div>
+
+        <div class="faq-item bg-[#131316] border border-white/12 rounded-xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4">
+            <span class="text-sm sm:text-base font-semibold text-white">2. 想做 24 小時泊車監控，需要加外置電池嗎？</span>
+            <svg class="faq-chevron w-5 h-5 gold-text shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content px-5 pb-4 text-sm text-[#D4D4D8] leading-relaxed border-t border-white/10 pt-3">
+            行車紀錄儀一般為前後雙鏡頭配置。若想長時間開啟泊車錄影，一般建議加配行車紀錄儀專用外置電池，減少對車輛 12V 電池嘅影響，詳細做法及報價預約時再同你確認；外置電池未包括喺以上價錢內。
+          </div>
+        </div>
+
+        <div class="faq-item bg-[#131316] border border-white/12 rounded-xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4">
+            <span class="text-sm sm:text-base font-semibold text-white">3. 隔熱貼深淺點樣配合驗車要求？</span>
+            <svg class="faq-chevron w-5 h-5 gold-text shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content px-5 pb-4 text-sm text-[#D4D4D8] leading-relaxed border-t border-white/10 pt-3">
+            香港法例對前擋風玻璃及前側車窗透光率有要求。按你「戴眼鏡駕駛＋防眩光＋非金屬膜層」嘅需要，建議前排選高透光、清晰度較高嘅隔熱貼，後排可按私隱偏好配搭較深色款式。
+          </div>
+        </div>
+
+        <div class="faq-item bg-[#131316] border border-white/12 rounded-xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4">
+            <span class="text-sm sm:text-base font-semibold text-white">4. 施工地點及留車時間</span>
+            <svg class="faq-chevron w-5 h-5 gold-text shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="faq-content px-5 pb-4 text-sm text-[#D4D4D8] leading-relaxed border-t border-white/10 pt-3">
+            留車日數視乎最終選定方案，確定方案及日期後會同你確認施工檔期。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshop & Brand Footer -->
+    <footer class="bg-[#131316] border border-white/12 rounded-2xl p-5 sm:p-6 text-xs sm:text-sm text-[#D4D4D8] space-y-2">
+      <p class="font-semibold text-white">ALL IN ONE</p>
+      <p>自營中心：元朗錦田永隆圍 173B（另設合作施工點：北角、新蒲崗）</p>
+      <p>為 Ken 準備 ｜ <a href="https://wa.me/85295885226" class="text-white font-medium">WhatsApp 9588 5226</a></p>
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-[#0D0D10]/95 border-t border-[#C8A96A]/40 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+      <div class="flex items-baseline justify-between sm:block">
+        <p class="text-xs text-[#D4D4D8]" id="sticky-summary-label">已選 Plan A（3 項）</p>
+        <p class="text-xl sm:text-2xl font-bold gold-text" id="sticky-summary-total">HK$23,297</p>
+      </div>
+      <div class="flex items-center gap-2.5">
+        
+        <a
+          id="whatsapp-confirm-link"
+          href="https://wa.me/85295885226"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-gold flex-1 sm:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm text-center"
+        >
+          WhatsApp 確認方案
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    (function () {
+      const PLANS = {
+        A: {
+          name: "Plan A（全效保護方案）",
+          items: {
+            paint: { label: "PPF 車漆保護膜", price: 14999, checked: true },
+            tint: { label: "全車抗眩光防干擾隔熱貼", price: 2499, checked: true },
+            cam: { label: "Thinkware U3000 行車紀錄儀", price: 5799, checked: true }
+          }
+        },
+        B: {
+          name: "Plan B（實用高性價比保護方案）",
+          items: {
+            paint: { label: "GTechniq EXO 車身鍍膜", price: 3800, checked: true },
+            tint: { label: "全車抗眩光防干擾隔熱貼", price: 2499, checked: true },
+            cam: { label: "GNET G-ONX 行車紀錄儀", price: 3499, checked: true }
+          }
+        }
+      };
+
+      let activePlan = "A";
+      let toastTimer = null;
+
+      function formatHKD(amount) {
+        return "HK$" + Number(amount).toLocaleString("en-HK");
+      }
+
+      function computePlanStats(planKey) {
+        const items = PLANS[planKey].items;
+        let total = 0;
+        let count = 0;
+        const selectedLabels = [];
+        Object.keys(items).forEach(function (k) {
+          if (items[k].checked) {
+            total += items[k].price;
+            count += 1;
+            selectedLabels.push(items[k].label + "（" + formatHKD(items[k].price) + "）");
+          }
+        });
+        return { total: total, count: count, selectedLabels: selectedLabels };
+      }
+
+      function buildSummaryText() {
+        const stats = computePlanStats(activePlan);
+        const plan = PLANS[activePlan];
+        const lines = [
+          "你好 ALL IN ONE，我睇過報價，想確認以下方案：",
+          
+          "車款：2026 Mercedes-Benz GLC 250 Electric（薰衣草銀）",
+          "選定方案：" + plan.name,
+          "包含項目：" + (stats.selectedLabels.length ? stats.selectedLabels.join(" + ") : "未選擇項目"),
+          "預計總額：" + formatHKD(stats.total)
+        ];
+        return lines.join("\n");
+      }
+
+      function render() {
+        ["A", "B"].forEach(function (p) {
+          const stats = computePlanStats(p);
+          const totalEl = document.getElementById("plan-" + p.toLowerCase() + "-total");
+          const countEl = document.getElementById("plan-" + p.toLowerCase() + "-count");
+          const cardEl = document.getElementById("card-plan-" + p.toLowerCase());
+          const btnEl = document.querySelector('.select-plan-btn[data-select-plan="' + p + '"]');
+
+          if (totalEl) totalEl.textContent = formatHKD(stats.total);
+          if (countEl) countEl.textContent = "已選 " + stats.count + " 項";
+
+          if (cardEl) {
+            cardEl.classList.toggle("active", activePlan === p);
+          }
+
+          if (btnEl) {
+            if (activePlan === p) {
+              btnEl.textContent = "已選擇";
+              btnEl.className = "select-plan-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-[#C8A96A] text-[#0A0A0A] shrink-0";
+            } else {
+              btnEl.textContent = "選擇此方案";
+              btnEl.className = "select-plan-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-[#1F1F24] text-white border border-white/20 hover:border-[#C8A96A] shrink-0";
+            }
+          }
+        });
+
+        const activeStats = computePlanStats(activePlan);
+        const stickyLabel = document.getElementById("sticky-summary-label");
+        const stickyTotal = document.getElementById("sticky-summary-total");
+        const waLink = document.getElementById("whatsapp-confirm-link");
+
+        if (stickyLabel) {
+          stickyLabel.textContent = "已選 Plan " + activePlan + "（" + activeStats.count + " 項）";
+        }
+        if (stickyTotal) {
+          stickyTotal.textContent = formatHKD(activeStats.total);
+        }
+        if (waLink) {
+          waLink.href = "https://wa.me/85295885226?text=" + encodeURIComponent(buildSummaryText());
+        }
+      }
+
+      // Plan selection buttons
+      document.querySelectorAll(".select-plan-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activePlan = btn.getAttribute("data-select-plan");
+          render();
+        });
+      });
+
+      // Individual item checkboxes
+      document.querySelectorAll(".item-toggle").forEach(function (checkbox) {
+        checkbox.addEventListener("change", function () {
+          const p = checkbox.getAttribute("data-plan");
+          const key = checkbox.getAttribute("data-key");
+          PLANS[p].items[key].checked = checkbox.checked;
+          activePlan = p;
+          render();
+        });
+      });
+
+      // Quick preset buttons (3 items vs 2 items)
+      const presetAllBtn = document.getElementById("preset-all");
+      const presetTwoBtn = document.getElementById("preset-two");
+
+      function applyPreset(includeTint) {
+        ["A", "B"].forEach(function (p) {
+          PLANS[p].items.paint.checked = true;
+          PLANS[p].items.tint.checked = includeTint;
+          PLANS[p].items.cam.checked = true;
+        });
+        document.querySelectorAll(".item-toggle").forEach(function (cb) {
+          const p = cb.getAttribute("data-plan");
+          const k = cb.getAttribute("data-key");
+          cb.checked = PLANS[p].items[k].checked;
+        });
+
+        if (includeTint) {
+          presetAllBtn.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[#C8A96A] text-[#0A0A0A] transition";
+          presetTwoBtn.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg text-[#D4D4D8] hover:text-white transition";
+        } else {
+          presetTwoBtn.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[#C8A96A] text-[#0A0A0A] transition";
+          presetAllBtn.className = "px-3.5 py-1.5 text-xs font-semibold rounded-lg text-[#D4D4D8] hover:text-white transition";
+        }
+        render();
+      }
+
+      if (presetAllBtn) {
+        presetAllBtn.addEventListener("click", function () {
+          applyPreset(true);
+        });
+      }
+      if (presetTwoBtn) {
+        presetTwoBtn.addEventListener("click", function () {
+          applyPreset(false);
+        });
+      }
+
+      // FAQ Accordion
+      document.querySelectorAll(".faq-trigger").forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          const item = trigger.closest(".faq-item");
+          if (item) {
+            item.classList.toggle("open");
+          }
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

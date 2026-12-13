@@ -276,6 +276,28 @@
         </div>
       </div>
 
+      <!-- Same-Day Booking Privilege Toggle (-HK$500) -->
+      <div class="bg-gradient-to-r from-[#1C1810] via-[#171513] to-[#131316] border border-[#C8A96A]/55 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-[#C8A96A]/15 border border-[#C8A96A]/50 flex items-center justify-center shrink-0">
+            <span class="text-xs font-bold gold-text">-500</span>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#C8A96A] text-[#0A0A0A]">即日優惠</span>
+              <h3 class="text-sm sm:text-base font-bold text-white">即日預約即減 HK$500</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-[#D4D4D8] mt-1">
+              即日確認預約鎖定施工檔期，Plan A 或 Plan B 全單即時扣減 <span class="gold-text font-semibold">HK$500</span>。
+            </p>
+          </div>
+        </div>
+        <label class="inline-flex items-center gap-3 px-4 py-2.5 rounded-xl bg-[#0D0D10] border border-[#C8A96A]/45 cursor-pointer self-start sm:self-center shrink-0">
+          <input type="checkbox" id="sameday-discount-toggle" class="custom-check" checked />
+          <span class="text-xs sm:text-sm font-semibold text-white whitespace-nowrap" id="sameday-toggle-text">已套用即日預約 -$500</span>
+        </label>
+      </div>
+
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Plan A -->
         <article id="card-plan-a" class="plan-card active rounded-2xl p-6 flex flex-col justify-between space-y-6">
@@ -336,12 +358,16 @@
             </div>
           </div>
 
-          <div class="border-t border-white/10 pt-4 flex items-baseline justify-between">
+          <div class="border-t border-white/10 pt-4 flex items-end justify-between gap-3">
             <div>
               <p class="text-xs text-[#D4D4D8]">Plan A 所選項目總計</p>
               <p class="text-xs text-[#D4D4D8] mt-0.5" id="plan-a-count">已選 3 項</p>
+              <p class="text-xs gold-text font-medium mt-1" id="plan-a-discount-note">已扣減即日預約優惠 -HK$500</p>
             </div>
-            <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-a-total">HK$23,297</p>
+            <div class="text-right">
+              <p class="text-xs text-[#D4D4D8] line-through" id="plan-a-original">HK$23,297</p>
+              <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-a-total">HK$22,797</p>
+            </div>
           </div>
         </article>
 
@@ -404,12 +430,16 @@
             </div>
           </div>
 
-          <div class="border-t border-white/10 pt-4 flex items-baseline justify-between">
+          <div class="border-t border-white/10 pt-4 flex items-end justify-between gap-3">
             <div>
               <p class="text-xs text-[#D4D4D8]">Plan B 所選項目總計</p>
               <p class="text-xs text-[#D4D4D8] mt-0.5" id="plan-b-count">已選 3 項</p>
+              <p class="text-xs gold-text font-medium mt-1" id="plan-b-discount-note">已扣減即日預約優惠 -HK$500</p>
             </div>
-            <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-b-total">HK$9,798</p>
+            <div class="text-right">
+              <p class="text-xs text-[#D4D4D8] line-through" id="plan-b-original">HK$9,798</p>
+              <p class="text-2xl sm:text-3xl font-bold text-white" id="plan-b-total">HK$9,298</p>
+            </div>
           </div>
         </article>
       </div>
@@ -460,6 +490,11 @@
               <td class="py-3.5 pr-4 text-[#D4D4D8] font-medium">兩項組合（漆面＋車 Cam）</td>
               <td class="py-3.5 px-4 font-semibold text-white">HK$20,798</td>
               <td class="py-3.5 pl-4 font-semibold text-white">HK$7,299</td>
+            </tr>
+            <tr class="bg-[#C8A96A]/10">
+              <td class="py-3.5 pr-4 gold-text font-semibold">即日預約優惠價（三項全套 -$500）</td>
+              <td class="py-3.5 px-4 font-bold gold-text">HK$22,797</td>
+              <td class="py-3.5 pl-4 font-bold gold-text">HK$9,298</td>
             </tr>
           </tbody>
         </table>
@@ -536,8 +571,11 @@
   <div class="fixed bottom-0 inset-x-0 z-40 bg-[#0D0D10]/95 border-t border-[#C8A96A]/40 backdrop-blur">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
       <div class="flex items-baseline justify-between sm:block">
-        <p class="text-xs text-[#D4D4D8]" id="sticky-summary-label">已選 Plan A（3 項）</p>
-        <p class="text-xl sm:text-2xl font-bold gold-text" id="sticky-summary-total">HK$23,297</p>
+        <p class="text-xs text-[#D4D4D8]" id="sticky-summary-label">已選 Plan A（3 項｜即日預約 -$500）</p>
+        <div class="flex items-baseline gap-2">
+          <p class="text-xl sm:text-2xl font-bold gold-text" id="sticky-summary-total">HK$22,797</p>
+          <p class="text-xs text-[#D4D4D8] line-through" id="sticky-summary-original">HK$23,297</p>
+        </div>
       </div>
       <div class="flex items-center gap-2.5">
         
@@ -576,7 +614,9 @@
         }
       };
 
+      const SAME_DAY_DISCOUNT = 500;
       let activePlan = "A";
+      let sameDayEnabled = true;
       let toastTimer = null;
 
       function formatHKD(amount) {
@@ -595,7 +635,15 @@
             selectedLabels.push(items[k].label + "（" + formatHKD(items[k].price) + "）");
           }
         });
-        return { total: total, count: count, selectedLabels: selectedLabels };
+        const discount = (sameDayEnabled && count > 0) ? Math.min(SAME_DAY_DISCOUNT, total) : 0;
+        const netTotal = total - discount;
+        return {
+          total: total,
+          discount: discount,
+          netTotal: netTotal,
+          count: count,
+          selectedLabels: selectedLabels
+        };
       }
 
       function buildSummaryText() {
@@ -607,7 +655,9 @@
           "車款：2026 Mercedes-Benz GLC 250 Electric（薰衣草銀）",
           "選定方案：" + plan.name,
           "包含項目：" + (stats.selectedLabels.length ? stats.selectedLabels.join(" + ") : "未選擇項目"),
-          "預計總額：" + formatHKD(stats.total)
+          "原價小計：" + formatHKD(stats.total),
+          stats.discount > 0 ? "即日預約優惠：-" + formatHKD(stats.discount) : "即日預約優惠：未套用",
+          "優惠後總額：" + formatHKD(stats.netTotal)
         ];
         return lines.join("\n");
       }
@@ -616,12 +666,21 @@
         ["A", "B"].forEach(function (p) {
           const stats = computePlanStats(p);
           const totalEl = document.getElementById("plan-" + p.toLowerCase() + "-total");
+          const origEl = document.getElementById("plan-" + p.toLowerCase() + "-original");
+          const noteEl = document.getElementById("plan-" + p.toLowerCase() + "-discount-note");
           const countEl = document.getElementById("plan-" + p.toLowerCase() + "-count");
           const cardEl = document.getElementById("card-plan-" + p.toLowerCase());
           const btnEl = document.querySelector('.select-plan-btn[data-select-plan="' + p + '"]');
 
-          if (totalEl) totalEl.textContent = formatHKD(stats.total);
+          if (totalEl) totalEl.textContent = formatHKD(stats.netTotal);
           if (countEl) countEl.textContent = "已選 " + stats.count + " 項";
+          if (origEl) {
+            origEl.textContent = formatHKD(stats.total);
+            origEl.style.display = stats.discount > 0 ? "block" : "none";
+          }
+          if (noteEl) {
+            noteEl.style.display = stats.discount > 0 ? "block" : "none";
+          }
 
           if (cardEl) {
             cardEl.classList.toggle("active", activePlan === p);
@@ -641,13 +700,22 @@
         const activeStats = computePlanStats(activePlan);
         const stickyLabel = document.getElementById("sticky-summary-label");
         const stickyTotal = document.getElementById("sticky-summary-total");
+        const stickyOrig = document.getElementById("sticky-summary-original");
+        const toggleText = document.getElementById("sameday-toggle-text");
         const waLink = document.getElementById("whatsapp-confirm-link");
 
         if (stickyLabel) {
-          stickyLabel.textContent = "已選 Plan " + activePlan + "（" + activeStats.count + " 項）";
+          stickyLabel.textContent = "已選 Plan " + activePlan + "（" + activeStats.count + " 項" + (activeStats.discount > 0 ? "｜即日預約 -$500" : "") + "）";
         }
         if (stickyTotal) {
-          stickyTotal.textContent = formatHKD(activeStats.total);
+          stickyTotal.textContent = formatHKD(activeStats.netTotal);
+        }
+        if (stickyOrig) {
+          stickyOrig.textContent = formatHKD(activeStats.total);
+          stickyOrig.style.display = activeStats.discount > 0 ? "inline" : "none";
+        }
+        if (toggleText) {
+          toggleText.textContent = sameDayEnabled ? "已套用即日預約 -$500" : "套用即日預約 -$500";
         }
         if (waLink) {
           waLink.href = "https://wa.me/85295885226?text=" + encodeURIComponent(buildSummaryText());
@@ -719,6 +787,14 @@
           }
         });
       });
+
+      const sameDayToggle = document.getElementById("sameday-discount-toggle");
+      if (sameDayToggle) {
+        sameDayToggle.addEventListener("change", function () {
+          sameDayEnabled = sameDayToggle.checked;
+          render();
+        });
+      }
 
       render();
     })();
