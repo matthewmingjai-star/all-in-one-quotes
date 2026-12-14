@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iCAUR V23 灰色 PPF／鍍膜漆面保護 ｜ ALL IN ONE 首席顧問報價</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-obsidian: #0A0A0A;
+      --bg-surface: #141414;
+      --bg-card: #1A1A1D;
+      --gold-primary: #C8A96A;
+      --gold-hover: #D8BC82;
+      --gold-subtle: rgba(200, 169, 106, 0.14);
+      --gold-border: rgba(200, 169, 106, 0.35);
+      --text-primary: #FFFFFF;
+      --text-body: #F5F5F7;
+      --text-secondary: #D4D4D8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-obsidian);
+      color: var(--text-body);
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .gold-text { color: var(--gold-primary); }
+    .gold-border { border: 1px solid var(--gold-border); }
+    .gold-btn {
+      background-color: var(--gold-primary);
+      color: #0A0A0A;
+      font-weight: 700;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+    .gold-btn:hover { background-color: var(--gold-hover); }
+    .gold-btn:active { transform: scale(0.98); }
+    .plan-card {
+      background-color: var(--bg-surface);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    .plan-card.selected {
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--gold-primary);
+      box-shadow: 0 0 28px rgba(200, 169, 106, 0.14);
+    }
+    .toggle-track {
+      width: 52px;
+      height: 28px;
+      background-color: #2E2E32;
+      border: 1px solid rgba(200, 169, 106, 0.4);
+      border-radius: 9999px;
+      position: relative;
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+    }
+    .toggle-track.active {
+      background-color: var(--gold-primary);
+    }
+    .toggle-thumb {
+      width: 22px;
+      height: 22px;
+      background-color: #FFFFFF;
+      border-radius: 9999px;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .toggle-track.active .toggle-thumb {
+      transform: translateX(24px);
+      background-color: #0A0A0A;
+    }
+    .toast-hidden {
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+    }
+    .toast-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="min-h-screen py-6 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-4xl mx-auto space-y-6">
+
+    <!-- Vehicle Preview (Unobstructed Image Container) -->
+    <section class="rounded-2xl overflow-hidden gold-border bg-[#141414]">
+      <img src="images/icaur-v23-grey-ppf-coating.jpg" alt="iCAUR V23 灰色新車參考外觀" class="w-full h-auto block object-cover">
+    </section>
+
+    <!-- Header -->
+    <header class="rounded-2xl p-6 sm:p-8 gold-border" style="background: linear-gradient(145deg, #161618 0%, #0D0D0F 100%);">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-white/10 pb-5">
+        <div>
+          <p class="text-xs tracking-[0.22em] uppercase gold-text font-semibold">ALL IN ONE</p>
+          <h1 class="text-2xl sm:text-3xl font-bold text-white mt-1.5 tracking-tight">新車漆面保護方案報價單</h1>
+        </div>
+        <div class="sm:text-right">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style="background-color: var(--gold-subtle); color: var(--gold-primary); border: 1px solid var(--gold-border);">
+            2026-12-14 專屬報價
+          </span>
+          <p class="text-sm text-[#D4D4D8] mt-2">專屬報價</p>
+        </div>
+      </div>
+
+      <!-- Client Profile Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5">
+        <div class="rounded-xl p-3.5 bg-[#121214] border border-white/10">
+          <p class="text-xs text-[#D4D4D8]">查詢車型</p>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">iCAUR V23</p>
+          <p class="text-xs gold-text mt-0.5">全新車 × 1 部</p>
+        </div>
+        <div class="rounded-xl p-3.5 bg-[#121214] border border-white/10">
+          <p class="text-xs text-[#D4D4D8]">車身顏色</p>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">原廠灰色</p>
+          <p class="text-xs text-[#D4D4D8] mt-0.5">新車落地保護</p>
+        </div>
+        <div class="rounded-xl p-3.5 bg-[#121214] border border-white/10">
+          <p class="text-xs text-[#D4D4D8]">泊車及用車</p>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">室內為主</p>
+          <p class="text-xs text-[#D4D4D8] mt-0.5">假日及間中代步</p>
+        </div>
+        <div class="rounded-xl p-3.5 bg-[#121214] border border-white/10">
+          <p class="text-xs text-[#D4D4D8]">洗車習慣</p>
+          <p class="text-sm sm:text-base font-semibold text-white mt-1">自行手洗</p>
+          <p class="text-xs text-[#D4D4D8] mt-0.5">重視抗紋及易洗度</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Pain Point Diagnosis -->
+    <section class="rounded-2xl p-6 bg-[#141414] border border-white/10">
+      <h2 class="text-lg font-bold text-white flex items-center gap-2">
+        <span class="w-1.5 h-5 rounded-full inline-block" style="background-color: var(--gold-primary);"></span>
+        你嘅用車情況與車漆保護分析
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+        <div class="rounded-xl p-4 bg-[#1A1A1D] border border-white/10">
+          <p class="text-sm font-semibold gold-text">灰色新車 ＋ 自己洗車嘅擔心位</p>
+          <p class="text-sm text-[#F5F5F7] mt-1.5 leading-relaxed">
+            室內停泊雖然減少暴曬，但自己洗車時如果漆面冇保護層，海綿或抹車布容易喺灰色漆面留下微細太陽紋（Swirl Marks）同水漬印。
+          </p>
+        </div>
+        <div class="rounded-xl p-4 bg-[#1A1A1D] border border-white/10">
+          <p class="text-sm font-semibold gold-text">iCAUR V23 車頭防護</p>
+          <p class="text-sm text-[#F5F5F7] mt-1.5 leading-relaxed">
+            V23 車頭同輪眉造型方正，間中行快速公路時仍有機會被飛石擊傷；如果想有實體保護、減少太陽紋，貼膜（PPF）一般會比純鍍膜全面。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Controls Bar -->
+    <section class="rounded-2xl p-5 sm:p-6 gold-border bg-[#161618] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-sm font-semibold text-white">適用車輛：</span>
+        <span class="px-4 py-2 rounded-xl text-sm font-semibold bg-[#0A0A0A] border border-[#C8A96A]/40 gold-text">
+          iCAUR V23（1 部新車）
+        </span>
+      </div>
+
+      <div class="flex items-center justify-between sm:justify-end gap-3 pt-2 sm:pt-0 border-t sm:border-t-0 border-white/10">
+        <div>
+          <p class="text-sm font-semibold text-white">即日預約立減優惠</p>
+          <p class="text-xs gold-text">即減 HK$500</p>
+        </div>
+        <button type="button" id="toggle-discount" role="switch" aria-checked="true" aria-label="切換即日預約立減 HK$500 優惠" class="toggle-track active">
+          <span class="toggle-thumb"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Plans Comparison -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <!-- Plan A: PPF -->
+      <div id="card-plan-a" class="plan-card selected rounded-2xl p-6 flex flex-col justify-between cursor-pointer" tabindex="0">
+        <div>
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-md text-xs font-bold tracking-wide" style="background-color: var(--gold-primary); color: #0A0A0A;">
+                方案 A｜首席顧問推薦 · 漆面防護
+              </span>
+              <h3 class="text-xl font-bold text-white mt-3">TPU 透明車漆保護膜（PPF 貼膜）</h3>
+            </div>
+            <span id="badge-selected-a" class="px-2.5 py-1 rounded-full text-xs font-semibold border border-[#C8A96A] gold-text">
+              已選擇
+            </span>
+          </div>
+
+          <div class="mt-5 pb-5 border-b border-white/10">
+            <div class="flex items-baseline gap-2.5">
+              <span id="price-a-unit" class="text-3xl font-bold text-white">HK$11,499</span>
+              <span class="text-sm text-[#D4D4D8]">/ 部</span>
+              <span id="price-a-orig" class="text-sm text-[#A1A1AA] line-through ml-1">原價 HK$11,999</span>
+            </div>
+            <p id="price-a-total-line" class="text-sm gold-text font-medium mt-1.5">已享即日預約立減 HK$500</p>
+          </div>
+
+          <ul class="space-y-3 mt-5 text-sm text-[#F5F5F7]">
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>物理防石仔及刮花</strong>：TPU 保護層有助緩衝飛石、門邊輕微擦碰及自己洗車嘅細紋。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>輕微細紋可自癒</strong>：日常洗車嘅微細髮絲紋，受熱後有機會自癒。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>高疏水抗污塗層</strong>：清水沖洗後抹乾即可，有助減少灰色車身水漬殘留。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>預計施工時間</strong>：以確認檔期為準。</span>
+            </li>
+          </ul>
+        </div>
+
+        <button type="button" id="btn-select-a" class="mt-6 w-full py-3 rounded-xl text-sm font-bold gold-btn">
+          選擇方案 A（PPF 貼膜）
+        </button>
+      </div>
+
+      <!-- Plan B: Coating -->
+      <div id="card-plan-b" class="plan-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer" tabindex="0">
+        <div>
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-md text-xs font-semibold border border-[#C8A96A]/50 gold-text bg-[#C8A96A]/10">
+                方案 B｜高性價比亮澤之選
+              </span>
+              <h3 class="text-xl font-bold text-white mt-3">GTechniq CSL + EXO 雙層鍍膜</h3>
+            </div>
+            <span id="badge-selected-b" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold border border-[#C8A96A] gold-text">
+              已選擇
+            </span>
+          </div>
+
+          <div class="mt-5 pb-5 border-b border-white/10">
+            <div class="flex items-baseline gap-2.5">
+              <span id="price-b-unit" class="text-3xl font-bold text-white">HK$3,300</span>
+              <span class="text-sm text-[#D4D4D8]">/ 部</span>
+              <span id="price-b-orig" class="text-sm text-[#A1A1AA] line-through ml-1">原價 HK$3,800</span>
+            </div>
+            <p id="price-b-total-line" class="text-sm gold-text font-medium mt-1.5">已享即日預約立減 HK$500</p>
+          </div>
+
+          <ul class="space-y-3 mt-5 text-sm text-[#F5F5F7]">
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>雙層複合結構</strong>：Crystal Serum Light 底層配合 EXO 撥水頂層。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>漆面光澤</strong>：提升灰色原廠漆面質感同滑溜手感，減少污垢附著。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>洗車更省時</strong>：撥水令水珠容易滾落，配合中性洗車液更易打理。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="gold-text font-bold mt-0.5">✓</span>
+              <span><strong>預計施工時間</strong>：以確認檔期為準。</span>
+            </li>
+          </ul>
+        </div>
+
+        <button type="button" id="btn-select-b" class="mt-6 w-full py-3 rounded-xl text-sm font-semibold border border-[#C8A96A] gold-text hover:bg-[#C8A96A]/15 transition-colors">
+          選擇方案 B（雙層鍍膜）
+        </button>
+      </div>
+    </section>
+
+    <!-- Live Summary & Booking Action -->
+    <section class="rounded-2xl p-6 sm:p-8 gold-border" style="background: linear-gradient(180deg, #18181B 0%, #111113 100%);">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="space-y-2">
+          <p class="text-xs uppercase tracking-[0.18em] gold-text font-semibold">已選方案即時結算</p>
+          <h3 id="summary-title" class="text-xl sm:text-2xl font-bold text-white">方案 A｜TPU 透明車漆保護膜（1 部新車）</h3>
+          <p id="summary-meta" class="text-sm text-[#D4D4D8]">施工時間以確認檔期為準｜自營中心：元朗錦田永隆圍 173B（另設北角／新蒲崗合作施工點）</p>
+        </div>
+        <div class="md:text-right shrink-0">
+          <p class="text-xs text-[#D4D4D8]">應付總額（HKD）</p>
+          <p id="summary-total" class="text-3xl sm:text-4xl font-bold gold-text mt-1">HK$11,499</p>
+          <p id="summary-savings" class="text-xs text-[#F5F5F7] mt-1">已套用即日預約立減優惠：節省 HK$500</p>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+        <p class="text-xs text-[#D4D4D8] leading-relaxed">
+          自己洗車貼士：施工後請使用中性洗車液及乾淨洗車手套，避免強酸／強鹼清潔劑，以維持疏水表現。
+        </p>
+        <a id="btn-copy-summary" target="_blank" rel="noopener" class="gold-btn px-6 py-3.5 rounded-xl text-sm whitespace-nowrap shrink-0">
+          WhatsApp 確認預約
+        </a>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-[#D4D4D8] pb-4">
+      為 Swan 準備 ｜ <a href="https://wa.me/85295885226" style="color:inherit">WhatsApp 9588 5226</a>
+    </footer>
+  </div>
+
+
+  <script>
+    (function () {
+      const PLANS = {
+        A: {
+          name: '方案 A｜TPU 透明車漆保護膜（PPF 貼膜）',
+          shortName: '方案 A（PPF 貼膜）',
+          basePrice: 11999
+        },
+        B: {
+          name: '方案 B｜GTechniq CSL + EXO 雙層鍍膜',
+          shortName: '方案 B（雙層鍍膜）',
+          basePrice: 3800
+        }
+      };
+
+      const DISCOUNT_PER_CAR = 500;
+
+      const state = {
+        plan: 'A',
+        qty: 1,
+        instantDiscount: true
+      };
+      const toggleDiscount = document.getElementById('toggle-discount');
+      const cardA = document.getElementById('card-plan-a');
+      const cardB = document.getElementById('card-plan-b');
+      const badgeA = document.getElementById('badge-selected-a');
+      const badgeB = document.getElementById('badge-selected-b');
+      const btnSelectA = document.getElementById('btn-select-a');
+      const btnSelectB = document.getElementById('btn-select-b');
+      const btnCopy = document.getElementById('btn-copy-summary');
+
+      function formatHKD(num) {
+        return 'HK$' + Number(num).toLocaleString('en-US');
+      }
+
+      function render() {
+        updateWA();
+        const discountPerCar = state.instantDiscount ? DISCOUNT_PER_CAR : 0;
+
+
+
+        // Discount toggle
+        toggleDiscount.classList.toggle('active', state.instantDiscount);
+        toggleDiscount.setAttribute('aria-checked', String(state.instantDiscount));
+
+        // Update Plan A card prices
+        const unitA = PLANS.A.basePrice - discountPerCar;
+        const totalA = unitA * state.qty;
+        const saveA = discountPerCar * state.qty;
+        document.getElementById('price-a-unit').textContent = formatHKD(unitA);
+        document.getElementById('price-a-orig').classList.toggle('hidden', !state.instantDiscount);
+        document.getElementById('price-a-total-line').textContent = state.instantDiscount
+          ? `已享即日預約立減 ${formatHKD(saveA)}`
+          : `未套用即日預約優惠`;
+
+        // Update Plan B card prices
+        const unitB = PLANS.B.basePrice - discountPerCar;
+        const totalB = unitB * state.qty;
+        const saveB = discountPerCar * state.qty;
+        document.getElementById('price-b-unit').textContent = formatHKD(unitB);
+        document.getElementById('price-b-orig').classList.toggle('hidden', !state.instantDiscount);
+        document.getElementById('price-b-total-line').textContent = state.instantDiscount
+          ? `已享即日預約立減 ${formatHKD(saveB)}`
+          : `未套用即日預約優惠`;
+
+        // Plan selection styling
+        const isA = state.plan === 'A';
+        cardA.classList.toggle('selected', isA);
+        cardB.classList.toggle('selected', !isA);
+        badgeA.classList.toggle('hidden', !isA);
+        badgeB.classList.toggle('hidden', isA);
+
+        if (isA) {
+          btnSelectA.className = 'mt-6 w-full py-3 rounded-xl text-sm font-bold gold-btn';
+          btnSelectA.textContent = '已選擇方案 A（PPF 貼膜）';
+          btnSelectB.className = 'mt-6 w-full py-3 rounded-xl text-sm font-semibold border border-[#C8A96A] gold-text hover:bg-[#C8A96A]/15 transition-colors';
+          btnSelectB.textContent = '選擇方案 B（雙層鍍膜）';
+        } else {
+          btnSelectB.className = 'mt-6 w-full py-3 rounded-xl text-sm font-bold gold-btn';
+          btnSelectB.textContent = '已選擇方案 B（雙層鍍膜）';
+          btnSelectA.className = 'mt-6 w-full py-3 rounded-xl text-sm font-semibold border border-[#C8A96A] gold-text hover:bg-[#C8A96A]/15 transition-colors';
+          btnSelectA.textContent = '選擇方案 A（PPF 貼膜）';
+        }
+
+        // Summary panel
+        const active = PLANS[state.plan];
+        const activeUnit = active.basePrice - discountPerCar;
+        const activeTotal = activeUnit * state.qty;
+        const activeSave = discountPerCar * state.qty;
+
+        document.getElementById('summary-title').textContent = `${active.name}（${state.qty} 部新車）`;
+        document.getElementById('summary-meta').textContent = `施工時間以確認檔期為準｜自營中心：元朗錦田永隆圍 173B（另設北角／新蒲崗合作施工點）`;
+        document.getElementById('summary-total').textContent = formatHKD(activeTotal);
+        document.getElementById('summary-savings').textContent = state.instantDiscount
+          ? `已套用即日預約立減優惠：節省 ${formatHKD(activeSave)}`
+          : '開啟上方「即日預約立減優惠」可每部即減 HK$500';
+      }
+
+      function updateWA() {
+        const active = PLANS[state.plan];
+        const discountPerCar = state.instantDiscount ? DISCOUNT_PER_CAR : 0;
+        const unit = active.basePrice - discountPerCar;
+        const total = unit * state.qty;
+        const text = [
+          '你好 ALL IN ONE，我睇過報價，想確認以下方案：',
+          '車款：iCAUR V23（灰色新車）× ' + state.qty + ' 部',
+          '選擇方案：' + active.name,
+          '單部價格：' + formatHKD(unit) + (state.instantDiscount ? '（已享即日預約立減 HK$500）' : ''),
+          '合共總額：' + formatHKD(total),
+          '請問邊日有期安排施工？'
+        ].join('\n');
+        btnCopy.href = 'https://wa.me/85295885226?text=' + encodeURIComponent(text);
+      }
+
+      toggleDiscount.addEventListener('click', function () {
+        state.instantDiscount = !state.instantDiscount;
+        render();
+      });
+      cardA.addEventListener('click', function () { state.plan = 'A'; render(); });
+      cardB.addEventListener('click', function () { state.plan = 'B'; render(); });
+      btnSelectA.addEventListener('click', function (e) { e.stopPropagation(); state.plan = 'A'; render(); });
+      btnSelectB.addEventListener('click', function (e) { e.stopPropagation(); state.plan = 'B'; render(); });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
