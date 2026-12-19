@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart #5 Premium 2026 白色 全車透明 PPF ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg-primary: #0a0a0a;
+      --bg-secondary: #141414;
+      --bg-card: #1a1917;
+      --gold: #d4af37;
+      --gold-light: #edd17d;
+      --gold-dark: #9c7c19;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --text-primary: #f7f4ec;
+      --text-secondary: #bdb7a8;
+      --text-muted: #888274;
+      --border: rgba(212, 175, 55, 0.25);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --success: #4ade80;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+
+    /* Header */
+    .hero {
+      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.18), transparent 55%),
+                  linear-gradient(145deg, #161513 0%, #0d0d0c 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      background: rgba(212, 175, 55, 0.08);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 4.5vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .gold-text {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 55%, var(--gold-dark) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+
+    .hero-car-wrap {
+      margin-top: 22px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: #0d0d0c;
+      position: relative;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-car-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 430px;
+      object-fit: cover;
+      object-position: center 55%;
+    }
+
+    .hero-car-caption {
+      position: static;
+      padding: 10px 16px;
+      background: #0d0d0c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--text-primary);
+    }
+
+    .hero-car-caption span.tag {
+      color: var(--gold-light);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .hero-meta span strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Section Title */
+    .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-light);
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: linear-gradient(to bottom, var(--gold-light), var(--gold-dark));
+      border-radius: 2px;
+    }
+
+    /* Pain Points Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .pain-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+      transition: border-color 0.25s ease;
+    }
+
+    .pain-card:hover {
+      border-color: var(--border);
+    }
+
+    .pain-label {
+      font-size: 12px;
+      color: var(--gold);
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .pain-card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .pain-card p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Rebate Toggle Banner */
+    .rebate-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.14), rgba(212, 175, 55, 0.05));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 26px 0 18px;
+    }
+
+    .rebate-info {
+      font-size: 14px;
+    }
+
+    .rebate-info strong {
+      color: var(--gold-light);
+      font-size: 15px;
+    }
+
+    .rebate-info span {
+      display: block;
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-light);
+      transition: all 0.2s ease;
+    }
+
+    .toggle-btn.active {
+      background: var(--gold);
+      color: #0a0a0a;
+    }
+
+    /* Plans Grid */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .plan-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .plan-card.recommended {
+      border-color: var(--gold);
+      background: linear-gradient(165deg, rgba(212, 175, 55, 0.1) 0%, #171614 45%, #121110 100%);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(212, 175, 55, 0.18);
+    }
+
+    .plan-card.selected {
+      box-shadow: 0 0 0 2px var(--gold-light), 0 16px 40px rgba(212, 175, 55, 0.16);
+    }
+
+    .badge {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #0a0a0a;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .plan-code {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .plan-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .plan-subtitle {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+      min-height: 42px;
+    }
+
+    .price-box {
+      padding: 14px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 18px;
+    }
+
+    .price-original {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-right: 8px;
+      display: none;
+    }
+
+    .price-original.show {
+      display: inline;
+    }
+
+    .price-main {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: -0.5px;
+    }
+
+    .price-note {
+      font-size: 12px;
+      color: var(--success);
+      margin-top: 4px;
+      min-height: 18px;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-bottom: 22px;
+      flex-grow: 1;
+    }
+
+    .feature-list li {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      padding: 7px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+    }
+
+    .feature-list .check {
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .select-btn {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--gold-light);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .plan-card.recommended .select-btn,
+    .plan-card.selected .select-btn {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #0a0a0a;
+      border-color: transparent;
+    }
+
+    /* Comparison Note */
+    .diff-box {
+      margin-top: 16px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .diff-box strong {
+      color: var(--gold-light);
+    }
+
+    /* Care Guide */
+    .care-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .care-card ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    .care-card li {
+      margin-bottom: 6px;
+    }
+
+    .care-card strong {
+      color: var(--text-primary);
+    }
+
+    /* Action / Summary Box */
+    .action-panel {
+      margin-top: 26px;
+      background: linear-gradient(145deg, #171613, #0f0e0c);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .action-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .action-summary {
+      font-size: 15px;
+    }
+
+    .action-summary strong {
+      color: var(--gold-light);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #0a0a0a;
+      border: none;
+      padding: 11px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .preview-msg {
+      background: #0a0a0a;
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+
+    .copy-toast {
+      font-size: 12px;
+      color: var(--success);
+      margin-top: 8px;
+      min-height: 18px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 32px;
+    }
+
+    @media (max-width: 720px) {
+      .grid-3, .plans-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 26px 20px;
+      }
+      .plan-subtitle {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="brand-tag">ALL IN ONE • 首席顧問報價</div>
+      <h1><span class="gold-text">Smart #5 Premium</span> 全車透明 PPF 報價單</h1>
+      <p style="color: var(--text-secondary); font-size: 14.5px; margin-top: 6px;">
+        根據你的用車環境與日常打理習慣，為白色新車準備兩套防護方案。
+      </p>
+      <div class="hero-car-wrap">
+        <img src="images/smart-5-premium-2026-white-ppf.jpg" alt="Smart #5 Premium 白色車身專屬展示圖" />
+        <div class="hero-car-caption">
+          <span>Smart #5 Premium • 白色車身</span>
+          <span class="tag">全車透明 PPF 專屬報價</span>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span>車型：<strong>Smart #5 Premium（中型純電 SUV）</strong></span>
+        <span>車色：<strong>白色車身</strong></span>
+        <span>報價日期：<strong>2026年12月19日</strong></span>
+      </div>
+    </header>
+
+    <!-- Pain Points -->
+    <div class="section-title">用車習慣與擔心位</div>
+    <div class="grid-3">
+      <div class="pain-card">
+        <div class="pain-label">01 / 停泊環境</div>
+        <h3>全時間泊室外（公司及屋企）</h3>
+        <p>長期承受紫外線、雨水水漬與礦物質水垢。白色車身最怕日曬同水漬，易打理嘅疏水抗水漬表層有助維持新淨。</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">02 / 駕駛路段</div>
+        <h3>經常行高速公路（新界西北）</h3>
+        <p>新界西北較多泥頭車及砂石，頭冚、前泵把及前沙板有跳石花風險，需要抗衝擊嘅保護膜。</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-label">03 / 洗車習慣</div>
+        <h3>兩星期一次自助洗車屋</h3>
+        <p>酸鹼度不明嘅預洗泡沫及藥水或會影響膜面塗層，日常建議配合易打理表層及清水沖洗。</p>
+      </div>
+    </div>
+
+    <!-- Rebate Toggle -->
+    <div class="rebate-bar">
+      <div class="rebate-info">
+        <strong>即日預約優惠：即時扣減 HK$300</strong>
+        <span>適用於 Plan A 及 Plan B 任何方案，點擊右側按鈕可切換顯示原價／即日優惠價。</span>
+      </div>
+      <button type="button" class="toggle-btn active" id="rebateToggle" onclick="toggleRebate()">
+        <span id="rebateStatus">已套用即日預約 -HK$300</span>
+      </button>
+    </div>
+
+    <!-- Plans -->
+    <div class="section-title">全車透明 PPF 方案比較</div>
+    <div class="plans-grid">
+      <!-- Plan A -->
+      <div class="plan-card recommended selected" id="cardA" onclick="selectPlan('A')">
+        <div class="badge">首席顧問推薦 · 最切合你用車環境</div>
+        <div class="plan-code">PLAN A</div>
+        <div class="plan-name">抗水漬・抗衝擊全車透明 PPF</div>
+        <div class="plan-subtitle">針對「白色車身＋室外泊車＋新界西北高速」用車情況。</div>
+        <div class="price-box">
+          <span class="price-original show" id="origA">HK$12,999</span>
+          <span class="price-main" id="priceA">HK$12,699</span>
+          <div class="price-note" id="noteA">✓ 已扣減即日預約優惠 HK$300（原價 HK$12,999）</div>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check">✦</span>全車漆面透明 PPF 防護（應對高速碎石）</li>
+          <li><span class="check">✦</span>TPU 基材，配合白色車身室外泊車需要</li>
+          <li><span class="check">✦</span>抗水漬／疏水易潔表層，有助減少雨後水漬殘留</li>
+          <li><span class="check">✦</span>受熱後有機會自癒細微洗車紋</li>
+          <li><span class="check">✦</span>Smart #5 車身細節收邊處理</li>
+        </ul>
+        <button type="button" class="select-btn" id="btnA">已選擇 Plan A</button>
+      </div>
+
+      <!-- Plan B -->
+      <div class="plan-card" id="cardB" onclick="selectPlan('B')">
+        <div class="plan-code">PLAN B</div>
+        <div class="plan-name">標準全車透明 PPF</div>
+        <div class="plan-subtitle">滿足新車日常防刮與全車透明保護需要。</div>
+        <div class="price-box">
+          <span class="price-original show" id="origB">HK$11,999</span>
+          <span class="price-main" id="priceB">HK$11,699</span>
+          <div class="price-note" id="noteB">✓ 已扣減即日預約優惠 HK$300（原價 HK$11,999）</div>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check">✦</span>全車漆面透明 PPF 基礎覆蓋</li>
+          <li><span class="check">✦</span>日常防刮、樹枝輕微擦痕及一般碎石防護</li>
+          <li><span class="check">✦</span>標準透明光澤與基本疏水效果</li>
+          <li><span class="check">✦</span>受熱後有機會自癒細微紋</li>
+          <li><span class="check">✦</span>包含施工後洗車及日常保養注意事項說明</li>
+        </ul>
+        <button type="button" class="select-btn" id="btnB">選擇 Plan B</button>
+      </div>
+    </div>
+
+    <div class="diff-box">
+      <strong>顧問分析｜兩個方案只差 HK$1,000：</strong>
+      你經常行新界西北高速，加上公司及住所均為室外泊車，<strong>Plan A（優惠價 HK$12,699）</strong>只比 Plan B 多 HK$1,000，即可換取更針對抗水漬及高速碎石的保護，兩個方案內容並非一對一相同，細節以確認為準。
+    </div>
+
+    <!-- Care Guide -->
+    <div class="section-title">日後洗車保養小貼士</div>
+    <div class="care-card">
+      <ul>
+        <li><strong>自助洗車屋注意：</strong>切記留意清潔劑／泡沫成分，強酸或強鹼藥水或會影響車膜塗層，建議多以清水沖洗，配合溫和中性洗車液。</li>
+        <li><strong>出面人手洗車：</strong>只需預先提醒洗車師傅<strong>用清水清潔</strong>，避免使用去油／強力去污藥水直噴膜面。</li>
+        <li><strong>室外泊車雨後處理：</strong>若遇到鳥糞或樹膠，建議盡快以清水軟化並輕力拭去，減少停留在白色車身表面。</li>
+      </ul>
+    </div>
+
+    <!-- Action Box -->
+    <div class="action-panel">
+      <div class="action-header">
+        <div class="action-summary">
+          目前選定：<strong id="summaryText">Plan A（即日預約優惠價 HK$12,699）</strong>
+        </div>
+        <div class="btn-group">
+          <a id="waBtn" class="btn-primary" style="text-decoration:none;display:inline-block" href="https://wa.me/85295885226" target="_blank" rel="noopener">WhatsApp 確認此方案</a>
+        </div>
+      </div>
+      <div class="preview-msg" id="msgPreview"></div>
+    </div>
+
+    <footer class="footer">
+      為 Smart #5 準備 ｜ 實際施工細節及質保條款以確認為準 ｜ <a href="https://wa.me/85295885226" style="color:inherit">WhatsApp 9588 5226</a>
+    </footer>
+  </div>
+
+  <script>
+    let selectedPlan = 'A';
+    let rebateEnabled = true;
+
+    const plans = {
+      A: {
+        name: 'Plan A（抗水漬・抗衝擊全車透明 PPF）',
+        orig: 12999,
+        disc: 12699
+      },
+      B: {
+        name: 'Plan B（標準全車透明 PPF）',
+        orig: 11999,
+        disc: 11699
+      }
+    };
+
+    function formatHKD(num) {
+      return 'HK$' + num.toLocaleString('en-HK');
+    }
+
+    function updateUI() {
+      // Prices
+      ['A', 'B'].forEach(key => {
+        const origEl = document.getElementById('orig' + key);
+        const priceEl = document.getElementById('price' + key);
+        const noteEl = document.getElementById('note' + key);
+        if (rebateEnabled) {
+          origEl.classList.add('show');
+          priceEl.textContent = formatHKD(plans[key].disc);
+          noteEl.textContent = `✓ 已扣減即日預約優惠 HK$300（原價 ${formatHKD(plans[key].orig)}）`;
+        } else {
+          origEl.classList.remove('show');
+          priceEl.textContent = formatHKD(plans[key].orig);
+          noteEl.textContent = '即日預約可享即時扣減 HK$300 優惠';
+        }
+      });
+
+      // Selection styling
+      document.getElementById('cardA').classList.toggle('selected', selectedPlan === 'A');
+      document.getElementById('cardB').classList.toggle('selected', selectedPlan === 'B');
+      document.getElementById('btnA').textContent = selectedPlan === 'A' ? '已選擇 Plan A' : '選擇 Plan A';
+      document.getElementById('btnB').textContent = selectedPlan === 'B' ? '已選擇 Plan B' : '選擇 Plan B';
+
+      // Summary & Message
+      const p = plans[selectedPlan];
+      const finalPrice = rebateEnabled ? p.disc : p.orig;
+      const priceLabel = rebateEnabled ? `即日預約優惠價 ${formatHKD(finalPrice)}` : `標準價 ${formatHKD(finalPrice)}`;
+      document.getElementById('summaryText').textContent = `${p.name} — ${priceLabel}`;
+
+      const msg =
+        `你好，我想確認 Smart #5 Premium（白色）嘅全車透明 PPF 方案：\n` +
+        `• 選定方案：${p.name}\n` +
+        `• 方案價格：${priceLabel}${rebateEnabled ? '（已享減 HK$300）' : ''}\n` +
+        `請問下一步預約施工時間點安排？`;
+      document.getElementById('msgPreview').textContent = msg;
+      document.getElementById('waBtn').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(msg);
+    }
+
+    function selectPlan(plan) {
+      selectedPlan = plan;
+      updateUI();
+    }
+
+    function toggleRebate() {
+      rebateEnabled = !rebateEnabled;
+      const btn = document.getElementById('rebateToggle');
+      const status = document.getElementById('rebateStatus');
+      btn.classList.toggle('active', rebateEnabled);
+      status.textContent = rebateEnabled ? '已套用即日預約 -HK$300' : '點擊套用即日預約 -HK$300';
+      updateUI();
+    }
+
+    updateUI();
+  </script>
+</body>
+</html>
