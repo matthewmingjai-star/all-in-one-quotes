@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porsche Macan 2019 白色轉珠光香檳色 ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg: #0A0A0A;
+      --surface: #141414;
+      --surface-elevated: #1C1C1C;
+      --gold: #C8A96A;
+      --gold-light: #DFC58E;
+      --gold-border: rgba(200, 169, 106, 0.35);
+      --text-primary: #FFFFFF;
+      --text-secondary: #E2E2E6;
+      --text-muted: #B8B8C0;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--gold-border);
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 13px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .doc-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+    .preview-shell {
+      background: var(--surface);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+    .preview-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 16px;
+      background: var(--surface-elevated);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      align-items: center;
+      justify-content: space-between;
+    }
+    .color-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .color-btn {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid rgba(200, 169, 106, 0.4);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .color-btn.active {
+      background: var(--gold);
+      color: #0A0A0A;
+      border-color: var(--gold);
+    }
+    .preview-image-box {
+      width: 100%;
+      background: #E8E9EC;
+      line-height: 0;
+    }
+    .preview-image-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .preview-caption {
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--surface);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .preview-caption strong {
+      color: var(--gold-light);
+    }
+    .hero-title {
+      margin-bottom: 24px;
+    }
+    .hero-title h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .hero-title p {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+    .section {
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+    .info-item {
+      background: var(--surface-elevated);
+      border-radius: 10px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--gold);
+    }
+    .info-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .info-value {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .toggle-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(200,169,106,0.16), rgba(20,20,20,0.95));
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .toggle-text strong {
+      display: block;
+      font-size: 15px;
+      color: var(--gold-light);
+    }
+    .toggle-text span {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .switch-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .switch {
+      position: relative;
+      width: 50px;
+      height: 28px;
+      display: inline-block;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: #333;
+      border-radius: 999px;
+      transition: .25s;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .slider:before {
+      content: "";
+      position: absolute;
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background: #FFF;
+      border-radius: 50%;
+      transition: .25s;
+    }
+    .switch input:checked + .slider {
+      background: var(--gold);
+      border-color: var(--gold);
+    }
+    .switch input:checked + .slider:before {
+      transform: translateX(22px);
+      background: #0A0A0A;
+    }
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .plan-card.recommended {
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(180deg, rgba(200,169,106,0.08) 0%, #141414 45%);
+    }
+    .plan-card.selected {
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+    .plan-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      letter-spacing: 0.4px;
+    }
+    .badge-gold {
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+    .badge-outline {
+      background: rgba(255,255,255,0.08);
+      color: var(--text-secondary);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+    .plan-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .plan-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .price-box {
+      padding: 14px 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 16px;
+    }
+    .price-orig {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-bottom: 2px;
+    }
+    .price-orig.hidden { display: none; }
+    .price-main {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: -0.5px;
+    }
+    .price-note {
+      font-size: 12px;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+    .features {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+    .features li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 9px;
+    }
+    .features li::before {
+      content: "▪";
+      color: var(--gold);
+      position: absolute;
+      left: 2px;
+      top: 0;
+    }
+    .select-plan-btn {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .plan-card.selected .select-plan-btn,
+    .plan-card.recommended.selected .select-plan-btn {
+      background: var(--gold);
+      color: #0A0A0A;
+    }
+    .plan-card:not(.selected) .select-plan-btn {
+      background: transparent;
+      color: var(--gold-light);
+    }
+    .summary-bar {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .summary-info {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .summary-info strong {
+      color: var(--text-primary);
+      font-size: 16px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: #0A0A0A;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 22px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 12px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #0A0A0A;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .toast.show { opacity: 1; }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="brand">ALL IN ONE</div>
+        <div style="font-size:12px; color:var(--text-muted); margin-top:2px;">首席顧問報價</div>
+      </div>
+      <div class="doc-meta">
+        報價日期：2026 年 12 月 21 日
+      </div>
+    </div>
+
+    <!-- Dedicated clean image container (strictly ZERO text overlay on vehicle photos) -->
+    <div class="preview-shell">
+      <div class="preview-image-box">
+        <img id="previewImg" src="images/porsche-macan-2019-white-to-champagne-colour-wrap.jpg" alt="Porsche Macan 珠光香檳色效果參考圖" />
+      </div>
+      <div class="preview-caption">
+        <span>效果參考圖（AI 生成）｜實際色澤以現場色板及燈光為準</span>
+      </div>
+    </div>
+
+    <div class="hero-title">
+      <h1>車身轉色及漆面保護報價單</h1>
+      <p>為你嘅 2019 Porsche Macan（原車白色）準備，按室外泊車同自己洗車加洗車屋嘅習慣，提供兩個方案。</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">用車習慣與擔心位</div>
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-label">日常泊車環境</div>
+          <div class="info-value">室外泊車（擔心雨水水漬）</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">高速公路</div>
+          <div class="info-value">不算特別多（市區為主）</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">平日洗車方式</div>
+          <div class="info-value">自己洗車 ＋ 洗車屋混合</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">建議重點</div>
+          <div class="info-value">疏水抗水漬 ＋ 清水護理</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toggle-bar">
+      <div class="toggle-text">
+        <strong>即日預約優惠：立減 HK$500</strong>
+        <span>套用後自動更新 Plan A 及 Plan B 折實金額</span>
+      </div>
+      <label class="switch-wrap">
+        <span id="toggleStatus">已套用 -HK$500</span>
+        <span class="switch">
+          <input type="checkbox" id="discountToggle" checked onchange="updatePrices()" />
+          <span class="slider"></span>
+        </span>
+      </label>
+    </div>
+
+    <div class="plans-grid">
+      <div class="plan-card recommended selected" id="cardA" onclick="selectPlan('A')">
+        <div>
+          <span class="plan-badge badge-gold">首席顧問推薦 · 室外泊車加強防護</span>
+          <div class="plan-name">Plan A｜珠光轉色防護方案</div>
+          <div class="plan-sub">針對室外泊車水漬及洗車屋藥水嘅擔心</div>
+          <div class="price-box">
+            <div class="price-orig" id="origA">原價 HK$13,999</div>
+            <div class="price-main" id="priceA">HK$13,499</div>
+            <div class="price-note" id="noteA">已扣減即日預約優惠 HK$500</div>
+          </div>
+          <ul class="features">
+            <li>入圍色號：淺珠光金或珠光香檳銀（以現場色板確認）</li>
+            <li>全車珠光轉色膜施工及收邊（原車白色轉色）</li>
+            <li>加強膜面抗水抗污，有助減少雨水水漬與礦物質水垢</li>
+            <li>配合洗車屋使用，有助維持光澤</li>
+            <li>附日常清水洗護及淺色珠光膜面保養建議</li>
+          </ul>
+        </div>
+        <button class="select-plan-btn" id="btnA" type="button">已選擇 Plan A</button>
+      </div>
+
+      <div class="plan-card" id="cardB" onclick="selectPlan('B')">
+        <div>
+          <span class="plan-badge badge-outline">標準｜轉色</span>
+          <div class="plan-name">Plan B｜標準珠光轉色方案</div>
+          <div class="plan-sub">滿足外觀換色與珠光質感</div>
+          <div class="price-box">
+            <div class="price-orig" id="origB">原價 HK$11,999</div>
+            <div class="price-main" id="priceB">HK$11,499</div>
+            <div class="price-note" id="noteB">已扣減即日預約優惠 HK$500</div>
+          </div>
+          <ul class="features">
+            <li>入圍色號：淺珠光金或珠光香檳銀（以現場色板確認）</li>
+            <li>全車珠光轉色膜施工及收邊（原車白色轉色）</li>
+            <li>日常基本防塵及輕微刮花隔離</li>
+            <li>室外泊車建議定期以清水沖洗</li>
+          </ul>
+        </div>
+        <button class="select-plan-btn" id="btnB" type="button">選擇 Plan B</button>
+      </div>
+    </div>
+
+    <div class="summary-bar">
+      <div class="summary-info">
+        已選配置：<strong id="summaryText">Plan A｜Light Pearl Gold — HK$13,499</strong>
+      </div>
+      <div class="cta-group">
+        <a class="btn-gold" id="waLink" href="https://wa.me/85295885226" target="_blank" rel="noopener">WhatsApp 確認此方案</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      為 Melody 準備 ｜ <a href="https://wa.me/85295885226" style="color:inherit">WhatsApp 9588 5226</a><br />
+      註：報價適用於 2019 Porsche Macan；實際施工檔期、轉色登記安排及最終色澤以確認及現場色板為準。
+    </div>
+  </div>
+
+  <script>
+    const COLOR_NAMES = {
+      light_gold: "淺珠光金",
+      champagne_silver: "珠光香檳銀"
+    };
+    let currentColor = "";
+    let currentPlan = "A";
+
+    function fmt(num) {
+      return "HK$" + num.toLocaleString("en-HK");
+    }
+
+    function selectPlan(plan) {
+      currentPlan = plan;
+      document.getElementById("cardA").classList.toggle("selected", plan === "A");
+      document.getElementById("cardB").classList.toggle("selected", plan === "B");
+      document.getElementById("btnA").textContent = plan === "A" ? "已選擇 Plan A" : "選擇 Plan A";
+      document.getElementById("btnB").textContent = plan === "B" ? "已選擇 Plan B" : "選擇 Plan B";
+      updateSummary();
+    }
+
+    function updatePrices() {
+      const discounted = document.getElementById("discountToggle").checked;
+      const pA = discounted ? 13499 : 13999;
+      const pB = discounted ? 11499 : 11999;
+
+      document.getElementById("toggleStatus").textContent = discounted ? "已套用 -HK$500" : "未套用優惠";
+      document.getElementById("origA").classList.toggle("hidden", !discounted);
+      document.getElementById("origB").classList.toggle("hidden", !discounted);
+      document.getElementById("priceA").textContent = fmt(pA);
+      document.getElementById("priceB").textContent = fmt(pB);
+      document.getElementById("noteA").textContent = discounted ? "已扣減即日預約優惠 HK$500" : "原價報價（即日預約可減 HK$500）";
+      document.getElementById("noteB").textContent = discounted ? "已扣減即日預約優惠 HK$500" : "原價報價（即日預約可減 HK$500）";
+      updateSummary();
+    }
+
+    function getSummaryMessage() {
+      const discounted = document.getElementById("discountToggle").checked;
+      const price = currentPlan === "A" ? (discounted ? 13499 : 13999) : (discounted ? 11499 : 11999);
+      const discText = discounted ? "（已套用即日預約立減 HK$500）" : "";
+      return `你好，我睇咗 2019 Porsche Macan 轉色報價，想確認 ${currentPlan === "A" ? "Plan A（珠光轉色防護方案）" : "Plan B（標準珠光轉色方案）"}，金額：${fmt(price)}${discText}。想了解入圍色號同預約安排。`;
+    }
+
+    function updateSummary() {
+      const discounted = document.getElementById("discountToggle").checked;
+      const price = currentPlan === "A" ? (discounted ? 13499 : 13999) : (discounted ? 11499 : 11999);
+            document.getElementById("summaryText").textContent = `Plan ${currentPlan} — ${fmt(price)}`;
+      document.getElementById("waLink").href = "https://wa.me/85295885226?text=" + encodeURIComponent(getSummaryMessage());
+    }
+
+    updatePrices();
+  </script>
+</body>
+</html>
