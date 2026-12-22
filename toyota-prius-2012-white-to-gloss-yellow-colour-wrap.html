@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toyota Prius 2012 白色轉亮面黃色 ｜ ALL IN ONE 首席顧問報價</title>
+  <style>
+    :root {
+      --bg-page: #0A0A0A;
+      --bg-card: #141414;
+      --bg-card-elevated: #1A1A1A;
+      --border-subtle: #2B2B2B;
+      --gold: #C8A96A;
+      --gold-soft: #DFC896;
+      --text-primary: #FFFFFF;
+      --text-body: #F5F5F7;
+      --text-muted: #C7C7CC;
+      --btn-text: #0A0A0A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 18px 115px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .meta-badge {
+      border: 1px solid var(--gold);
+      color: var(--gold-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    .preview-card {
+      margin-top: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .preview-img-wrap {
+      width: 100%;
+      background: #141414;
+      line-height: 0;
+    }
+
+    .preview-img-wrap.light-bg {
+      background: #E5E5E5;
+    }
+
+    .preview-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .preview-caption {
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .caption-labels {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-body);
+    }
+
+    .swatch-dot {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      vertical-align: middle;
+      margin-right: 6px;
+      border: 1px solid rgba(255,255,255,0.35);
+    }
+
+    .hero-head {
+      margin-top: 24px;
+      padding: 24px 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+    }
+
+    .hero-head h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .hero-head p {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--text-body);
+    }
+
+    .spec-grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .spec-item {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .spec-label {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .spec-value {
+      margin-top: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .section-title {
+      margin-top: 34px;
+      margin-bottom: 14px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    .promo-bar {
+      margin-bottom: 16px;
+      padding: 14px 18px;
+      background: #181611;
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .promo-text strong {
+      color: var(--gold-soft);
+      font-size: 15px;
+    }
+
+    .promo-text span {
+      display: block;
+      font-size: 13px;
+      color: var(--text-body);
+      margin-top: 2px;
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--gold-soft);
+      user-select: none;
+    }
+
+    .toggle-label input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-switch {
+      width: 46px;
+      height: 26px;
+      background: #333333;
+      border-radius: 999px;
+      position: relative;
+      transition: background 0.2s ease;
+      border: 1px solid var(--gold);
+    }
+
+    .toggle-switch::after {
+      content: "";
+      width: 20px;
+      height: 20px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      transition: transform 0.2s ease;
+    }
+
+    .toggle-label input:checked + .toggle-switch {
+      background: var(--gold);
+    }
+
+    .toggle-label input:checked + .toggle-switch::after {
+      transform: translateX(20px);
+      background: #0A0A0A;
+    }
+
+    .diagnosis-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .diag-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .diag-tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+    }
+
+    .diag-card h3 {
+      margin-top: 6px;
+      font-size: 17px;
+      color: var(--text-primary);
+    }
+
+    .diag-card p {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .plan-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 24px 22px;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .plan-card:hover {
+      border-color: var(--gold-soft);
+    }
+
+    .plan-card.selected {
+      border-color: var(--gold);
+      background: #181611;
+    }
+
+    .plan-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .plan-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+    }
+
+    .rec-badge {
+      background: var(--gold);
+      color: var(--btn-text);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .plan-name {
+      margin-top: 8px;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .price-row {
+      margin-top: 12px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .plan-price {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--gold-soft);
+      letter-spacing: -0.01em;
+    }
+
+    .plan-price span {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .plan-orig {
+      font-size: 15px;
+      color: var(--text-muted);
+      text-decoration: line-through;
+    }
+
+    .plan-save {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .plan-desc {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .plan-list {
+      margin-top: 16px;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .plan-list li {
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .plan-list li::before {
+      content: "▪";
+      color: var(--gold);
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    .select-btn {
+      margin-top: 22px;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold-soft);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .plan-card.selected .select-btn {
+      background: var(--gold);
+      color: var(--btn-text);
+    }
+
+    .notice-box {
+      margin-top: 18px;
+      background: var(--bg-card);
+      border-left: 3px solid var(--gold);
+      border-top: 1px solid var(--border-subtle);
+      border-right: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 16px 18px;
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .care-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .care-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .care-card h4 {
+      font-size: 15px;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+
+    .care-card p {
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    .footer-info {
+      margin-top: 30px;
+      padding: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      font-size: 13.5px;
+      color: var(--text-body);
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 16px;
+    }
+
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(10, 10, 10, 0.96);
+      border-top: 1px solid var(--gold);
+      padding: 12px 18px;
+      z-index: 50;
+    }
+
+    .sticky-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .sticky-summary {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sticky-plan {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .sticky-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-soft);
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--btn-text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 720px) {
+      .spec-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .diagnosis-grid,
+      .plans-grid,
+      .care-grid,
+      .footer-info {
+        grid-template-columns: 1fr;
+      }
+      .hero-head h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-name">ALL IN ONE</span>
+        <span class="brand-sub">首席顧問報價</span>
+      </div>
+      <div class="meta-badge">報價日期：2026 年 12 月 22 日</div>
+    </header>
+
+    <!-- 主視覺預覽圖：獨立容器，零文字重疊 -->
+    <section class="preview-card" aria-label="2012 Toyota Prius 亮面黃色實景預覽">
+      <div class="preview-img-wrap">
+        <img src="images/toyota-prius-2012-white-to-gloss-yellow-colour-wrap.jpg" alt="2012 Toyota Prius 亮面黃色轉色效果預覽">
+      </div>
+      <div class="preview-caption">
+        <div class="caption-labels">
+          <span><span class="swatch-dot" style="background:#E6B800;"></span>2012 Toyota Prius · 亮面黃色效果預覽（AI 生成）</span>
+        </div>
+        <span style="font-size:12px;color:#C7C7CC;">效果圖僅作參考，實色以現場色卡為準</span>
+      </div>
+    </section>
+
+    <section class="hero-head">
+      <h1>專屬車身轉色及漆面保護方案報價單</h1>
+      <p>按你嘅 2012 Toyota Prius 用車環境及養車習慣整理咗兩個方案，你可以切換即日預約優惠，再用 WhatsApp 確認施工安排。</p>
+      <div class="spec-grid">
+        <div class="spec-item">
+          <div class="spec-label">車款年份</div>
+          <div class="spec-value">2012 Toyota Prius</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">原車顏色</div>
+          <div class="spec-value">白色</div>
+        </div>
+        <div class="spec-item">
+          <div class="spec-label">參考目標色</div>
+          <div class="spec-value">亮面黃色</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 轉色前後對比圖：獨立容器，零文字重疊 -->
+    <section class="preview-card" aria-label="白色轉亮面黃色前後對比">
+      <div class="preview-img-wrap light-bg">
+        <img src="images/toyota-prius-2012-white-to-gloss-yellow-colour-wrap-before-after.jpg" alt="2012 Toyota Prius 白色轉亮面黃色前後對比">
+      </div>
+      <div class="preview-caption">
+        <div class="caption-labels">
+          <span><span class="swatch-dot" style="background:#F2F2F2;"></span>Before：原車白色</span>
+          <span><span class="swatch-dot" style="background:#E6B800;"></span>After：亮面黃色（效果模擬）</span>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">用車習慣與擔心位</h2>
+    <section class="diagnosis-grid">
+      <article class="diag-card">
+        <div class="diag-tag">診斷 01 · 泊車環境</div>
+        <h3>長期泊室外</h3>
+        <p>日曬雨淋下容易形成雨水水漬與礦物質水垢，膜面亦較易老化；選膜可重視阻隔紫外線及疏水抗水漬表現，日常打理輕鬆啲。</p>
+      </article>
+      <article class="diag-card">
+        <div class="diag-tag">診斷 02 · 行車速度</div>
+        <h3>經常行高速</h3>
+        <p>高速行駛時碎石與雜質撞擊風險較高，車頭泵把、頭冚及沙板特別容易打傷；如重視保護性，建議優先考慮抗石擊能力較好的方案。</p>
+      </article>
+      <article class="diag-card">
+        <div class="diag-tag">診斷 03 · 養車習慣</div>
+        <h3>自己洗車</h3>
+        <p>自行洗車能掌握細節，但需留意避免使用強酸鹼或家用去污清潔劑，以防影響黃色亮面膜的表面光澤及邊位穩定性。</p>
+      </article>
+    </section>
+
+    <h2 class="section-title">轉色方案比較（點擊選擇）</h2>
+
+    <div class="promo-bar">
+      <div class="promo-text">
+        <strong>即日預約優惠：即減 HK$200</strong>
+        <span>確認預約留位即可扣減 HK$200，可點擊右側開關檢視優惠前後價格。</span>
+      </div>
+      <label class="toggle-label">
+        <span>套用即減 HK$200</span>
+        <input type="checkbox" id="promo-toggle" checked onchange="renderPricing()">
+        <span class="toggle-switch"></span>
+      </label>
+    </div>
+
+    <section class="plans-grid">
+      <article class="plan-card selected" id="card-A" onclick="selectPlan('A')">
+        <div>
+          <div class="plan-top">
+            <span class="plan-label">PLAN A｜進階保護</span>
+            <span class="rec-badge">首席顧問推薦 · 室外＋高速</span>
+          </div>
+          <h3 class="plan-name">進階保護轉色方案</h3>
+          <div class="price-row">
+            <div class="plan-price"><span>HK$</span><b id="price-A">11,799</b></div>
+            <div class="plan-orig" id="orig-A">HK$11,999</div>
+            <div class="plan-save" id="save-A">即日預約 -HK$200</div>
+          </div>
+          <p class="plan-desc">適合長期泊室外及經常行高速公路的車主，兼顧亮面黃色視覺效果與進一步的車身保護。</p>
+          <ul class="plan-list">
+            <li>針對室外日曬雨淋，加強疏水及抗水漬</li>
+            <li>抗碎石及耐磨表現較基礎方案好</li>
+            <li>全車轉色施工及細節包邊處理</li>
+            <li>附施工後日常清水／中性洗車養護指引</li>
+          </ul>
+        </div>
+        <button type="button" class="select-btn" id="btn-A">已選擇 Plan A</button>
+      </article>
+
+      <article class="plan-card" id="card-B" onclick="selectPlan('B')">
+        <div>
+          <div class="plan-top">
+            <span class="plan-label">PLAN B｜基礎轉色</span>
+          </div>
+          <h3 class="plan-name">標準亮面轉色方案</h3>
+          <div class="price-row">
+            <div class="plan-price"><span>HK$</span><b id="price-B">9,799</b></div>
+            <div class="plan-orig" id="orig-B">HK$9,999</div>
+            <div class="plan-save" id="save-B">即日預約 -HK$200</div>
+          </div>
+          <p class="plan-desc">以較低預算完成全車亮面黃色視覺轉變，適合以改色為主要目的嘅車主。</p>
+          <ul class="plan-list">
+            <li>全車轉色至選定亮面黃色（現場實物色卡確認）</li>
+            <li>遮蓋原有白色車漆並提供基礎日常防刮</li>
+            <li>全車轉色施工及細節包邊處理</li>
+            <li>附施工後日常清水／中性洗車養護指引</li>
+          </ul>
+        </div>
+        <button type="button" class="select-btn" id="btn-B">選擇 Plan B</button>
+      </article>
+    </section>
+
+    <div class="notice-box">
+      <strong>施工前車漆檢查及重要備註：</strong>
+      2012 年 Prius 車齡約 14 年，正式施工前會先檢查原車白色車漆、翻噴記錄、氧化粉化情況及膠邊狀態。如個別位置已有甩油或底漆風險，團隊會先與你確認處理方案，避免收車或日後撕膜時出現預期外的損耗。最終膜材型號、色卡及保養細則將於到店確認後作實。
+    </div>
+
+    <h2 class="section-title">自己洗車養護建議</h2>
+    <section class="care-grid">
+      <article class="care-card">
+        <h4>1. 清水或中性洗車液</h4>
+        <p>日常清潔只需用清水沖洗，或配合汽車專用 pH 中性洗車液，避免強酸鹼及家用去污清潔劑。</p>
+      </article>
+      <article class="care-card">
+        <h4>2. 落雨後儘快沖走水漬</h4>
+        <p>室外泊車遇雨後若有機會，簡單沖洗並抹乾膜面，可減慢礦物質沉積及保持疏水表現。</p>
+      </article>
+      <article class="care-card">
+        <h4>3. 避免近距離高壓直射邊位</h4>
+        <p>使用高壓水槍時保持適當距離，切勿近距離直衝收邊位，有助保持轉色膜邊緣貼合。</p>
+      </article>
+    </section>
+
+    <footer style="text-align:center;font-size:13px;color:#C7C7CC;padding:24px 0;">為 Pui 準備 ｜ <a href="https://wa.me/85295885226" style="color:inherit">WhatsApp 9588 5226</a><br>實際施工安排、地點、轉色登記及膜材以確認為準</footer>
+  </div>
+
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-summary">
+        <span class="sticky-plan" id="sticky-plan-text">已選：Plan A 進階保護轉色方案（已套用即日預約 -HK$200）</span>
+        <span class="sticky-price" id="sticky-price-text">HK$11,799</span>
+      </div>
+      <a class="cta-btn" id="wa-cta" href="https://wa.me/85295885226" target="_blank" rel="noopener">WhatsApp 確認此方案</a>
+    </div>
+  </div>
+
+  <script>
+    const plans = {
+      A: {
+        name: 'Plan A 進階保護轉色方案',
+        base: 11999
+      },
+      B: {
+        name: 'Plan B 標準亮面轉色方案',
+        base: 9999
+      }
+    };
+
+    let currentPlan = 'A';
+    const DISCOUNT = 200;
+
+    function formatHKD(num) {
+      return num.toLocaleString('en-US');
+    }
+
+    function renderPricing() {
+      const usePromo = document.getElementById('promo-toggle').checked;
+
+      ['A', 'B'].forEach(k => {
+        const finalPrice = usePromo ? plans[k].base - DISCOUNT : plans[k].base;
+        document.getElementById('price-' + k).textContent = formatHKD(finalPrice);
+        document.getElementById('orig-' + k).style.display = usePromo ? 'inline' : 'none';
+        document.getElementById('save-' + k).style.display = usePromo ? 'inline-block' : 'none';
+      });
+
+      const chosen = plans[currentPlan];
+      const chosenFinal = usePromo ? chosen.base - DISCOUNT : chosen.base;
+      const promoLabel = usePromo ? '（已套用即日預約 -HK$200）' : '（原價未計預約優惠）';
+
+      document.getElementById('sticky-plan-text').textContent = '已選：' + chosen.name + promoLabel;
+      document.getElementById('sticky-price-text').textContent = 'HK$' + formatHKD(chosenFinal);
+
+      const promoMsg = usePromo ? '（連即日預約減 HK$200 優惠）' : '';
+      const msg = `你好，我睇咗 2012 Toyota Prius 白色轉亮面黃色報價，想確認「${chosen.name}」— HK$${formatHKD(chosenFinal)}${promoMsg}，想安排時間睇實物色卡。`;
+      document.getElementById('wa-cta').href = 'https://wa.me/85295885226?text=' + encodeURIComponent(msg);
+    }
+
+    function selectPlan(key) {
+      currentPlan = key;
+      ['A', 'B'].forEach(k => {
+        const card = document.getElementById('card-' + k);
+        const btn = document.getElementById('btn-' + k);
+        if (k === key) {
+          card.classList.add('selected');
+          btn.textContent = '已選擇 Plan ' + k;
+        } else {
+          card.classList.remove('selected');
+          btn.textContent = '選擇 Plan ' + k;
+        }
+      });
+      renderPricing();
+    }
+
+    selectPlan('A');
+  </script>
+</body>
+</html>
